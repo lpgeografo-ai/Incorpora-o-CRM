@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
-import { LayoutDashboard, Users, HardHat, Calculator, Table2, Settings, LogOut } from 'lucide-react'
+import { LayoutDashboard, Users, HardHat, ListChecks, Wallet, Calculator, Table2, Settings, LogOut } from 'lucide-react'
 import { createClient } from '@/lib/supabase/client'
 import { BrandMark, BrandSymbol } from '../_components/BrandMark'
 import { VERSAO_APP } from '@/lib/versao'
@@ -12,6 +12,8 @@ const NAV = [
   { href: '/painel', label: 'Painel', icon: LayoutDashboard },
   { href: '/clientes', label: 'Clientes', icon: Users },
   { href: '/projetos', label: 'Projetos', icon: HardHat },
+  { href: '/tarefas', label: 'Tarefas', icon: ListChecks },
+  { href: '/financeiro', label: 'Financeiro', icon: Wallet },
   { href: '/orcamentos', label: 'Orçamentos', icon: Calculator },
   { href: '/cub', label: 'Tabela CUB-SP', icon: Table2 },
   { href: '/configuracoes', label: 'Configurações', icon: Settings },
@@ -19,7 +21,7 @@ const NAV = [
 
 const ROTULO_PAPEL: Record<Role, string> = { socio: 'Sócio', colaborador: 'Colaborador' }
 
-export default function Sidebar({ nome, role }: { nome: string; role: Role }) {
+export default function Sidebar({ nome, role, atrasadas = 0 }: { nome: string; role: Role; atrasadas?: number }) {
   const pathname = usePathname()
   const router = useRouter()
 
@@ -46,8 +48,10 @@ export default function Sidebar({ nome, role }: { nome: string; role: Role }) {
                 ativo ? 'bg-white/10 font-semibold text-white' : 'text-sidebar-text hover:bg-white/5'
               }`}
             >
-              <Icon size={18} />
-              <span className="hidden md:inline">{label}</span>
+              <span className="relative"><Icon size={18} />
+                {href === '/tarefas' && atrasadas > 0 && <span className="absolute -top-1.5 -right-2 rounded-full bg-danger px-1 text-[9px] font-bold md:hidden">{atrasadas}</span>}</span>
+              <span className="hidden flex-1 md:inline">{label}</span>
+              {href === '/tarefas' && atrasadas > 0 && <span className="hidden rounded-full bg-danger px-1.5 text-[11px] font-bold md:inline">{atrasadas > 99 ? '99+' : atrasadas}</span>}
             </Link>
           )
         })}
