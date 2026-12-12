@@ -1,9 +1,25 @@
 # Regras da Caixa para construção individual (PF)
 
-Fonte: **Cartilha Habitação PF – Construção, Conclusão, Reforma e Ampliação de Unidades Habitacionais Isoladas**, Caixa, **versão 10, nov/2024** (`cartilha-habitacao-pf-v10-nov24.pdf`), e formulários oficiais PCI/PLS (nov/2024) e PRM/PLS (jul/2024).
-Os números entre colchetes são as seções da cartilha. Antes de cada fase, conferir no site da Caixa se há versão mais nova.
+Fonte: **Cartilha Habitação PF – Construção, Conclusão, Reforma e Ampliação de Unidades Habitacionais Isoladas**, Caixa, **versão 12, dez/2025** (`cartilha-habitacao-pf-v12-dez25.pdf`), e formulários oficiais PCI/PLS (nov/2024) e PRM/PLS (jul/2024).
+A v12 substitui a v10 (nov/2024); as mudanças estão na seção 0.
+Os números entre colchetes são as seções da cartilha (a Tabela 1 está na p. 50 da v10, sem mudança de conteúdo na v12). Antes de cada fase, conferir no site da Caixa se há versão mais nova.
 
 > Regra de ouro para o sistema: tudo o que estiver aqui vira **parâmetro editável** ou **validação com mensagem citando a regra**, nunca número fixo escondido no código.
+
+## 0. O que mudou da v10 (nov/2024) para a v12 (dez/2025)
+- **Nova modalidade: Reforma Casa com Garantia de Imóvel (SBPE)**, desde 03/11/2025 (ver seção 1A).
+- Reforma (qualquer linha): prazo de obra **2 a 6 meses (FGTS)** e **1 a 6 meses (SBPE)**, prorrogável até **9 meses**.
+- Prazo de amortização mínimo caiu de 120 para **60 meses**.
+- O prazo de construção começa a contar **30 dias após a contratação** e termina no limite contratual.
+- Na repactuação, a **penúltima etapa não pode passar de 95%** acumulado.
+- Recomenda apresentar alteração de projeto **antes de 30%** de evolução da obra.
+- Assinatura digital aceita **gov.br nível ouro ou prata**, além de ICP-Brasil; todos os signatários no mesmo padrão.
+- **Selo Casa Azul Uni** para casas individuais: níveis Bronze, Prata e Ouro, 16 critérios, aba própria na PCI.
+- Sistemas construtivos: lista de **equívocos frequentes** que tornam o sistema inovador (seção 6A).
+- Cobertura: laje **ou** forro é obrigatório; forro sem laje só com telha cerâmica ou de concreto. Esgoto individual segue a **NBR 17076**.
+- Iluminação pública exigida na via do lote ou na via interna do condomínio.
+- Anexo novo sobre **averbação, CNO, SERO e CND da obra** (seção 8A).
+- O cliente também é responsável por obter as aprovações e licenças.
 
 ## 1. Modalidades [2.1]
 
@@ -13,12 +29,21 @@ Os números entre colchetes são as seções da cartilha. Antes de cada fase, co
 | Construção em terreno próprio | PCI | Terreno em nome de **todos os proponentes**, mesmo quem não compõe renda [4.1] |
 | Conclusão | PCI | **Só FGTS**, obra com **mais de 70%** executada |
 | Reforma com ou sem ampliação | **PRM** | Imóvel **quitado**; PRM não tem faixas de incidência por serviço; descreve intervenções por cômodo |
+| **Reforma Casa com Garantia de Imóvel** | PRM | **Só SBPE**, desde 03/11/2025 (ver 1A) |
+
+### 1A. Reforma Casa com Garantia de Imóvel (SBPE) [2.1, 2.2, 2.5, 3.2, 3.8, 6]
+- De pequenas melhorias a reformas estruturais (ampliar/reduzir cômodos, modernizar).
+- Prazo de obra de 1 a 6 meses; **repactuação automática** até 9 meses, sem proposta do cliente.
+- **Antecipação de 20%** do financiado; **no mínimo 20% bloqueados** para a última etapa (em vez de 5%).
+- Não exige cronograma detalhado, projeto aprovado pela prefeitura, alvará para as liberações, adesivo de obra nem averbação.
+- Sem vistoria presencial durante a obra: as liberações intermediárias seguem a PLS declarada; **vistoria presencial só na última parcela**, com emissão do RAE.
 
 ## 2. Linha de recurso: SBPE x FGTS (inclui MCMV)
 
 | Regra | SBPE | FGTS / MCMV | Fonte |
 |---|---|---|---|
-| Prazo de obra | 2 a 24 meses (3 a 24 com antecipação) | 2 a 24 meses | [2.2] |
+| Prazo de obra (construção) | 2 a 24 meses (3 a 24 com antecipação), contado 30 dias após a contratação | 2 a 24 meses | [2.2, 3.8] |
+| Prazo de obra (reforma) | 1 a 6 meses, até 9 | 2 a 6 meses, até 9 | [2.2] |
 | Prorrogação máxima (repactuação) | até 30 meses | até 36 meses | [2.2] |
 | Antecipação de recursos | Sim: até **20% do financiado, limitado ao valor do terreno**, entre a 1ª e a 2ª parcela; avisar na contratação | Não | [2.5 d] |
 | Itens extras financiáveis | Piscina, quiosque/churrasqueira, telhado verde, ofurô, pergolado, parquinho, paisagismo, instalações de ar-condicionado, elevador, automação, fechaduras inteligentes, segurança | Não | [2.7.2] |
@@ -28,7 +53,7 @@ Os números entre colchetes são as seções da cartilha. Antes de cada fase, co
 ## 3. Financiamento [2.3, 2.5]
 - Até **80%** do valor (depende da capacidade de pagamento e modalidade).
 - Sistemas: **SAC** e **Price** (SFA/TP).
-- Prazo de amortização: **120 a 420 meses**.
+- Prazo de amortização: **60 a 420 meses** (v10 dizia 120).
 - **Idade do proponente mais velho + prazo de obra + prazo de amortização ≤ 80 anos e 6 meses.**
 - A amortização começa **depois da conclusão e averbação** da obra. Durante a obra o cliente paga juros sobre o valor liberado, seguros **MIP** (por idade) e **DFI** (pelo valor da garantia) e tarifa de administração, quando houver.
 - Não há valor complementar ao financiamento, mesmo com alteração de projeto [2.5].
@@ -69,6 +94,14 @@ Os números entre colchetes são as seções da cartilha. Antes de cada fase, co
 
 **Reprogramação de cronograma:** proposta de reformulação assinada e comprovante de pagamento das tarifas.
 
+## 6A. Sistemas construtivos: quando vira inovador [3.3, v12]
+- **Solo-cimento** (NBR 8491 e 10834): só vedação; com função estrutural é inovador.
+- **Alvenaria estrutural**: só com blocos cerâmicos ou de concreto feitos para isso; outro material é inovador.
+- **Painéis com EPS**: só a NBR 17073 (painel leve modular sanduíche) é convencional, e quando estrutural **só em casa térrea**. ICF, Flatwall, Screengrid e similares são inovadores.
+- **Light Steel Frame** (NBR 16970): até **2 pavimentos**; acima disso é inovador.
+- **Madeira**: inovadora só quando usada na vedação; na estrutura (NBR 7190) é convencional.
+- Inovador sem DATec não é financiado e pode perder a cobertura do seguro. Declarar inovador como convencional leva ao CONRES e a sanções.
+
 ## 7. Condições do imóvel como garantia [4.1–4.5]
 - Área urbana; moradia unifamiliar; não pode ser empreendimento nem multifamiliar.
 - Regularizado em cartório, livre de ônus, matrícula individualizada e atualizada.
@@ -86,6 +119,12 @@ Os números entre colchetes são as seções da cartilha. Antes de cada fase, co
 - **Adesivo de obra modelo CAIXA** obrigatório durante toda a obra.
 - Repactuação de prazo e alteração de projeto: mínimo **6 fotos**.
 - INSS e encargos da mão de obra são responsabilidade do cliente [2.1].
+
+## 8A. Fechamento da obra: CNO, SERO, CND e averbação [Anexo 01, v12]
+- **CNO**: inscrever a obra em até **30 dias do início** (gov.br, "inscrever ou atualizar cadastro de obra").
+- **Isenção de INSS** (IN RFB 2021/2021, art. 34): dono pessoa física sem outro imóvel, obra residencial unifamiliar, **até 70 m²**, uso próprio, tipo econômico/popular e **sem mão de obra remunerada**. Mesmo isenta, a obra precisa ser informada no **SERO**, com destinação "Casa popular".
+- **CND da obra**: aferição no SERO e emissão da certidão de regularidade fiscal da obra (número do CNO + "001").
+- **Averbação**: no cartório, com **habite-se + CND**. A matrícula averbada libera a última parcela; não entregar gera sanções contratuais. A Reforma Casa com Garantia não exige averbação.
 
 ## 9. Tabela 1 – Parâmetros de mensuração (para a PLS) [p. 50]
 Peso de cada subetapa dentro do macroitem, para medir o % executado sem "chute":

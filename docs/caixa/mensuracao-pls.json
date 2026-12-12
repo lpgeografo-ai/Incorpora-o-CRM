@@ -1,5 +1,5 @@
 {
- "fonte": "Cartilha Caixa Habitação PF, versão 10 (nov/2024), Tabela 1 – Parâmetros para mensuração dos macroitens, p. 50",
+ "fonte": "Cartilha Caixa Habitação PF, Tabela 1 – Parâmetros para mensuração dos macroitens (v10 nov/2024, p. 50; idêntica na v12 dez/2025)",
  "obs": "Peso (%) de cada subetapa dentro do macroitem. 'proporcional' indica que o item é medido proporcionalmente ao nº de pavimentos ou à área de aplicação.",
  "macroitens": [
   {"nome": "Fundações e embasamento", "subetapas": [["estaqueamento", 60], ["escavação", 8], ["sapatas, cintas, cortinas", 20], ["rebaixamento do lençol", 8], ["escoramento dos vizinhos", 4]]},
