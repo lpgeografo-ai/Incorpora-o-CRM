@@ -111,6 +111,32 @@ do $$ begin
   exception when unique_violation then null; end;
 end $$;
 
+-- 4g) fase 3: gravação atômica do orçamento (migração 0010)
+do $$
+declare o uuid;
+begin
+  select id into o from public.orcamentos limit 1;
+  perform public.salvar_orcamento(o, jsonb_build_object(
+    'mes_ref_cub', '2026-11-01', 'tipologia', 'R1', 'padrao', 'normal', 'desonerado', false, 'cub_valor_m2', 2701.42,
+    'area_equivalente_m2', 132.32, 'custo_servicos', 357451.89, 'bdi_pct', 15, 'valor_bdi', 53617.78, 'custo_com_bdi', 411069.67,
+    'total_adicionais', 18500, 'valor_terreno', 160000, 'custo_total_producao', 589569.67, 'custo_m2', 3425.6,
+    'prazo_meses', 3, 'pct_pre_executado', 0, 'executor', 'construtora', 'valor_avaliacao', 650000,
+    'areas', '[{"categoria":"Área privativa (padrão do CUB)","area_real_m2":120,"coeficiente":1},{"categoria":"Varandas","area_real_m2":14,"coeficiente":0.88}]'::jsonb,
+    'itens', '[{"item":1,"percentual":2.5,"valor":8936.3},{"item":3,"percentual":97.5,"valor":348515.59}]'::jsonb,
+    'adicionais', '[{"descricao":"Muro de divisa","valor":18500}]'::jsonb,
+    'cronograma', '[0, 30, 70, 100]'::jsonb));
+  if (select count(*) from public.orcamento_areas where orcamento_id = o) <> 2 then raise exception 'áreas não gravadas'; end if;
+  if (select pct_acumulado from public.cronograma_etapas where orcamento_id = o and etapa = 3) <> 100 then raise exception 'cronograma não gravado'; end if;
+  if (select area_equivalente_m2 from public.orcamento_areas where orcamento_id = o and categoria = 'Varandas') <> 12.32 then raise exception 'área equivalente errada'; end if;
+  update public.orcamentos set status = 'finalizado' where id = o;
+  begin
+    perform public.salvar_orcamento(o, '{}'::jsonb);
+    raise exception 'salvou orçamento finalizado';
+  exception when raise_exception then
+    if sqlerrm like 'salvou%' then raise; end if;
+  end;
+end $$;
+
 -- 5) anon não vê nada
 reset role;
 set role anon;
