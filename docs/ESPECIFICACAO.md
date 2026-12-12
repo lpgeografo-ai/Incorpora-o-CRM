@@ -16,6 +16,7 @@
 | Usuários | Só o escritório do dono do projeto. |
 | CUB | O escritório orça **sem desoneração** (padrão). O sistema guarda as duas colunas, mas só a sem desoneração é importada automaticamente. Escritório **não é associado** do Sinduscon (sem acesso à área de associados). |
 | Base de código | Reaproveitar **lpgeografo-ai/eco-crm** (CRM) e **lpgeografo-ai/nivo** (auth, admin/portal, documentos, PDF, cron, Supabase/Vercel). Projeto novo e independente: não compartilha banco nem deploy com eles. |
+| Hospedagem | Supabase e Vercel em **conta própria** (e-mail novo, separado do Nivo e do eco-crm), nos planos gratuitos **durante a fase de organização interna, sem clientes**. Ao começar o uso comercial: Vercel **Pro** (o Hobby é só para uso não comercial) e reavaliar o Supabase (limite de 1 GB de arquivos). |
 | Stack | Next.js (mesma versão do Nivo, ler `node_modules/next/dist/docs/` antes de codar), Supabase, Vercel, Tailwind, @react-pdf/renderer. |
 
 ## 2. Documentos da Caixa (pesquisa)
