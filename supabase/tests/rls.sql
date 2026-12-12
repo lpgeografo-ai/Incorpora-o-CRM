@@ -61,6 +61,25 @@ do $$ begin
   if (select area_equivalente_m2 from public.orcamento_areas) <> 7.5 then raise exception 'área equivalente errada'; end if;
 end $$;
 
+-- 4b) regras da cartilha (migração 0005)
+do $$ begin
+  begin
+    update public.projetos set finalidade = 'conclusao', linha_recurso = 'sbpe';
+    raise exception 'conclusão aceitou SBPE';
+  exception when check_violation then null; end;
+  begin
+    update public.projetos set linha_recurso = 'fgts', antecipacao = true;
+    raise exception 'antecipação aceitou FGTS';
+  exception when check_violation then null; end;
+  update public.projetos set finalidade = 'conclusao', linha_recurso = 'fgts';
+  if (select count(*) from public.tipos_documento) < 40 then raise exception 'tipos_documento não carregados'; end if;
+  begin
+    insert into public.documentos (projeto_id, tipo) select id, 'tipo_inexistente' from public.projetos limit 1;
+    raise exception 'documento aceitou tipo inexistente';
+  exception when foreign_key_violation then null; end;
+end $$;
+insert into public.documentos (projeto_id, tipo) select id, 'cno' from public.projetos limit 1;
+
 -- 5) anon não vê nada
 reset role;
 set role anon;
