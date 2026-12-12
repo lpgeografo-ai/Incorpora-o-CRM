@@ -23,6 +23,7 @@ export type Projeto = {
   area_terreno_m2: number | null; area_construida_total_m2: number | null
   rtp_id: string | null; rte_id: string | null
   pre_analise: Record<string, 'sim' | 'nao' | ''>
+  checklist_tecnico: Record<string, 'sim' | 'nao' | 'na'> | null
   proximo_passo: string | null; proximo_passo_em: string | null
   simulacao: Record<string, unknown>
   observacoes: string | null; criado_em: string

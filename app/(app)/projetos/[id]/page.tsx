@@ -16,8 +16,9 @@ import PreAnaliseForm from './PreAnaliseForm'
 import Simulador from './Simulador'
 import Documentos from './Documentos'
 import Honorarios from './Honorarios'
+import Tecnico from './Tecnico'
 
-const ABAS = [['resumo', 'Resumo'], ['pre', 'Pré-análise'], ['simulacao', 'Simulação'], ['documentos', 'Documentos'], ['tarefas', 'Tarefas'], ['honorarios', 'Honorários'], ['historico', 'Histórico']] as const
+const ABAS = [['resumo', 'Resumo'], ['pre', 'Pré-análise'], ['simulacao', 'Simulação'], ['tecnico', 'Orçamento e técnica'], ['documentos', 'Documentos'], ['tarefas', 'Tarefas'], ['honorarios', 'Honorários'], ['historico', 'Histórico']] as const
 
 export default async function ProjetoPage({ params, searchParams }: PageProps<'/projetos/[id]'>) {
   const { id } = await params
@@ -87,12 +88,19 @@ export default async function ProjetoPage({ params, searchParams }: PageProps<'/
           }}
         />
       )}
+      {aba === 'tecnico' && <AbaTecnico projetoId={p.id} linha={p.linha_recurso} respostas={p.checklist_tecnico ?? {}} />}
       {aba === 'documentos' && <AbaDocumentos projetoId={p.id} documentos={documentos} />}
       {aba === 'tarefas' && <AbaTarefas projetoId={p.id} nomes={nomes} equipe={equipe.map((e) => ({ id: e.id, nome: e.nome }))} />}
       {aba === 'honorarios' && <AbaHonorarios projetoId={p.id} />}
       {aba === 'historico' && <AbaHistorico projetoId={p.id} clienteId={c.id} nomes={nomes} />}
     </>
   )
+}
+
+async function AbaTecnico({ projetoId, linha, respostas }: { projetoId: string; linha: Projeto['linha_recurso']; respostas: Record<string, string> }) {
+  const supabase = await createClient()
+  const { data } = await supabase.from('orcamentos').select('id, versao, status, custo_total_producao, prazo_meses').eq('projeto_id', projetoId).order('versao', { ascending: false })
+  return <Tecnico projetoId={projetoId} linha={linha} respostas={respostas} versoes={data ?? []} />
 }
 
 async function AbaDocumentos({ projetoId, documentos }: { projetoId: string; documentos: Documento[] }) {

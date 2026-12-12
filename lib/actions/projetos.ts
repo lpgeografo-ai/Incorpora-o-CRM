@@ -12,6 +12,7 @@ import { hojeBrasil, somarDias, somarMeses } from '@/lib/dominio/datas'
 import { motivoInovador } from '@/lib/dominio/sistemas'
 import { simular, type EntradaSimulacao } from '@/lib/dominio/simulador'
 import { ITENS_PRE_ANALISE } from '@/lib/dominio/preAnalise'
+import { ITENS_TECNICOS } from '@/lib/dominio/checklistTecnico'
 import { booleano, data, erro, inteiro, numero, texto, type Resultado } from './form'
 
 const recarregar = (id: string) => { revalidatePath(`/projetos/${id}`); revalidatePath('/projetos'); revalidatePath('/painel') }
@@ -147,6 +148,17 @@ export async function salvarPreAnalise(_prev: Resultado, fd: FormData): Promise<
   if (error) return erro(error.message)
   recarregar(id)
   return { ok: true, mensagem: 'Pré-análise salva.' }
+}
+
+export async function salvarChecklistTecnico(_prev: Resultado, fd: FormData): Promise<Resultado> {
+  await exigirPerfil()
+  const id = texto(fd, 'id')!
+  const respostas = Object.fromEntries(ITENS_TECNICOS.map((i) => [i.codigo, texto(fd, i.codigo) ?? '']).filter(([, v]) => v))
+  const supabase = await createClient()
+  const { error } = await supabase.from('projetos').update({ checklist_tecnico: respostas }).eq('id', id)
+  if (error) return erro(error.message)
+  recarregar(id)
+  return { ok: true, mensagem: 'Conferência técnica salva.' }
 }
 
 export async function salvarSimulacao(projetoId: string, entrada: EntradaSimulacao): Promise<Resultado> {
