@@ -14,7 +14,7 @@
 | Papéis | **Sócio** (equipe, papéis, tabelas de referência e parâmetros) e **colaborador** (CRM, orçamentos, CUB mensal). |
 | Regras da Caixa | Fonte: cartilha Habitação PF **v12 (dez/2025)**, que substitui a v10, resumida em [`caixa/regras-cartilha.md`](caixa/regras-cartilha.md). Toda regra vira parâmetro editável ou validação com mensagem que cita a regra. |
 | Usuários | Só o escritório do dono do projeto. |
-| CUB | Guardar **com e sem desoneração**; o usuário escolhe por orçamento (com padrão configurável). |
+| CUB | O escritório orça **sem desoneração** (padrão). O sistema guarda as duas colunas, mas só a sem desoneração é importada automaticamente. Escritório **não é associado** do Sinduscon (sem acesso à área de associados). |
 | Base de código | Reaproveitar **lpgeografo-ai/eco-crm** (CRM) e **lpgeografo-ai/nivo** (auth, admin/portal, documentos, PDF, cron, Supabase/Vercel). Projeto novo e independente: não compartilha banco nem deploy com eles. |
 | Stack | Next.js (mesma versão do Nivo, ler `node_modules/next/dist/docs/` antes de codar), Supabase, Vercel, Tailwind, @react-pdf/renderer. |
 
@@ -76,8 +76,8 @@ Mesma identificação + datas (contratação, início, término previsto, levant
 - **Fonte única automatizável: Sinduscon-SP.** A CBIC (cub.org.br) não publica SP.
 - Página `sindusconsp.com.br/servicos/cub/`: mostra no HTML (cards, sem tabela) só o **R8-N com e sem desoneração** e o mês.
 - Planilha mensal (botão "Download da série histórica", `wp-content/uploads/AAAA/MM/Cub-Serie-Historica-<Mês>-<AA>.xlsx`): **19 tipos, só sem desoneração**, série desde 2007 (bloco GLOBAL). Ler o link do botão em vez de montar a URL.
-- **Com desoneração**, só o R8-N é público. Os demais tipos desonerados entram por cadastro manual com lembrete no painel (eventual estimativa pela razão do R8-N sempre marcada como "estimado").
-- Rotina: cron da Vercel nos primeiros dias do mês → baixa a planilha → confere o R8-N com a página → grava em `cub_sp` com origem "automática" → registra em `cub_importacoes` → aviso no painel; falha gera alerta e o cadastro manual continua disponível.
+- **Com desoneração**, só o R8-N é público. Como o escritório orça sem desoneração, essa coluna fica para cadastro manual eventual, sem lembrete.
+- Rotina: cron da Vercel nos primeiros dias do mês → baixa a planilha → confere o R8-N com a página → grava em `cub_sp` com origem "automática" → registra em `cub_importacoes` (migração 0008) → aviso no painel; falha gera alerta e o cadastro manual continua disponível. Primeira carga: a série histórica inteira da mesma planilha.
 
 ## 4. Módulos do MVP
 

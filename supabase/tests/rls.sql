@@ -96,6 +96,11 @@ do $$ begin
   if not exists (select 1 from public.tipos_documento where codigo = 'cihar') then raise exception 'tipo cihar ausente'; end if;
 end $$;
 
+-- 4e) CUB sem desoneração como padrão (migração 0008)
+do $$ begin
+  if (select cub_desonerado_padrao from public.parametros) then raise exception 'padrão deveria ser sem desoneração'; end if;
+end $$;
+
 -- 5) anon não vê nada
 reset role;
 set role anon;
