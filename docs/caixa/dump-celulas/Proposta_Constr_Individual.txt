@@ -1,0 +1,859 @@
+F1	endfim3
+AX1	endfim4
+BA1	=Lista!A1
+BB1	=Lista!B1
+BC1	=Lista!C1
+BD1	=Lista!E1
+BE1	=Lista!G1
+BF1	=Lista!H1
+BG1	=Lista!I1
+BH1	=Lista!J1
+BI1	=Lista!K1
+BJ1	=Lista!L1
+BK1	=Lista!M1
+A2	resp
+B2	ocultar
+C2	lista
+D2	form
+E2	end
+BA2	=Lista!A2
+BB2	=Lista!B2
+BC2	=Lista!C2
+BD2	=Lista!F2
+BE2	=Lista!G2
+BF2	=Lista!H2
+BG2	=Lista!I2
+BH2	=Lista!J2
+BI2	=Lista!K2
+BJ2	=Lista!L2
+BK2	=Lista!M2
+BL2	=Lista!N2
+BM2	=Lista!O2
+BN2	=Lista!P2
+BO2	=Lista!Q2
+BP2	=Lista!E2
+BQ2	=Lista!D2
+T3	Modelos Padronizados Caixa
+BA3	=Lista!A3
+BB3	=Lista!B3
+BC3	=Lista!C3
+BD3	=Lista!F3
+BE3	=Lista!G3
+BF3	=Lista!H3
+BG3	=Lista!I3
+BH3	=Lista!J3
+BI3	=Lista!K3
+BJ3	=Lista!L3
+BK3	=Lista!M3
+BL3	=Lista!N3
+BM3	=Lista!O3
+BN3	=Lista!P3
+BO3	=Lista!Q3
+BP3	=Lista!E3
+BQ3	=Lista!D3
+A4	1
+T4	Orientações para Preenchimento
+BA4	=Lista!A4
+BB4	=Lista!B4
+BC4	=Lista!C4
+BD4	=Lista!F4
+BE4	=Lista!G4
+BF4	=Lista!H4
+BG4	=Lista!I4
+BH4	=Lista!J4
+BI4	=Lista!K4
+BJ4	=Lista!L4
+BK4	=Lista!M4
+BL4	=Lista!N4
+BM4	=Lista!O4
+BN4	=Lista!P4
+BO4	=Lista!Q4
+BP4	=Lista!E4
+BQ4	=Lista!D4
+A5	proposta
+T5	(versão com macros, testadas nas versões Excel 2003 a 2013)
+BA5	=Lista!A5
+BB5	=Lista!B5
+BC5	=Lista!C5
+BD5	=Lista!F5
+BE5	=Lista!G5
+BF5	=Lista!H5
+BG5	=Lista!I5
+BH5	=Lista!J5
+BI5	=Lista!K5
+BJ5	=Lista!L5
+BK5	=Lista!M5
+BL5	=Lista!N5
+BM5	=Lista!O5
+BN5	=Lista!P5
+BO5	=Lista!Q5
+BP5	=Lista!E5
+BQ5	=Lista!D5
+G6	Prezado(a) Proponente, RT ou Credenciado(a),
+BA6	=Lista!A6
+BB6	=Lista!B6
+BC6	Outros
+BD6	=Lista!F6
+BE6	=Lista!G6
+BF6	=Lista!H6
+BI6	=Lista!K6
+BK6	=Lista!M6
+BL6	=Lista!N6
+BM6	=Lista!O6
+BP6	=Lista!E6
+BQ6	=Lista!D6
+BA7	=Lista!A10
+BB7	=Lista!B7
+BD7	=Lista!F7
+BE7	=Lista!G7
+BF7	=Lista!H7
+BP7	=Lista!E7
+BQ7	=Lista!D7
+G8	Oriente-se pelo seguinte esquema de cores para o preenchimento de informações:
+BB8	=Lista!B8
+BC8	=Lista!C8
+BD8	=Lista!F8
+BE8	=Lista!G8
+BF8	=Lista!H11
+BP8	=Lista!E8
+BB9	=Lista!B12
+BD9	=Lista!F9
+BE9	=Lista!G9
+BP9	=Lista!E9
+O10	utilize os campos em roxo claro; se houver borda laranja, selecione uma opção pré-cadastrada; quando for borda cinza, digite a informação solicitada.
+BE10	=Lista!G10
+BP10	=Lista!E10
+BE11	=Lista!G11
+BP11	=Lista!E11
+BP12	=Lista!E12
+BP13	=Lista!E13
+BP14	=Lista!E14
+BP15	=Lista!E15
+BP16	=Lista!E16
+G18	Não modifique nada em campos de outras cores (branco, cinza, preto, hachurado...): eles podem conter fórmulas importantes, que invalidem o modelo se forem apagados.
+G20	Proposta de Construção Individual - CAIXA
+G22	1
+K22	Observações:
+G24	1.01
+K24	Todos os campos em roxo claro e os campos de "IDENTIFICAÇÃO" precisam estar preenchidos. A ausência dessas informações, bem como a ausência das assinaturas do proponente e do Responsável Técnico pela execução da obra invalidam esse documento.
+G25	1.02
+K25	Para o correto funcionamento do formulário é necessário permitir que as macros sejam habilitadas.
+G26	1.03
+K26	Os documentos devem ser entregues em arquivo digital e também impressos e assinados.
+G27	1.04
+K27	Este arquivo foi protegido com senha para evitar alterações acidentais em campos indevidos. Só devem ser preenchidos os campos em roxo claro.  Este modelo consolida a sua proposta de financiamento, qualquer alteração indevida poderá invalidá-la ou resultar em resultar em negativa de financiamento.
+G28	1.05
+K28	Sugerimos sempre guardar o arquivo original em uma pasta segura e preencher uma cópia deste no formato "xlsb", de forma a garantir a existência de um modelo válido, no caso de um erro qualquer no preenchimento dos dados.
+G29	1.06
+K29	Em caso de dúvidas, solicite outro formulário original à sua Agência/SR/CCA de atendimento.
+G30	1.07
+K30	No caso de financiamento de unidades isoladas com finalidade Residencial, não serão aceitas as propostas que componham empreendimentos ou que sejam de uso misto (residencial e comercial).
+A34	=MATCH("mtde",E:E,0)
+B34	=MATCH("endfim2",E:E,0)
+A35	resp
+B35	ocultar
+C35	lista
+D35	form
+E35	end
+AP35	Grau de sigilo
+B36	=MATCH(MAX(C38:C265),C38:C265,0)+5
+C36	=MATCH("D",D38:D265,0)+5
+D36	=MAX(C38:#NAME?)
+AP36	=IF(#NAME?="","#PÚBLICO","#EXTERNO.CONFIDENCIAL")
+BA36	=COUNTBLANK(AB36:AN36)
+BB36	=TEXT(AB36,"0000")&"."&TEXT(AD36,"0000")&"."&TEXT(AF36,"000000000")&"."&TEXT(AJ36,"0000")&"."&TEXT(AL36,"00")&"."&TEXT(AM36,"00")&"."&TEXT(AN36,"00")
+U38	Proposta de Construção Individual
+U39	Construção em Terreno Próprio e Aquisição de Terreno e Construção
+F41	IDENTIFICAÇÃO
+G43	Proponente
+Y43	E-mail
+AK43	CPF/CNPJ Prop.
+AQ43	Telefone Prop.
+G46	RT pelo Proj. Arquit./Edif. – RTP
+Q46	E-mail – RTP
+AB46	Nº CAU/CREA/CFT–RTP
+AI46	UF
+AK46	CPF – RTP
+AQ46	Telefone – RTP
+G49	RT pela Execução de Obras. – RTE
+Q49	E-mail – RTE
+AB49	Nº CAU/CREA/CFT–RTE
+AI49	UF
+AK49	CPF – RTE
+AQ49	Telefone – RTE
+BT51	Aço estrutural e Blocos de Vedação - Convencional;Alvenaria estrutural - Convencional;Estrutura de concreto e blocos de vedação - Convencional;Paredes de concreto NBR 16055/NBR 16475 - Convencional;Estrutura de Madeira com Blocos de Vedação - Convencional;Wood Framing - Inovador;Madeira (como compon
+G52	Identificação do imóvel proposto
+G53	Endereço
+AJ53	Complemento
+G55	Bairro
+V55	CEP
+AA55	Município
+AV55	UF
+G57	Matrícula
+M57	ORI (Registro de Imóveis)
+T57	Coordenadas (Graus°, Min', S'')
+AD57	Construtora (se houver)
+AK57	CNPJ
+AQ57	Finalidade
+C58	=IF(AQ58="Aq.Terreno e Constr.",1,IF(AQ58="Constr.Terr.Próprio",2,IF(AQ58="Ampliação",3,IF(AQ58="Melhoria",4,0))))
+AC58	W
+E59	endfim2
+F60	DOCUMENTAÇÃO PARA ANÁLISE TÉCNICA
+G62	Documentação básica 
+A63	4
+B63	Falta
+C63	4
+D63	Falta
+E63	=IF(A63=4," ","")
+F63	=IF(C63=4," ","")
+G63	Certidão de Matrícula do Imóvel
+W63	=IF(Q63="Falta","Item Obrigatório","")
+AC63	Projeto Legal/Arquit. c/ divisões
+AR63	=IF(AL63="Falta","Item Obrigatório","")
+A64	1
+B64	Sim
+E64	=IF(A64=4," ","")
+F64	=IF(C64=4," ","")
+G64	Alvará/Licença da Obra
+W64	=IF(Q64="Não apresentado","Obrigatório 1ª desembolso","")
+AC64	Data de validade
+AL64	Terreno é próprio
+BQ64	Documentação Complementar, para análise de propostas com
+Sistemas Construtivos Inovadores
+A65	1
+B65	Sim
+E65	=IF(A65=4," ","")
+F65	=IF(A64=1," ","")
+G65	ART/RRT/TRT de Proj. Arquitetura
+W65	=IF(Q65="Não apresentado","Item Obrigatório","")
+AC65	Número
+A66	1
+B66	Sim
+E66	=IF(A66=4," ","")
+F66	=IF(A65=1," ","")
+G66	ART/RRT/TRT de Exec. de Obra
+W66	=IF(Q66="Não apresentado","Item Obrigatório","")
+AC66	Número
+AO66	=IF($Q$67="Não apresentado","Obrigatório para análise da proposta.","")
+G67	Projeto Legal Aprovado
+BQ67	DATec válido (podem ser consultados no seguinte endereço: https://pbqp-h.mdr.gov.br/tipo-documento/datecs/);
+Termo de Ciência e responsabilidade de Manutenção - MO41235; 
+Termo de Compromisso e Garantia - Unidade Isolada - MO41234;
+Termo de Cessão de Tecnologia (caso o construtor não seja o detentor
+E68	endfim0
+F68	=IF(A66=1," ","")
+G69	Projeto
+G70	Preencher seguindo requisitos estritamente técnicos de engenharia e arquitetura, para evitar divergência com a análise e consequente revisão da proposta
+C71	=IF(C58=1,1,"")
+G71	Características, Áreas e Valores
+G72	Área Coberta Padrão
+N72	Área Permeável
+U72	Área Acessória Coberta
+AC72	Área Construída Total
+AJ72	Área do Terreno
+AQ72	Valor Proposto Terreno
+BB72	=IF(G75="",0,IF(LEFT(G75,4)="Conv",1,IF(LEFT(G75,4)="Inov",2,3)))
+BC72	=IF(BB72<2,""," ")
+M73	m²
+T73	m²
+AB73	m²
+AC73	=G73+U73
+AI73	m²
+AP73	m²
+AQ73	R$
+G74	Destinação do Imóvel
+AC74	Valor Proposto Imóvel
+AJ74	R$
+AK74	1
+AX74	=IF((OR($AK$74="",$AK$74=0,$AK$74=1)),"<==Informar Valor.","")
+G75	Sistema Construtivo
+G76	Nº DATec
+S76	Detentor do DATec
+G77	Data Validade do DATec
+S77	Nome do DATec
+G78	Necessário apresentar documentação adicional para validação pela CIHAR de vicnulação da Proposta - Verificar documentação na Cartilha Habitação PF no site da CAIXA (https://www.caixa.gov.br/voce/habitacao/construcao/Paginas/default.aspx)  ou na sua unidade de relacionamento.
+G79	Nº Norma ABNT
+Q79	Título da norma
+G80	Especificar sistema construtivo (Detalhar composição das vedações verticais e limitações de uso conforme norma ABNT ou DATec).
+G81	Existe previsão de uso de EPS como elemento, componente, sistema na sua obra?
+AF81	Montagem/fabricação das paredes
+G82	Informe o nome da empresa/sistemista fornecedora do componente, elemento ou sistema que compoe a solução com EPS:
+G84	As paredes tem função estrutural?
+V84	Tipo de Fôrmas?
+AF84	As fôrmas permanecem nas paredes acabadas?
+G85	Nº DATec
+S85	Detentor do DATec
+G86	Especificar sistema construtivo (descrever composição das vedações verticais, indicar limitações de uso)
+G89	=IF(BB72=0,"",IF(BB72=1,"Convencional: Certifique-se que a solução atende a norma indicada.",IF(BB72=2,"Inovador: Obrigatória apresentação de Documentação Complementar para análise","Outros: Certifique-se que a solução proposta atende a norma indicada e condições de uso.")))
+AH89	Apresentou Doc. Complem. Sistema Inovador? 
+G90	Observação: Para prosseguir com a análise é necessária manifestação favorável da CIHAR de vinculação da Proposta.
+G91	Certifique-se de que a solução atende as normas da ABNT (exemplo NBR 16055, NBR 17071, etc), caso contrário escolha a opção "Inovador:especificar sistema" no campo de Sistema Construtivo. Em caso de dúvidas consulte a cartilha Habitação PF no site da CAIXA (https://www.caixa.gov.br/voce/habitacao/co
+G92	Atualmente as normas de paredes de concreto publicadas pela ABNT não abrangem soluções que prevejam a permanência das fôrmas nas paredes acabadas (exemplo BNR 16055, NBR 17071 etc), tais soluções são inovadoras. Para que a CAIXA possa financiar imóveis com soluções inovadoras é necessário que a segu
+G93	Optante pelo Selo Casa Azul - Unidade Isolada?
+AE93	Apresentou docum. Complementar Selo?
+E94	endfim0
+G95	Memorial Descritivo - Discriminar a solução prevista em projeto para caracterizar o padrão do acabamento
+BB95	=Lista!R2
+G96	Padrão  Acabamento
+AC96	Implantação/Inserção
+BB96	=Lista!R3
+G97	Cobertura
+V97	Teto
+AC97	Pavtos.
+AF97	Quartos
+AI97	Suítes
+AL97	Salas
+AO97	Vagas
+AR97	Tipo de Vagas
+BB97	=Lista!R4
+BB98	=Lista!R5
+G99	Acabamento Paredes Externas
+V99	Louças e Metais
+AC99	Á. Serviço
+AI99	Cozinha
+BB99	=Lista!R6
+BB100	=Lista!R7
+G101	Acabamento Paredes Internas
+V101	Pards./Painéis Á. Secas
+AC101	Calefação 
+AI101	Água Quente
+AP101	Itens Sustentabilid.
+BB101	=Lista!R8
+AX102	=IF(AP102="Sim","Caso deseje, solicite análise para certificação Selo Casa Azul CAIXA - Unidade Isolada","")
+BB102	=Lista!R9
+G103	Revest.Parede.Á.Molhadas
+O103	Revest.Piso Á.Secas
+V103	Revest.Piso Á.Molhadas
+AC103	Divisão Interna (listar os ambientes previstos no projeto)
+BB103	=Lista!R10
+BB104	=Lista!R11
+G105	Esquadrias Externas
+O105	Esquadrias Internas
+V105	Abastecimento d'Água
+BB105	=Lista!R12
+AC106	Outros (Especificar)
+BB106	=Lista!R13
+G107	Drenagem
+O107	Coleta/Tratmto. Esgoto
+V107	Ger. Alternt. de Energia
+BB107	=Lista!R14
+BB108	=Lista!R15
+G109	A solução de Coleta/Tratamento de esgoto atende aos requisitos de Localização e Distância previstos na NBR 17076?
+G110	A solução projetada prevê mecanismos e/ou elementos que impeçam a interferência, contaminação e/ou prejuízo as estruturas existentes?
+BP110	=IF(AR109="Não","<== Resposta obrigatória.","")
+G111	=IF(AR110="Sim","Descreva os mecanismos ou elementos da solução de Coleta/Tratamento de esgoto que impeçam a interferência, contaminação e/ou prejuízo as estruturas existentes.","A solução de Coleta/Tratamento de esgoto precisa atender aos requisitos de Localização e Distância previstos na NBR 17076
+AX112	=IF($AR$110="Sim","<== Descrição obrigatória.","")
+E113	endfim0
+G114	Custos - Para subsidiar a análise de viabilidade econômico-financeira, incluir os custos de todos os serviços necessários à execução do imóvel aqui
+E116	endfim0
+G117	Serviços componentes do projeto/custo referencial adotado
+G118	Item
+I118	Serviços
+X118	Custos Propostos
+AN118	Incidências aceitáveis
+X119	Incidência
+AB119	Custos [R$]
+AI119	% Ac.
+AN119	Mínimo [%]
+AS119	Máximo [%]
+G120	1
+I120	Barracão+lig. provisórias(água/luz)+projetos/aprovs.
+X120	=IFERROR(100*AB120/$AB$140,0)
+AI120	=X120
+AN120	1.13
+AS120	3.97
+AX120	=IF(X120=0,"",IF(X120>AS120,"Excede máximo - justifique",IF(X120<AN120,"Abaixo do mínimo","OK")))
+G121	=G120+1
+I121	Infraestrutura (estacas, brocas, baldrames, sapatas)
+X121	=IFERROR(100*AB121/$AB$140,0)
+AI121	=X121+AI120
+AN121	3.07
+AS121	7.43
+AX121	=IF(X121=0,"",IF(X121>AS121,"Excede máximo - justifique",IF(X121<AN121,"Abaixo do mínimo","OK")))
+G122	=G121+1
+I122	Supraestrutura (Vigas, pilares, cintas, escadas)
+X122	=IFERROR(100*AB122/$AB$140,0)
+AI122	=X122+AI121
+AN122	12.17
+AS122	17.67
+AX122	=IF(X122=0,"",IF(X122>AS122,"Excede máximo - justifique",IF(X122<AN122,"Abaixo do mínimo","OK")))
+G123	=G122+1
+I123	Paredes e Painéis
+X123	=IFERROR(100*AB123/$AB$140,0)
+AI123	=X123+AI122
+AN123	4.8
+AS123	10.67
+AX123	=IF(X123=0,"",IF(X123>AS123,"Excede máximo - justifique",IF(X123<AN123,"Abaixo do mínimo","OK")))
+G124	=G123+1
+I124	Esquadrias
+X124	=IFERROR(100*AB124/$AB$140,0)
+AI124	=X124+AI123
+AN124	4.16
+AS124	13.27
+AX124	=IF(X124=0,"",IF(X124>AS124,"Excede máximo - justifique",IF(X124<AN124,"Abaixo do mínimo","OK")))
+G125	=G124+1
+I125	Vidros e Plásticos
+X125	=IFERROR(100*AB125/$AB$140,0)
+AI125	=X125+AI124
+AN125	0
+AS125	2.45
+AX125	=IF(X125=0,"",IF(X125>AS125,"Excede máximo - justifique",IF(X125<AN125,"Abaixo do mínimo","OK")))
+G126	=G125+1
+I126	Coberturas (estrutura e telhas)
+X126	=IFERROR(100*AB126/$AB$140,0)
+AI126	=X126+AI125
+AN126	0
+AS126	12.94
+AX126	=IF(X126=0,"",IF(X126>AS126,"Excede máximo - justifique",IF(X126<AN126,"Abaixo do mínimo","OK")))
+G127	=G126+1
+I127	Impermeabilizações
+X127	=IFERROR(100*AB127/$AB$140,0)
+AI127	=X127+AI126
+AN127	0
+AS127	10.1
+AX127	=IF(X127=0,"",IF(X127>AS127,"Excede máximo - justifique",IF(X127<AN127,"Abaixo do mínimo","OK")))
+G128	=G127+1
+I128	Revestimentos Internos
+X128	=IFERROR(100*AB128/$AB$140,0)
+AI128	=X128+AI127
+AN128	6.81
+AS128	9.32
+AX128	=IF(X128=0,"",IF(X128>AS128,"Excede máximo - justifique",IF(X128<AN128,"Abaixo do mínimo","OK")))
+G129	=G128+1
+I129	Forros
+X129	=IFERROR(100*AB129/$AB$140,0)
+AI129	=X129+AI128
+AN129	0
+AS129	2.18
+AX129	=IF(X129=0,"",IF(X129>AS129,"Excede máximo - justifique",IF(X129<AN129,"Abaixo do mínimo","OK")))
+G130	=G129+1
+I130	Revestimentos Externos
+X130	=IFERROR(100*AB130/$AB$140,0)
+AI130	=X130+AI129
+AN130	3.87
+AS130	5.3
+AX130	=IF(X130=0,"",IF(X130>AS130,"Excede máximo - justifique",IF(X130<AN130,"Abaixo do mínimo","OK")))
+G131	=G130+1
+I131	Pinturas
+X131	=IFERROR(100*AB131/$AB$140,0)
+AI131	=X131+AI132
+AN131	3.63
+AS131	6.47
+AX131	=IF(X131=0,"",IF(X131>AS131,"Excede máximo - justifique",IF(X131<AN131,"Abaixo do mínimo","OK")))
+G132	=G131+1
+I132	Pisos
+X132	=IFERROR(100*AB132/$AB$140,0)
+AI132	=X132+AI130
+AN132	8.41
+AS132	11.51
+AX132	=IF(X132=0,"",IF(X132>AS132,"Excede máximo - justifique",IF(X132<AN132,"Abaixo do mínimo","OK")))
+G133	=G132+1
+I133	Acabamentos (soleiras, rodapés, peitoril etc.)
+X133	=IFERROR(100*AB133/$AB$140,0)
+AI133	=X133+AI131
+AN133	1.01
+AS133	1.38
+AX133	=IF(X133=0,"",IF(X133>AS133,"Excede máximo - justifique",IF(X133<AN133,"Abaixo do mínimo","OK")))
+G134	=G133+1
+I134	Instalações Elétricas e Telefônicas
+X134	=IFERROR(100*AB134/$AB$140,0)
+AI134	=X134+AI133
+AN134	3.75
+AS134	4.85
+AX134	=IF(X134=0,"",IF(X134>AS134,"Excede máximo - justifique",IF(X134<AN134,"Abaixo do mínimo","OK")))
+G135	=G134+1
+I135	Instalações Hidráulicas
+X135	=IFERROR(100*AB135/$AB$140,0)
+AI135	=X135+AI134
+AN135	3.63
+AS135	4.27
+AX135	=IF(X135=0,"",IF(X135>AS135,"Excede máximo - justifique",IF(X135<AN135,"Abaixo do mínimo","OK")))
+G136	=G135+1
+I136	Instalações: Esgoto e Águas Pluviais
+X136	=IFERROR(100*AB136/$AB$140,0)
+AI136	=X136+AI135
+AN136	3.65
+AS136	4.3
+AX136	=IF(X136=0,"",IF(X136>AS136,"Excede máximo - justifique",IF(X136<AN136,"Abaixo do mínimo","OK")))
+G137	=G136+1
+I137	Louças e Metais
+X137	=IFERROR(100*AB137/$AB$140,0)
+AI137	=X137+AI136
+AN137	4.14
+AS137	4.87
+AX137	=IF(X137=0,"",IF(X137>AS137,"Excede máximo - justifique",IF(X137<AN137,"Abaixo do mínimo","OK")))
+G138	=G137+1
+I138	Complementos (limpeza final e calafete)
+X138	=IFERROR(100*AB138/$AB$140,0)
+AI138	=X138+AI137
+AN138	0.24
+AS138	2.29
+AX138	=IF(X138=0,"",IF(X138>AS138,"Excede máximo - justifique",IF(X138<AN138,"Abaixo do mínimo","OK")))
+G139	=G138+1
+I139	Outros (discriminar em Serviços Adicionais, abaixo)
+X139	=IFERROR(100*AB139/$AB$140,0)
+AB139	=$Z$159
+AI139	=X139+AI138
+AN139	0
+AS139	10
+AX139	=IF(X139=0,"",IF(X139>AS139,"Excede máximo - justifique",IF(X139<AN139,"Abaixo do mínimo","OK")))
+G140	TOTAIS
+S140	Custo Total de Serviços
+AB140	=SUM(AB120:AH139)
+AI140	Executor da obra
+BP140	=IF($BE$141="","<--Obrigatório indicar o tipo de Executor da obra","")
+S141	BDI
+AB141	=X141*AB140%
+AN141	=IF(AN140="Construtora",18,(IF(AN140="Profissional Autônomo",6,(IF(AN140="","",0)))))
+BP141	=IF(#NAME?="","<--Para validar BDI indique o tipo de executor",(IF(#NAME?>#NAME?,"<--BDI ultrapassa limite de referência, necessário justificar","OK")))
+S142	Custo Total com BDI
+AB142	=AB141+AB140
+E143	endfim0
+G144	Outros  - Serviços adicionais (descrever custos não contemplados nas referências como demolições, fundações especiais, contenções, elevadores, piscinas etc.)
+G147	Serviços adicionais (descrever custos não contemplados nos custos referenciais como demolições, fundações especiais, contenções excepcionais, elevadores, piscinas etc.)
+G148	Item
+I148	Serviços
+Z148	Custos [R$]
+AG148	Resumo dos custos
+AP148	Totais
+AT148	Unitário/m²
+C149	=IF(C58=1,1,"")
+G149	1
+AG149	Valor do Terreno
+AP149	=AR73
+AT149	=IF(AJ73=0,0,AR73/AJ73)
+G150	=G149+1
+AG150	Custo Total de Serviços
+AP150	=AB140
+AT150	=IF(AC73=0,0,AP150/AC73)
+G151	=G150+1
+AG151	Custo Total de Serviços c/ BDI
+AP151	=AB142
+AT151	=IF(AC73=0,0,AP151/AC73)
+G152	=G151+1
+AG152	Custo Total de Produção
+AP152	=AP149+AP151
+AT152	=IF(AC73=0,0,AP152/AC73)
+G153	=G152+1
+AG153	Justificativas para itens fora das referências de incidência no orçamento acima
+G154	=G153+1
+G155	=G154+1
+G156	=G155+1
+G157	=G156+1
+BF157	=IF(AK74=0,"",IF(AK74<=264000,23,IF(AK74>500000,14,IF(AK74>264000,17,""))))
+G158	=G157+1
+BB158	Etapa que alcança 100%
+BD158	=VLOOKUP(100,BD165:$BM$189,9,0)
+BF158	=VLOOKUP(100,BF165:$BM$189,7,0)
+BH158	=VLOOKUP(100,BH165:$BM$189,5,0)
+G159	TOTAIS
+Z159	=SUM(Z149:AE158)
+BD159	=VLOOKUP(100,BD165:BL189,5,0)
+G160	Prazo de Construção, Percentual Pré-executado, Cronograma
+BB160	Cronograma Físico Financeiro
+G161	Prazo proposto para a Execução da obra
+W161	meses
+Z161	=IF(#NAME?="","",IF(#NAME?>$BD$158,"ATENÇÃO",(IF(#NAME?<$BH$158,"ATENÇÃO",(IF(#NAME?>24,"ATENÇÃO",""))))))
+AG161	Percentual de Obra Pré-Executado (Etapa 0) %
+AX161	=IF($AS$161>70,"<--Ultrapassa limite permitido","ok")
+AY161	=IF(AS161=0,"",(IF(AS161>70,"Ultrapassa limite","")))
+BD161	Acumulado
+BJ161	Simples
+BL161	Valor Curva Normal
+G162	=IF($T$161="","",(IF($T$161>24,"Prazo de Construção ultrapassa o limite contratual, a proposta é inviável.",IF($T$161>$BD$158,"Prazo maior que as referências, necessário informar justificativa técnica para análise da proposta.",(IF($T$161<$BH$158,"Prazo menor que as referências, avalie se está corre
+BB162	Etapa
+BD162	Lento
+BF162	Normal
+BH162	Rápido
+BJ162	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH162,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD162,(IF(#NAME?<=($BF$158),BF162,BF162)))))))))
+G163	Tem Justificativa?
+Q163	=IF(M163="Sim","Justifique adoção do prazo proposto.",(IF(M163="Não","Ajuste o Prazo da sua obra.",IF(#NAME?>24,"Ajuste o Prazo da sua obra.",""))))
+BP163	=IF(#NAME?="","","<== Preenchimento obrigatório.")
+G164	Descrição das obras pre-existentes, se for o caso.
+AD164	Etapa
+AI164	% Acumulado Proposto
+AP164	Curva de Referência -  % Acumulado
+AD165	0
+AI165	=AS161
+AP165	=BF165
+BB165	0
+BD165	0
+BF165	0
+BH165	0
+BJ165	=IF($AQ$192=0,0,(IF($AQ$192<$BH$158,BH165,(IF($AQ$192>$BD$158,0,(IF($AQ$192>($BF$158+2),BD165,(IF($AQ$192<=($BF$158-2),BH165,BF165)))))))))
+BL165	0
+BN165	=IF(BH165=100,$BB165,0)
+AD166	=IF(AD165="","",IF(AD165+1<=$T$161,AD165+1,""))
+AP166	=BF166
+AX166	=IF($AI166=0,"",IF($AS$161>0,IF(($AI166-$AI165>$BF$157),"Excede limite da etapa","OK"),((IF($AI166>$BH166,"Supera o limite",(IF($AI166<$BD166,"Abaixo do mínimo","OK")))))))
+BA166	=IF(L165=0,BF166,IF(AS161>BF166,(BF167-L165),(BF166-L165)))
+BB166	1
+BD166	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2ab62510>
+BF166	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a968a50>
+BH166	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a968b90>
+BJ166	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH166,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD166,(IF(#NAME?<=($BF$158),BH166,BF166)))))))))
+BL166	1
+BN166	=IF(BH166=100,$BB166,0)
+AD167	=IF(AD166="","",IF(AD166+1<=$T$161,AD166+1,""))
+AP167	=BF167
+AX167	=IF($AI167=0,"",IF($AS$161>0,IF(($AI167-$AI166>$BF$157),"Excede limite da etapa","OK"),((IF($AI167>$BH167,"Supera o limite",(IF($AI167<$BD167,"Abaixo do mínimo","OK")))))))
+BB167	2
+BD167	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2ab7bce0>
+BF167	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2ab7bbb0>
+BH167	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2aaed010>
+BJ167	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH167,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD167,(IF(#NAME?<=($BF$158),BH167,BF167)))))))))
+BL167	2
+BN167	=IF(BH167=100,$BB167,0)
+AD168	=IF(AD167="","",IF(AD167+1<=$T$161,AD167+1,""))
+AP168	=BF168
+AX168	=IF($AI168=0,"",IF($AS$161>0,IF(($AI168-$AI167>$BF$157),"Excede limite da etapa","OK"),((IF($AI168>$BH168,"Supera o limite",(IF($AI168<$BD168,"Abaixo do mínimo","OK")))))))
+BB168	3
+BD168	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2ab5bac0>
+BF168	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a8445a0>
+BH168	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2aa0bd50>
+BJ168	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH168,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD168,(IF(#NAME?<=($BF$158),BH168,BF168)))))))))
+BL168	3
+BN168	=IF(BH168=100,$BB168,0)
+AD169	=IF(AD168="","",IF(AD168+1<=$T$161,AD168+1,""))
+AP169	=BF169
+AX169	=IF($AI169=0,"",IF($AS$161>0,IF(($AI169-$AI168>$BF$157),"Excede limite da etapa","OK"),((IF($AI169>$BH169,"Supera o limite",(IF($AI169<$BD169,"Abaixo do mínimo","OK")))))))
+BA169	=BF169-BD169
+BB169	4
+BD169	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2aa0b750>
+BF169	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f29f18230>
+BH169	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f29f18320>
+BJ169	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH169,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD169,(IF(#NAME?<=($BF$158),BH169,BF169)))))))))
+BL169	4
+BN169	=IF(BH169=100,$BB169,0)
+AD170	=IF(AD169="","",IF(AD169+1<=$T$161,AD169+1,""))
+AP170	=BF170
+AX170	=IF($AI170=0,"",IF($AS$161>0,IF(($AI170-$AI169>$BF$157),"Excede limite da etapa","OK"),((IF($AI170>$BH170,"Supera o limite",(IF($AI170<$BD170,"Abaixo do mínimo","OK")))))))
+BB170	5
+BD170	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2aafeb30>
+BF170	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2aafea50>
+BH170	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a102340>
+BJ170	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH170,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD170,(IF(#NAME?<=($BF$158),BH170,BF170)))))))))
+BL170	5
+BN170	=IF(BH170=100,$BB170,0)
+AD171	=IF(AD170="","",IF(AD170+1<=$T$161,AD170+1,""))
+AP171	=BF171
+AX171	=IF($AI171=0,"",IF($AS$161>0,IF(($AI171-$AI170>$BF$157),"Excede limite da etapa","OK"),((IF($AI171>$BH171,"Supera o limite",(IF($AI171<$BD171,"Abaixo do mínimo","OK")))))))
+BB171	6
+BD171	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a952990>
+BF171	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a952bd0>
+BH171	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2ab87800>
+BJ171	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH171,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD171,(IF(#NAME?<=($BF$158),BH171,BF171)))))))))
+BL171	6
+BN171	=IF(BH171=100,$BB171,0)
+AD172	=IF(AD171="","",IF(AD171+1<=$T$161,AD171+1,""))
+AP172	=BF172
+AX172	=IF($AI172=0,"",IF($AS$161>0,IF(($AI172-$AI171>$BF$157),"Excede limite da etapa","OK"),((IF($AI172>$BH172,"Supera o limite",(IF($AI172<$BD172,"Abaixo do mínimo","OK")))))))
+BB172	7
+BD172	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2ab87750>
+BF172	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a96d1d0>
+BH172	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a96d310>
+BJ172	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH172,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD172,(IF(#NAME?<=($BF$158),BH172,BF172)))))))))
+BL172	7
+BN172	=IF(BH172=100,$BB172,0)
+AD173	=IF(AD172="","",IF(AD172+1<=$T$161,AD172+1,""))
+AP173	=BF173
+AX173	=IF($AI173=0,"",IF($AS$161>0,IF(($AI173-$AI172>$BF$157),"Excede limite da etapa","OK"),((IF($AI173>$BH173,"Supera o limite",(IF($AI173<$BD173,"Abaixo do mínimo","OK")))))))
+BB173	8
+BD173	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2aa69400>
+BF173	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a0d9150>
+BH173	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a0d90d0>
+BJ173	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH173,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD173,(IF(#NAME?<=($BF$158),BH173,BF173)))))))))
+BL173	8
+BN173	=IF(BH173=100,$BB173,0)
+AD174	=IF(AD173="","",IF(AD173+1<=$T$161,AD173+1,""))
+AP174	=BF174
+AX174	=IF($AI174=0,"",IF($AS$161>0,IF(($AI174-$AI173>$BF$157),"Excede limite da etapa","OK"),((IF($AI174>$BH174,"Supera o limite",(IF($AI174<$BD174,"Abaixo do mínimo","OK")))))))
+BB174	9
+BD174	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f29f4b230>
+BF174	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f29f4b2a0>
+BH174	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a960d70>
+BJ174	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH174,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD174,(IF(#NAME?<=($BF$158),BH174,BF174)))))))))
+BL174	9
+BN174	=IF(BH174=100,$BB174,0)
+AD175	=IF(AD174="","",IF(AD174+1<=$T$161,AD174+1,""))
+AP175	=BF175
+AX175	=IF($AI175=0,"",IF($AS$161>0,IF(($AI175-$AI174>$BF$157),"Excede limite da etapa","OK"),((IF($AI175>$BH175,"Supera o limite",(IF($AI175<$BD175,"Abaixo do mínimo","OK")))))))
+BB175	10
+BD175	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a960dd0>
+BF175	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a960e30>
+BH175	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a960e90>
+BJ175	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH175,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD175,(IF(#NAME?<=($BF$158),BH175,BF175)))))))))
+BL175	10
+BN175	=IF(BH175=100,$BB175,0)
+AD176	=IF(AD175="","",IF(AD175+1<=$T$161,AD175+1,""))
+AP176	=BF176
+AX176	=IF($AI176=0,"",IF($AS$161>0,IF(($AI176-$AI175>$BF$157),"Excede limite da etapa","OK"),((IF($AI176>$BH176,"Supera o limite",(IF($AI176<$BD176,"Abaixo do mínimo","OK")))))))
+BB176	11
+BD176	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a960ef0>
+BF176	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a960f50>
+BH176	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a960fb0>
+BJ176	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH176,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD176,(IF(#NAME?<=($BF$158),BH176,BF176)))))))))
+BL176	11
+BN176	=IF(BH176=100,$BB176,0)
+AD177	=IF(AD176="","",IF(AD176+1<=$T$161,AD176+1,""))
+AP177	=BF177
+AX177	=IF($AI177=0,"",IF($AS$161>0,IF(($AI177-$AI176>$BF$157),"Excede limite da etapa","OK"),((IF($AI177>$BH177,"Supera o limite",(IF($AI177<$BD177,"Abaixo do mínimo","OK")))))))
+BB177	12
+BD177	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961010>
+BF177	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961070>
+BH177	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a9610d0>
+BJ177	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH177,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD177,(IF(#NAME?<=($BF$158),BH177,BF177)))))))))
+BL177	12
+BN177	=IF(BH177=100,$BB177,0)
+AD178	=IF(AD177="","",IF(AD177+1<=$T$161,AD177+1,""))
+AP178	=BF178
+AX178	=IF($AI178=0,"",IF($AS$161>0,IF(($AI178-$AI177>$BF$157),"Excede limite da etapa","OK"),((IF($AI178>$BH178,"Supera o limite",(IF($AI178<$BD178,"Abaixo do mínimo","OK")))))))
+BB178	13
+BD178	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a9612b0>
+BF178	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961310>
+BH178	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961370>
+BJ178	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH178,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD178,(IF(#NAME?<=($BF$158),BH178,BF178)))))))))
+BL178	13
+BN178	=IF(BH178=100,$BB178,0)
+AD179	=IF(AD178="","",IF(AD178+1<=$T$161,AD178+1,""))
+AP179	=BF179
+AX179	=IF($AI179=0,"",IF($AS$161>0,IF(($AI179-$AI178>$BF$157),"Excede limite da etapa","OK"),((IF($AI179>$BH179,"Supera o limite",(IF($AI179<$BD179,"Abaixo do mínimo","OK")))))))
+BB179	14
+BD179	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a9613d0>
+BF179	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961430>
+BH179	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961490>
+BJ179	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH179,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD179,(IF(#NAME?<=($BF$158),BH179,BF179)))))))))
+BL179	14
+BN179	=IF(BH179=100,$BB179,0)
+AD180	=IF(AD179="","",IF(AD179+1<=$T$161,AD179+1,""))
+AP180	=BF180
+AX180	=IF($AI180=0,"",IF($AS$161>0,IF(($AI180-$AI179>$BF$157),"Excede limite da etapa","OK"),((IF($AI180>$BH180,"Supera o limite",(IF($AI180<$BD180,"Abaixo do mínimo","OK")))))))
+BB180	15
+BD180	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a9614f0>
+BF180	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961550>
+BH180	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a9615b0>
+BJ180	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH180,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD180,(IF(#NAME?<=($BF$158),BH180,BF180)))))))))
+BL180	15
+BN180	=IF(BH180=100,$BB180,0)
+AD181	=IF(AD180="","",IF(AD180+1<=$T$161,AD180+1,""))
+AP181	=BF181
+AX181	=IF($AI181=0,"",IF($AS$161>0,IF(($AI181-$AI180>$BF$157),"Excede limite da etapa","OK"),((IF($AI181>$BH181,"Supera o limite",(IF($AI181<$BD181,"Abaixo do mínimo","OK")))))))
+BB181	16
+BD181	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961730>
+BF181	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961790>
+BH181	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a9617f0>
+BJ181	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH181,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD181,(IF(#NAME?<=($BF$158),BH181,BF181)))))))))
+BL181	16
+BN181	=IF(BH181=100,$BB181,0)
+AD182	=IF(AD181="","",IF(AD181+1<=$T$161,AD181+1,""))
+AP182	=BF182
+AX182	=IF($AI182=0,"",IF($AS$161>0,IF(($AI182-$AI181>$BF$157),"Excede limite da etapa","OK"),((IF($AI182>$BH182,"Supera o limite",(IF($AI182<$BD182,"Abaixo do mínimo","OK")))))))
+BB182	17
+BD182	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961850>
+BF182	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a9618b0>
+BH182	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961910>
+BJ182	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH182,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD182,(IF(#NAME?<=($BF$158),BH182,BF182)))))))))
+BL182	17
+BN182	=IF(BH182=100,$BB182,0)
+AD183	=IF(AD182="","",IF(AD182+1<=$T$161,AD182+1,""))
+AP183	=BF183
+AX183	=IF($AI183=0,"",IF($AS$161>0,IF(($AI183-$AI182>$BF$157),"Excede limite da etapa","OK"),((IF($AI183>$BH183,"Supera o limite",(IF($AI183<$BD183,"Abaixo do mínimo","OK")))))))
+BB183	18
+BD183	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961970>
+BF183	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a9619d0>
+BH183	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961a30>
+BJ183	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH183,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD183,(IF(#NAME?<=($BF$158),BH183,BF183)))))))))
+BL183	18
+BN183	=IF(BH183=100,$BB183,0)
+AD184	=IF(AD183="","",IF(AD183+1<=$T$161,AD183+1,""))
+AP184	=BF184
+AX184	=IF($AI184=0,"",IF($AS$161>0,IF(($AI184-$AI183>$BF$157),"Excede limite da etapa","OK"),((IF($AI184>$BH184,"Supera o limite",(IF($AI184<$BD184,"Abaixo do mínimo","OK")))))))
+BB184	19
+BD184	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961c10>
+BF184	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961c70>
+BH184	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961cd0>
+BJ184	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH184,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD184,(IF(#NAME?<=($BF$158),BH184,BF184)))))))))
+BL184	19
+BN184	=IF(BH184=100,$BB184,0)
+AD185	=IF(AD184="","",IF(AD184+1<=$T$161,AD184+1,""))
+AP185	=BF185
+AX185	=IF($AI185=0,"",IF($AS$161>0,IF(($AI185-$AI184>$BF$157),"Excede limite da etapa","OK"),((IF($AI185>$BH185,"Supera o limite",(IF($AI185<$BD185,"Abaixo do mínimo","OK")))))))
+BB185	20
+BD185	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961d30>
+BF185	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961d90>
+BH185	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961df0>
+BJ185	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH185,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD185,(IF(#NAME?<=($BF$158),BH185,BF185)))))))))
+BL185	20
+BN185	=IF(BH185=100,$BB185,0)
+AD186	=IF(AD185="","",IF(AD185+1<=$T$161,AD185+1,""))
+AP186	=BF186
+AX186	=IF($AI186=0,"",IF($AS$161>0,IF(($AI186-$AI185>$BF$157),"Excede limite da etapa","OK"),((IF($AI186>$BH186,"Supera o limite",(IF($AI186<$BD186,"Abaixo do mínimo","OK")))))))
+BB186	21
+BD186	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961e50>
+BF186	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961eb0>
+BH186	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961f10>
+BJ186	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH186,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD186,(IF(#NAME?<=($BF$158),BH186,BF186)))))))))
+BL186	21
+BN186	=IF(BH186=100,$BB186,0)
+AD187	=IF(AD186="","",IF(AD186+1<=$T$161,AD186+1,""))
+AP187	=BF187
+AX187	=IF($AI187=0,"",IF($AS$161>0,IF(($AI187-$AI186>$BF$157),"Excede limite da etapa","OK"),((IF($AI187>$BH187,"Supera o limite",(IF($AI187<$BD187,"Abaixo do mínimo","OK")))))))
+BB187	22
+BD187	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961f70>
+BF187	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961fd0>
+BH187	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a962030>
+BJ187	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH187,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD187,(IF(#NAME?<=($BF$158),BH187,BF187)))))))))
+BL187	22
+BN187	=IF(BH187=100,$BB187,0)
+AD188	=IF(AD187="","",IF(AD187+1<=$T$161,AD187+1,""))
+AP188	=BF188
+AX188	=IF($AI188=0,"",IF($AS$161>0,IF(($AI188-$AI187>$BF$157),"Excede limite da etapa","OK"),((IF($AI188>$BH188,"Supera o limite",(IF($AI188<$BD188,"Abaixo do mínimo","OK")))))))
+BB188	23
+BD188	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a9620f0>
+BF188	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a962150>
+BH188	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a9621b0>
+BJ188	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH188,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD188,(IF(#NAME?<=($BF$158),BH188,BF188)))))))))
+BL188	23
+BN188	=IF(BH188=100,$BB188,0)
+AD189	=IF(AD188="","",IF(AD188+1<=$T$161,AD188+1,""))
+AP189	=BF189
+AX189	=IF($AI189=0,"",IF($AS$161>0,IF(($AI189-$AI188>$BF$157),"Excede limite da etapa","OK"),((IF($AI189>$BH189,"Supera o limite",(IF($AI189<$BD189,"Abaixo do mínimo","OK")))))))
+BB189	24
+BD189	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a962210>
+BF189	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a962270>
+BH189	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a9622d0>
+BJ189	=IF(#NAME?=0,0,(IF(#NAME?<$BH$158,BH189,(IF(#NAME?>$BD$158,0,(IF(#NAME?>($BF$158),BD189,(IF(#NAME?<=($BF$158),BH189,BF189)))))))))
+BL189	24
+BN189	=IF(BH189=100,$BB189,0)
+G192	Inserir Poligonal do Terreno
+G193	A Partir do Google Earth ou Planta do Loteamento
+G214	Descrever foto
+G221	=IF($AT$192="Lenta","Prazo informado relativamente longo quando comparado com obras de mesmo tipo e porte. Avalie a possibilidade de executá-la em prazo menor.",(IF($AT$192="rápida","Prazo informado relativamente curto quando comparado com obras de mesmo tipo e porte. Avalie se o prazo é realmente s
+G244	Outras Observações (incluir características/informações relevante específicas da proposta) 
+G250	DECLARAÇÕES E CIÊNCIA DO PROPONENTE E DO RESPONSÁVEL TÉCNICO, QUANTO ÀS CONDIÇÕES DE FINANCIAMENTO DE CONSTRUÇÃO
+G251	O PROPONENTE e o RESPONSÁVEL TÉCNICO PELA EXECUÇÃO DA OBRA declaram, sob as penas da Lei, que:
+O251	Estão CIENTES de que eventuais irregularidades, identificadas no acompanhamento da obra, sujeitam ambos à inclusão no Cadastro  Informativo de Pessoas Físicas e Jurídicas com relacionamento com a CAIXA – CONRES;
+O Imóvel atende aos itens e condições mínimas exigidas pela CAIXA, conforme orientações 
+AE258	RL
+AF258	Cliente/Proponente
+H259	LD
+I259	Local e data
+AE259	Nome:
+AF259	=#NAME?
+AE260	CPF:
+AF260	=AK44
+AE263	AE
+AF263	Responsável Técnico pela execução da obra
+AE264	Nome:
+AF264	=G50
+AE265	CPF:
+AF265	=AK50
+AP265	CAU/CREA/CFT:
+AQ265	=AB50&"/"&AI50
+BB278	21
+BD278	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a961af0>
+BF278	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a962330>
+BH278	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f2a962390>
+BJ278	=IF($AQ$192=0,0,(IF($AQ$192<$BH$158,BH278,(IF($AQ$192>$BD$158,0,(IF($AQ$192>($BF$158+2),BD278,(IF($AQ$192<=($BF$158-2),BH278,BF278)))))))))
+BL278	21
+BN278	=IF(BH278=100,$BB278,0)

@@ -1,0 +1,257 @@
+F1	endfim3
+AX1	endfim4
+A2	resp
+B2	ocultar
+C2	lista
+D2	form
+E2	end
+T3	Modelos Padronizados Caixa
+A4	1
+T4	Orientações para Preenchimento
+A5	proposta
+T5	(versão com macros, testadas nas versões Excel 2003 a 2013)
+G6	Prezado(a) Proponente e Responsável Técnico,
+G8	Oriente-se pelo seguinte esquema de cores para o preenchimento de informações:
+O10	utilize os campos em azul claro; se houver borda laranja, selecione uma opção pré-cadastrada; quando for borda cinza, digite a informação solicitada.
+G18	Não modifique nada em campos de outras cores (branco, cinza, preto, hachurado...): eles podem conter fórmulas importantes, que invalidem o modelo se forem apagados.
+G20	Carta Proposta - Selo Casa Azul - Unidade Isolada
+G22	1
+K22	Observações:
+G24	1.01
+K24	Todos os campos em Azul claro e os campos de "IDENTIFICAÇÃO" precisam estar preenchidos. A ausência dessas informações, bem como a ausência das assinaturas do proponente e do Responsável Técnico pela execução da obra invalidam esse documento.
+G25	1.02
+K25	Caso o proponente não tenha preenchido todos os dados, solicite ao mesmo a complementação da informação, se esta for fundamental para a análise, ou identifique com nulo ou prejudicado, no caso de a informação ser dispensável ou irrelevante para a análise.
+G26	1.02
+K26	Os documentos devem ser entregues assinados, em arquivo digital ou impressos.
+G27	1.03
+K27	Este arquivo foi protegido com senha para evitar alterações acidentais em campos indevidos. Só devem ser preenchidos os campos em azul claro.  Este modelo consolida a sua proposta de obtenção do Selo Casa Azul - Unidade Isolada.
+G28	1.04
+K28	Sugerimos sempre guardar o arquivo original em uma pasta segura e preencher uma cópia deste no formato "xlsm", de forma a garantir a existência de um modelo válido, no caso de um erro qualquer no preenchimento dos dados.
+G29	1.05
+K29	Em caso de dúvidas, solicite outro formulário original à sua Agência/SR/CCA de atendimento.
+G30	1.06
+K30	No caso de financiamento de unidades isoladas com finalidade Residencial, não serão aceitas as propostas que componham empreendimentos ou que sejam de uso misto (residencial e comercial).
+A34	=MATCH("mtde",E:E,0)
+B34	=MATCH("endfim2",E:E,0)
+A35	resp
+B35	ocultar
+C35	lista
+D35	form
+E35	end
+AP35	Grau de sigilo
+B36	=MATCH(MAX(C35:C171),C35:C171,0)+5
+C36	=MATCH("D",D38:D171,0)+5
+D36	=MAX(C38:#NAME?)
+AP36	=IF(#NAME?="","#PÚBLICO","#EXTERNO.CONFIDENCIAL")
+U38	Carta Proposta | Selo Casa Azul - Unidade Isolada
+U39	Construção em Terreno Próprio e Aquisição de Terreno e Construção
+F41	IDENTIFICAÇÃO
+E42	endfim0
+G43	Proponente
+Y43	E-mail
+AK43	CPF/CNPJ Prop.
+AQ43	Telefone Prop.
+G44	=Proposta_Constr_Individual!G44
+Y44	=Proposta_Constr_Individual!Y44
+AK44	=Proposta_Constr_Individual!AK44
+AQ44	=Proposta_Constr_Individual!AQ44
+AS44	=Proposta_Constr_Individual!AS44
+G46	RT pelo Proj. Arquit./Edif. – RTP
+Q46	E-mail – RTP
+AB46	Nº CAU/CREA/CFT–RTP
+AI46	UF
+AK46	CPF – RTP
+AQ46	Telefone – RTP
+G47	=Proposta_Constr_Individual!G47
+Q47	=Proposta_Constr_Individual!Q47
+AB47	=Proposta_Constr_Individual!AB47
+AI47	=Proposta_Constr_Individual!AI47
+AK47	=Proposta_Constr_Individual!AK47
+AQ47	=Proposta_Constr_Individual!AQ47
+AS47	=Proposta_Constr_Individual!AS47
+G49	RT pela Execução da Obra – RTE
+Q49	E-mail – RTE
+AB49	Nº CAU/CREA/CFT–RTE
+AI49	UF
+AK49	CPF – RTE
+AQ49	Telefone – RTE
+G50	=Proposta_Constr_Individual!G50
+Q50	=Proposta_Constr_Individual!Q50
+AB50	=Proposta_Constr_Individual!AB50
+AI50	=Proposta_Constr_Individual!AI50
+AK50	=Proposta_Constr_Individual!AK50
+AQ50	=Proposta_Constr_Individual!AQ50
+AS50	=Proposta_Constr_Individual!AS50
+G52	Identificação do imóvel proposto
+G53	Endereço
+AJ53	Complemento
+G54	=Proposta_Constr_Individual!G54
+AJ54	=Proposta_Constr_Individual!AJ54
+G55	Bairro
+V55	CEP
+AA55	Município
+AV55	UF
+G56	=Proposta_Constr_Individual!G56
+V56	=Proposta_Constr_Individual!V56
+AA56	=Proposta_Constr_Individual!AA56
+AV56	=Proposta_Constr_Individual!AV56
+E57	endfim2
+F58	TABELA DE CRITÉRIOS
+E59	endfim0
+G60	CRITÉRIOS DE AVALIAÇÃO
+AJ60	OBRIGATÓRIO OU OPCIONAL
+AO60	O PROJETO  ATENDE?
+AT60	PONTUAÇÃO PRETENDIDA
+G61	1
+I61	Implantação e Orientação ao Sol
+AJ61	Obrigatório  
+AO61	=IF(AT61="","",(IF(AT61>=1,"Sim","Não")))
+G62	2
+I62	Ventilação e Iluminação Natural
+AJ62	Obrigatório  
+AO62	=IF(AT62="","",(IF(AT62>=1,"Sim","Não")))
+G63	3
+I63	Áreas permeáveis
+AJ63	Obrigatório  
+AO63	=IF(AT63="","",(IF(AT63>=1,"Sim","Não")))
+G64	4
+I64	Gestão dos resíduos de construção e demolição
+AJ64	Obrigatório  
+AO64	=IF(AT64="","",(IF(AT64>=1,"Sim","Não")))
+G65	5
+I65	Dispositivos economizadores de água
+AJ65	Obrigatório  
+AO65	=IF(AT65="","",(IF(AT65>=1,"Sim","Não")))
+E66	endfim0
+G66	6
+I66	Dispositivos economizadores de energia
+AJ66	Obrigatório  
+AO66	=IF(AT66="","",(IF(AT66>=1,"Sim","Não")))
+G67	7
+I67	Aproveitamento de águas pluviais
+AJ67	Obrigatório Ouro 
+AO67	=IF(AT67="","",(IF(AT67>=1,"Sim","Não")))
+G68	8
+I68	Geração de energia renovável
+AJ68	Obrigatório Ouro
+AO68	=IF(AT68="","",(IF(AT68>=1,"Sim","Não")))
+G69	9
+I69	Paisagismo sustentável
+AJ69	Obrigatório Ouro
+AO69	=IF(AT69="","",(IF(AT69>=1,"Sim","Não")))
+G70	10
+I70	Gestão para redução das emissões de carbono
+AJ70	Obrigatório Ouro
+AO70	=IF(AT70="","",(IF(AT70>=1,"Sim","Não")))
+G71	11
+I71	Sistema de aquecimento solar
+AJ71	Opcional 
+AO71	=IF(AT71="","",(IF(AT71>=1,"Sim","Não")))
+G72	12
+I72	Reuso de águas servidas/cinzas
+AJ72	Opcional 
+AO72	=IF(AT72="","",(IF(AT72>=1,"Sim","Não")))
+G73	13
+I73	Adequação às condições do terreno com topografia adversa
+AJ73	Opcional 
+AO73	=IF(AT73="","",(IF(AT73>=1,"Sim","Não")))
+G74	14
+I74	Sistema ou elemento industrializados ou pré-fabricados
+AJ74	Opcional 
+AO74	=IF(AT74="","",(IF(AT74>=1,"Sim","Não")))
+G75	15
+I75	Possibilidade de adequação da uh às necessidades futuras dos moradores
+AJ75	Opcional 
+AO75	=IF(AT75="","",(IF(AT75>=1,"Sim","Não")))
+G76	16
+I76	Revitalização de edificações existentes e ocupação de vazios urbanos em áreas centrais
+AJ76	Opcional 
+AO76	=IF(AT76="","",(IF(AT76>=1,"Sim","Não")))
+G77	PONTUAÇÃO TOTAL PRETENDIDA
+AO77	=SUM(AT61:AW76)
+I78	Município com precipitação média anual inferior a 1000mm no mapa do SNIRH Sistema Nacional de Informações sobre Recursos Hídricos? 
+G80	CLASSIFICAÇÃO PRETENDIDA
+AO80	=IF((AND($AO$77>=15,$AT$61>=1,$AT$62=2,(OR($AT$63=1,AT78="Sim")),$AT$64>=1,$AT$65=1,$AT$66=1,$AT$67=1,$AT$68=2,$AT$69>=1,$AT$70=2)),"OURO",(IF((AND($AO$77>=11,$AT$61>=1,$AT$62>=1,(OR($AT$63=1,AT78="Sim",AT67=1)),$AT$64>=1,$AT$65=1,$AT$66=1)),"PRATA",(IF((AND($AO$77>=8,$AT$61>=1,$AT$62>=1,(OR($AT$63=
+E81	endfim0
+F82	DESCRIÇÃO DO ATENDIMENTO DE CADA CRITÉRIO PLEITEADO (Descrever o critério atendido e informar documentos entregues.)
+G83	Orientações sobre atendimento dos critérios e documentação comprobatória constam no Guia Selo Casa Azul CAIXA - Unidade Isolada, disponível para consulta no site da CAIXA,  (https://www.caixa.gov.br/voce/habitacao/construcao/Paginas/default.aspx), seção Formulários e Documentos.
+E85	endfim0
+G85	1
+I85	=I61
+G89	2
+I89	=I62
+AX89	=IF(X89=0,"",IF(X89>AS89,"Excede máximo - justifique",IF(X89<AN89,"Abaixo do mínimo","OK")))
+AX90	=IF(X90=0,"",IF(X90>AS90,"Excede máximo - justifique",IF(X90<AN90,"Abaixo do mínimo","OK")))
+AX91	=IF(X91=0,"",IF(X91>AS91,"Excede máximo - justifique",IF(X91<AN91,"Abaixo do mínimo","OK")))
+AX92	=IF(X92=0,"",IF(X92>AS92,"Excede máximo - justifique",IF(X92<AN92,"Abaixo do mínimo","OK")))
+G93	3
+I93	=I63
+AX93	=IF(X93=0,"",IF(X93>AS93,"Excede máximo - justifique",IF(X93<AN93,"Abaixo do mínimo","OK")))
+AX94	=IF(X94=0,"",IF(X94>AS94,"Excede máximo - justifique",IF(X94<AN94,"Abaixo do mínimo","OK")))
+AX95	=IF(X95=0,"",IF(X95>AS95,"Excede máximo - justifique",IF(X95<AN95,"Abaixo do mínimo","OK")))
+AX96	=IF(X96=0,"",IF(X96>AS96,"Excede máximo - justifique",IF(X96<AN96,"Abaixo do mínimo","OK")))
+G97	4
+I97	=I64
+AX97	=IF(X97=0,"",IF(X97>AS97,"Excede máximo - justifique",IF(X97<AN97,"Abaixo do mínimo","OK")))
+AX98	=IF(X98=0,"",IF(X98>AS98,"Excede máximo - justifique",IF(X98<AN98,"Abaixo do mínimo","OK")))
+AX99	=IF(X99=0,"",IF(X99>AS99,"Excede máximo - justifique",IF(X99<AN99,"Abaixo do mínimo","OK")))
+AX100	=IF(X100=0,"",IF(X100>AS100,"Excede máximo - justifique",IF(X100<AN100,"Abaixo do mínimo","OK")))
+G101	5
+I101	=I65
+AX101	=IF(X101=0,"",IF(X101>AS101,"Excede máximo - justifique",IF(X101<AN101,"Abaixo do mínimo","OK")))
+AX102	=IF(X102=0,"",IF(X102>AS102,"Excede máximo - justifique",IF(X102<AN102,"Abaixo do mínimo","OK")))
+AX103	=IF(X103=0,"",IF(X103>AS103,"Excede máximo - justifique",IF(X103<AN103,"Abaixo do mínimo","OK")))
+AX104	=IF(X104=0,"",IF(X104>AS104,"Excede máximo - justifique",IF(X104<AN104,"Abaixo do mínimo","OK")))
+G105	6
+I105	=I66
+AX105	=IF(X105=0,"",IF(X105>AS105,"Excede máximo - justifique",IF(X105<AN105,"Abaixo do mínimo","OK")))
+AX106	=IF(X106=0,"",IF(X106>AS106,"Excede máximo - justifique",IF(X106<AN106,"Abaixo do mínimo","OK")))
+AX107	=IF(X107=0,"",IF(X107>AS107,"Excede máximo - justifique",IF(X107<AN107,"Abaixo do mínimo","OK")))
+AX108	=IF(X108=0,"",IF(X108>AS108,"Excede máximo - justifique",IF(X108<AN108,"Abaixo do mínimo","OK")))
+G109	7
+I109	=I67
+AX110	=IF(X110="","",IF(X110>AN110,"Excede máximo - justifique","OK"))
+E112	endfim0
+G113	8
+I113	=I68
+E115	endfim0
+G117	9
+I117	=I69
+C118	=IF(#REF!=1,1,"")
+G121	10
+I121	=I70
+G125	11
+I125	=I71
+E129	endfim0
+G129	12
+I129	=I72
+G133	13
+I133	=I73
+G137	14
+I137	=I74
+G141	15
+I141	=I75
+G145	16
+I145	=I76
+G150	Outras Observações (incluir características/informações relevantes específicas da proposta) 
+G156	DECLARAÇÕES E CIÊNCIA DO PROPONENTE E DO RESPONSÁVEL TÉCNICO, QUANTO ÀS CONDIÇÕES DE FINANCIAMENTO DE CONSTRUÇÃO
+G157	O PROPONENTE e o RESPONSÁVEL TÉCNICO PELA EXECUÇÃO DA OBRA declaram, sob as penas da Lei, que:
+O157	Estão CIENTES de que eventuais irregularidades, identificadas no acompanhamento da obra, sujeitam ambos à inclusão no Cadastro  Informativo de Pessoas Físicas e Jurídicas com relacionamento com a CAIXA – CONRES;
+O Imóvel atende aos itens e condições mínimas exigidas pela CAIXA, conforme orientações 
+AE164	RL
+AF164	Cliente/Proponente
+H165	LD
+I165	Local e data
+AE165	Nome:
+AF165	=#NAME?
+AE166	CPF:
+AF166	=AK44
+AE169	AE
+AF169	Responsável Técnico pela execução da obra
+AE170	Nome:
+AF170	=G50
+AE171	CPF:
+AF171	=AK50
+AP171	CAU/CREA/CFT:
+AQ171	=IF(AB50=0,"",AB50)
+A184	0

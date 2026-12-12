@@ -1,0 +1,1286 @@
+F1	endfim3
+AX1	endfim4
+A2	resp
+B2	ocultar
+C2	lista
+D2	form
+E2	end
+T3	Modelos Padronizados Caixa
+A4	0
+T4	Orientações para Preenchimento
+A5	PLS
+T5	(versão com macros, testadas nas versões Excel 2003 a 2013)
+G6	Prezado(a) Proponente e Responsável Técnico,
+G8	Oriente-se pelo seguinte esquema de cores para o preenchimento de informações:
+O10	utilize os campos em roxo claro; se houver borda laranja, selecione uma opção pré-cadastrada; quando for borda cinza, digite a informação solicitada.
+G18	Não modifique nada em campos de outras cores (branco, cinza, preto, hachurado...): eles podem conter fórmulas importantes, que invalidem o modelo se forem apagados.
+G20	Proposta de Financiamento de Unidade Isolada
+G22	1
+K22	Observações Gerais:
+G24	1.01
+K24	Todos os campos em roxo claro e os campos de "IDENTIFICAÇÃO" precisam estar preenchidos. A ausência dessas informações, bem como a ausência das assinaturas do proponente e do Responsável Técnico pela execução da obra invalidam esse documento.
+G25	1.02
+K25	Os documentos devem ser entregues em arquivo digital e também impressos e assinados. É obrigatório o preenchimento das datas de Contratação, Início de contagem do Prazo de obra, Término Previsto e da Vistoria , sem essas datas o documento não tem validade. As datas de Contratação e de início de cont
+G26	1.03
+K26	Para o correto funcionamento do formulário é necessário permitir que as macros sejam habilitadas. Este arquivo foi protegido com senha para evitar alterações acidentais em campos indevidos. Só devem ser preenchidos os campos em roxo claro.  Esta planilha embasará os desembolsos do seu contrato, alte
+G27	1.04
+K27	Sugerimos sempre guardar o arquivo original em uma pasta segura e preencher uma cópia deste no formato "xlsb", de forma a garantir a existência de um modelo válido, no caso de um erro qualquer no preenchimento dos dados.
+G28	1.05
+K28	Em caso de dúvidas, solicite outro formulário original à sua Agência/SR/CCA de atendimento.
+G29	1.06
+G31	2
+K31	Setor PLANILHA DE LEVANTAMENTO DE SERVIÇOS – PLS:
+G33	2.01
+K33	Preencha os campos de percentual com os valores que melhor se adequam ao estágio do serviço medido.
+G35	3
+K35	Setor RELATÓRIO FOTOGRÁFICO:
+G37	3.01
+K37	Para acrescentar fotos ao Relatório Fotográfico, que se encontra ao final desta planilha, Selecione a célula na qual irá inserir a foto, clique em Inserir >> Ilustrações >> Imagens >> Este Dispositivo e escolha o arquivo desejado.
+G38	3.02
+K38	Dimensione a foto para que fique perfeitamente inserida dentro da célula
+G39	3.03
+K39	Para eliminar a foto inserida, clique nela e pressione delete.
+G40	3.04
+K40	Apresentação fotográfica mínima: conter  no  mínimo  12 (doze) fotografias, coloridas e georreferenciadas, que bem evidenciem os serviços realizados na etapa e que deverão ser aferidos, sendo obrigatório que ao menos uma delas comprove a aplicação em local visível do adesivo de obras. Para  a  fase 
+A49	=MATCH("mtde",E:E,0)
+B49	=MATCH("endfim2",E:E,0)
+A50	resp
+B50	ocultar
+C50	lista
+D50	form
+E50	end
+S50	0.03
+U50	Contrato
+AP50	Grau de sigilo
+B51	=MATCH(MAX(C53:C308),C53:C308,0)+5
+C51	=MATCH("D",D53:D308,0)+5
+D51	=MAX(C53:#NAME?)
+AP51	=IF(#NAME?="","#PÚBLICO","#EXTERNO.CONFIDENCIAL")
+U53	Planilha de Levantamento de Serviços – PLS
+U54	Construção em Terreno Próprio e Aquisição de Terreno e Construção
+F56	IDENTIFICAÇÃO DO PROPONENTE, RESPONSÁVEIS TÉCNICOS E DO IMÓVEL
+E57	endfim0
+G58	Proponente
+Y58	E-mail
+AK58	CPF/CNPJ Prop.
+AQ58	Telefone Prop.
+G59	=Proposta_Constr_Individual!G44
+Y59	=Proposta_Constr_Individual!Y44
+AK59	=Proposta_Constr_Individual!AK44
+AQ59	=Proposta_Constr_Individual!AQ44
+AS59	=Proposta_Constr_Individual!AS44
+G61	RT pelo Proj. Arquit./Edif. – RTP
+Q61	E-mail – RTP
+AB61	Nº CAU/CREA/CFT–RTP
+AI61	UF
+AK61	CPF – RTP
+AQ61	Telefone – RTP
+G62	=Proposta_Constr_Individual!G47
+Q62	=Proposta_Constr_Individual!Q47
+AB62	=Proposta_Constr_Individual!AB47
+AI62	=Proposta_Constr_Individual!AI47
+AK62	=Proposta_Constr_Individual!AK47
+AQ62	=Proposta_Constr_Individual!AQ47
+AS62	=Proposta_Constr_Individual!AS47
+G64	RT pela Execução da Obra – RTE
+Q64	E-mail – RTE
+AB64	Nº CAU/CREA/CFT–RTE
+AI64	UF
+AK64	CPF – RTE
+AQ64	Telefone – RTE
+G65	=Proposta_Constr_Individual!G50
+Q65	=Proposta_Constr_Individual!Q50
+AB65	=Proposta_Constr_Individual!AB50
+AI65	=Proposta_Constr_Individual!AI50
+AK65	=Proposta_Constr_Individual!AK50
+AQ65	=Proposta_Constr_Individual!AQ50
+AS65	=Proposta_Constr_Individual!AS50
+G67	Identificação do imóvel
+G68	Endereço
+AJ68	Complemento
+G69	=Proposta_Constr_Individual!G54
+AJ69	=Proposta_Constr_Individual!AJ54
+G70	Bairro
+V70	CEP
+AA70	Município
+AV70	UF
+G71	=Proposta_Constr_Individual!G56
+V71	=Proposta_Constr_Individual!V56
+AA71	=Proposta_Constr_Individual!AA56
+AV71	=Proposta_Constr_Individual!AV56
+G72	Matrícula
+M72	ORI (Regst. de Imóveis)
+T72	Coordenadas (Graus°, Min', S'')
+AD72	Construtora (se houver)
+AK72	CNPJ
+AQ72	Finalidade
+G73	=Proposta_Constr_Individual!G58
+M73	=Proposta_Constr_Individual!M58
+T73	=Proposta_Constr_Individual!T58
+X73	=Proposta_Constr_Individual!X58
+Y73	=Proposta_Constr_Individual!Y58
+AC73	W
+AD73	=Proposta_Constr_Individual!AD58
+AK73	=Proposta_Constr_Individual!AK58
+AQ73	=Proposta_Constr_Individual!AQ58
+E74	endfim2
+F75	PLANILHA DE LEVANTAMENTO DE SERVIÇOS - PLS
+E76	endfim0
+G77	HABITAÇÃO
+AC77	DATAS & QUALIDADE
+AL77	Valor do imóvel
+AC78	Contratação
+AQ78	Nº Etapas original
+G79	Serviços
+S79	Inci-dência
+V79	Execução do Item
+Y79	Execução na Obra
+AC79	Data início de obra
+AL79	=DATE(YEAR($AL$78), MONTH($AL$78), DAY($AL$78) + 30)
+AQ79	=IF((OR($AL$78=0,$AL$79=0,$AL$80=0,$AL$81=0)),"Documento inválido. Existem campos de data não preenchidos.","")
+AC80	Término Previsto
+AL80	=IF(AL79="","",(IF(AN82="não",(EDATE($AL$79,$AV$83)),(EDATE($AL$79,$AV$83)))))
+AC81	Data do Levantamento
+AC82	Houve Repatuação de prazo?
+AN82	não
+AQ82	Etapas Repact.
+BP82	=IF(#NAME?="sim","<==Indicar número de etapas acatadas na repactuação.","")
+AQ83	Total de etapas
+AV83	=IF(#NAME?="Sim",AV82,AV78)
+S84	%
+V84	%
+Y84	%
+AC84	A execução da obra está observando as condições contratadas?
+G85	Serviços Preliminares e Gerais
+S85	=Proposta_Constr_Individual!X120
+Y85	=IF(S85=0,0,V85*S85*100/100)
+AC85	A placa/adesivo CAIXA está afixada na obra?
+G86	Infraestrutura
+S86	=Proposta_Constr_Individual!X121
+Y86	=IF(S86=0,0,V86*S86*100/100)
+AC86	O alvará está válido?
+AS86	=IF(OR(AL81="",AS87=""),"",IF(AL81<=AS87,"Sim","Não"))
+BP86	=IF(AS86="Não","<--Alvará vencido pode impedir o desembolso da parcela, regularize.","")
+G87	Supra estrutura
+S87	=Proposta_Constr_Individual!X122
+Y87	=IF(S87=0,0,V87*S87*100/100)
+AC87	Data Emissão Alvará
+AM87	Data Vigência Alvará
+G88	Paredes e Painéis
+S88	=Proposta_Constr_Individual!X123
+Y88	=IF(S88=0,0,V88*S88*100/100)
+AC88	Projeto e especificações estão sendo cumpridos?
+G89	Esquadrias
+S89	=Proposta_Constr_Individual!X124
+Y89	=IF(S89=0,0,V89*S89*100/100)
+AC89	Os serviços estão sendo executados de modo a prevenir o aparecimento de danos físicos/vícios futuros?
+BE89	Etapa que alcança 100%
+BG89	=VLOOKUP(100,BG96:$BL$167,5,0)
+BH89	=VLOOKUP(100,BH96:$BL$192,1,0)
+BI89	=VLOOKUP(100,BI96:$BL$192,5,0)
+BL89	=IF(#NAME?="sim",(EDATE(AL79,#NAME?)),BL91)
+G90	Vidros e Plásticos
+S90	=Proposta_Constr_Individual!X125
+Y90	=IF(S90=0,0,V90*S90*100/100)
+BL90	Fim contrato
+G91	Coberturas
+S91	=Proposta_Constr_Individual!X126
+Y91	=IF(S91=0,0,V91*S91*100/100)
+AC91	=IF($AS$85="Não","Conforme contrato, a ausência do adesivo em local de fácil visualização pode configurar impedimento para desembolso.",(IF($AS$85="Sim","O Adesivo afixado deverá aparecer em ao menos uma das fotos do Relatório Fotográfico.","")))
+BC91	Cronograma Físico Financeiro
+BL91	=EDATE(AL78,24)
+BM91	Cronograma Previsto
+G92	Impermeabilizações
+S92	=Proposta_Constr_Individual!X127
+Y92	=IF(S92=0,0,V92*S92*100/100)
+G93	Revestimentos Internos
+S93	=Proposta_Constr_Individual!X128
+Y93	=IF(S93=0,0,V93*S93*100/100)
+AC93	CURVA DE EVOLUÇÃO DA OBRA
+BC93	Parcela
+BD93	Previsto Original
+BE93	Etapa reprogramada
+BG93	Lenta 
+BH93	Curva de Evolução de Referência
+BI93	Rápida
+BJ93	Executado
+BK93	Mês Executado
+BM93	Parcela atual
+BN93	=Y105
+BO93	=IF(NOT(ISNA(OFFSET(BJ94,MATCH(BN93,BJ95:BJ126,0),0))),"P","V")
+G94	Forros
+S94	=Proposta_Constr_Individual!X129
+Y94	=IF(S94=0,0,V94*S94*100/100)
+AC94	Etapas
+AF94	Acumul. PLS
+AJ94	Acumul. Aferido
+AO94	Acumul. Adotado
+AT94	Mês referência
+BC94	Parcela
+BD94	Acumulado executado
+BG94	Curva Lenta 
+BH94	Curva Normal
+BI94	Curva Rápida
+BJ94	Executado
+BK94	Mês Executado
+G95	Revestimentos Externos
+S95	=Proposta_Constr_Individual!X130
+Y95	=IF(S95=0,0,V95*S95*100/100)
+AC95	0
+AO95	=IF((OR(AJ95="",AJ95=0)),AF95,AJ95)
+AT95	=IF($AC95="","",$BK95)
+BA95	=Proposta_Constr_Individual!AS161
+BB95	=IF(BA95=0,"",(IF(BD95<(BA95-10),"ATRASADA",(IF(BD95>(BA95+10),"ADIANTADA","NORMAL")))))
+BC95	0
+BD95	=AF95
+BE95	=IF($AN$82="sim",AC95,BC95)
+BF95	=IF(AND(AT96<=$AL$81<AT95,AO95<BG95),"Sim","Não")
+BG95	0
+BH95	0
+BI95	0
+BJ95	=AO95
+BK95	=IF(AL79="","",$AL$79)
+BL95	=IF(BJ95="","",(IF(BJ95<(BG95),"OBRA LENTA",(IF(BJ95>(BI95),"OBRA RÁPIDA","NORMAL")))))
+BM95	Etapa efetiva
+BN95	=Calculos_Cronograma!D6
+G96	Pintura
+S96	=Proposta_Constr_Individual!X131
+Y96	=IF(S96=0,0,V96*S96*100/100)
+AC96	=IF(AC95="","",IF(AC95+1<=$AV$83,AC95+1,""))
+AO96	=IF((AND(AF96="",AJ96="")),AO95,(IF((OR(AJ96="",AJ96=0)),AF96,AJ96)))
+AT96	=IF($AC96="","",$BK96)
+BA96	=Proposta_Constr_Individual!AI166
+BB96	=IF(BA96=0,"",(IF(BD96<(BA96-10),"ATRASADA",(IF(BD96>(BA96+10),"ADIANTADA","NORMAL")))))
+BC96	1
+BD96	=AF96
+BE96	=IF($AN$82="sim",AC96,BC96)
+BF96	=IF(AND(AT97<=$AL$81<AT96,AO96<BG96),"Sim","Não")
+BG96	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fb9790>
+BH96	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fb97f0>
+BI96	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fb9850>
+BJ96	=AO96
+BK96	=IF($BK$95="","",(IF(BC96="","",(EDATE($BK$95,BC96)))))
+BL96	=IF(BJ96="","",(IF(BJ96<(BG96),"OBRA LENTA",(IF(BJ96>(BI96),"OBRA RÁPIDA","NORMAL")))))
+BM96	Etapa prevista
+BN96	=Calculos_Cronograma!D6
+G97	Pisos
+S97	=Proposta_Constr_Individual!X132
+Y97	=IF(S97=0,0,V97*S97*100/100)
+AC97	=IF(AC96="","",IF(AC96+1<=$AV$83,AC96+1,""))
+AO97	=IF((AND(AF97="",AJ97="")),AO96,(IF((OR(AJ97="",AJ97=0)),AF97,AJ97)))
+AT97	=IF($AC97="","",$BK97)
+BA97	=Proposta_Constr_Individual!AI167
+BB97	=IF(BA97=0,"",(IF(BD97<(BA97-10),"ATRASADA",(IF(BD97>(BA97+10),"ADIANTADA","NORMAL")))))
+BC97	2
+BD97	=AF97
+BE97	=IF($AN$82="sim",AC97,BC97)
+BF97	=IF(AND(BC97=$W$109,AO97<BG97,AO96<BG96,AO95<BG95),"Sim","Não")
+BG97	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fb9bb0>
+BH97	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fb9c10>
+BI97	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fb9c70>
+BJ97	=AO97
+BK97	=IF($BK$95="","",(IF(BC97="","",(EDATE($BK$95,BC97)))))
+BL97	=IF(BJ97="","",(IF(BJ97<(BG97),"OBRA LENTA",(IF(BJ97>(BI97),"OBRA RÁPIDA","NORMAL")))))
+BM97	Parcela prevista
+BN97	=Calculos_Cronograma!D9/100
+G98	Acabamentos
+S98	=Proposta_Constr_Individual!X133
+Y98	=IF(S98=0,0,V98*S98*100/100)
+AC98	=IF(AC97="","",IF(AC97+1<=$AV$83,AC97+1,""))
+AO98	=IF((AND(AF98="",AJ98="")),AO97,(IF((OR(AJ98="",AJ98=0)),AF98,AJ98)))
+AT98	=IF($AC98="","",$BK98)
+BA98	=Proposta_Constr_Individual!AI168
+BB98	=IF(BA98=0,"",(IF(BD98<(BA98-10),"ATRASADA",(IF(BD98>(BA98+10),"ADIANTADA","NORMAL")))))
+BC98	3
+BD98	=AF98
+BE98	=IF($AN$82="sim",AC98,BC98)
+BF98	=IF(AND(BC98=$W$109,AO98<BG98,AO97<BG97,AO96<BG96),"Sim","Não")
+BG98	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fb9310>
+BH98	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fb9d30>
+BI98	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fb9d90>
+BJ98	=AO98
+BK98	=IF($BK$95="","",(IF(BC98="","",(EDATE($BK$95,BC98)))))
+BL98	=IF(BJ98="","",(IF(BJ98<(BG98),"OBRA LENTA",(IF(BJ98>(BI98),"OBRA RÁPIDA","NORMAL")))))
+BM98	Situação da obra
+BN98	=IF($AL$81>($BL$89),"PRAZO EXTRAPOLADO",(_xlfn.XLOOKUP(BC96:BC132,BL96:BL132,"",0,1)))
+G99	Inst. Elétricas e Telefônicas
+S99	=Proposta_Constr_Individual!X134
+Y99	=IF(S99=0,0,V99*S99*100/100)
+AC99	=IF(AC98="","",IF(AC98+1<=$AV$83,AC98+1,""))
+AO99	=IF((AND(AF99="",AJ99="")),AO98,(IF((OR(AJ99="",AJ99=0)),AF99,AJ99)))
+AT99	=IF($AC99="","",$BK99)
+BA99	=Proposta_Constr_Individual!AI169
+BB99	=IF(BA99=0,"",(IF(BD99<(BA99-10),"ATRASADA",(IF(BD99>(BA99+10),"ADIANTADA","NORMAL")))))
+BC99	4
+BD99	=AF99
+BE99	=IF($AN$82="sim",AC99,BC99)
+BF99	=IF(AND(BC99=$W$109,AO99<BG99,AO98<BG98,AO97<BG97),"Sim","Não")
+BG99	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fb9910>
+BH99	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fb9e50>
+BI99	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fb9eb0>
+BJ99	=AO99
+BK99	=IF($BK$95="","",(IF(BC99="","",(EDATE($BK$95,BC99)))))
+BL99	=IF(BJ99="","",(IF(BJ99<(BG99),"OBRA LENTA",(IF(BJ99>(BI99),"OBRA RÁPIDA","NORMAL")))))
+BM99	ATR_3 etapas
+BN99	=(_xlfn.XLOOKUP(BC97:BC133,BF97:BF133,"",0,1))
+G100	Instalações Hidráulicas
+S100	=Proposta_Constr_Individual!X135
+Y100	=IF(S100=0,0,V100*S100*100/100)
+AC100	=IF(AC99="","",IF(AC99+1<=$AV$83,AC99+1,""))
+AO100	=IF((AND(AF100="",AJ100="")),AO99,(IF((OR(AJ100="",AJ100=0)),AF100,AJ100)))
+AT100	=IF($AC100="","",$BK100)
+BA100	=Proposta_Constr_Individual!AI170
+BB100	=IF(BA100=0,"",(IF(BD100<(BA100-10),"ATRASADA",(IF(BD100>(BA100+10),"ADIANTADA","NORMAL")))))
+BC100	5
+BD100	=AF100
+BE100	=IF($AN$82="sim",AC100,BC100)
+BF100	=IF(AND(BC100=$W$109,AO100<BG100,AO99<BG99,AO98<BG98),"Sim","Não")
+BG100	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba090>
+BH100	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba0f0>
+BI100	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba150>
+BJ100	=AO100
+BK100	=IF($BK$95="","",(IF(BC100="","",(EDATE($BK$95,BC100)))))
+BL100	=IF(BJ100="","",(IF(BJ100<(BG100),"OBRA LENTA",(IF(BJ100>(BI100),"OBRA RÁPIDA","NORMAL")))))
+BM100	Situaçao CDC
+BN100	=IF($AL$81>($BL$89),"PRAZO EXTRAPOLADO",(_xlfn.XLOOKUP(BC96:BC119,BB96:BB119,"",0,1)))
+G101	Inst. Esgoto e Águas Pluviais
+S101	=Proposta_Constr_Individual!X136
+Y101	=IF(S101=0,0,V101*S101*100/100)
+AC101	=IF(AC100="","",IF(AC100+1<=$AV$83,AC100+1,""))
+AO101	=IF((AND(AF101="",AJ101="")),AO100,(IF((OR(AJ101="",AJ101=0)),AF101,AJ101)))
+AT101	=IF($AC101="","",$BK101)
+BA101	=Proposta_Constr_Individual!AI171
+BB101	=IF(BA101=0,"",(IF(BD101<(BA101-10),"ATRASADA",(IF(BD101>(BA101+10),"ADIANTADA","NORMAL")))))
+BC101	6
+BD101	=AF101
+BE101	=IF($AN$82="sim",AC101,BC101)
+BF101	=IF(AND(BC101=$W$109,AO101<BG101,AO100<BG100,AO99<BG99),"Sim","Não")
+BG101	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba1b0>
+BH101	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba210>
+BI101	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba270>
+BJ101	=AO101
+BK101	=IF($BK$95="","",(IF(BC101="","",(EDATE($BK$95,BC101)))))
+BL101	=IF(BJ101="","",(IF(BJ101<(BG101),"OBRA LENTA",(IF(BJ101>(BI101),"OBRA RÁPIDA","NORMAL")))))
+G102	Louças e Metais
+S102	=Proposta_Constr_Individual!X137
+Y102	=IF(S102=0,0,V102*S102*100/100)
+AC102	=IF(AC101="","",IF(AC101+1<=$AV$83,AC101+1,""))
+AO102	=IF((AND(AF102="",AJ102="")),AO101,(IF((OR(AJ102="",AJ102=0)),AF102,AJ102)))
+AT102	=IF($AC102="","",$BK102)
+BA102	=Proposta_Constr_Individual!AI172
+BB102	=IF(BA102=0,"",(IF(BD102<(BA102-10),"ATRASADA",(IF(BD102>(BA102+10),"ADIANTADA","NORMAL")))))
+BC102	7
+BD102	=AF102
+BE102	=IF($AN$82="sim",AC102,BC102)
+BF102	=IF(AND(BC102=$W$109,AO102<BG102,AO101<BG101,AO100<BG100),"Sim","Não")
+BG102	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba2d0>
+BH102	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba330>
+BI102	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba390>
+BJ102	=AO102
+BK102	=IF($BK$95="","",(IF(BC102="","",(EDATE($BK$95,BC102)))))
+BL102	=IF(BJ102="","",(IF(BJ102<(BG102),"OBRA LENTA",(IF(BJ102>(BI102),"OBRA RÁPIDA","NORMAL")))))
+G103	Complementos
+S103	=Proposta_Constr_Individual!X138
+Y103	=IF(S103=0,0,V103*S103*100/100)
+AC103	=IF(AC102="","",IF(AC102+1<=$AV$83,AC102+1,""))
+AO103	=IF((AND(AF103="",AJ103="")),AO102,(IF((OR(AJ103="",AJ103=0)),AF103,AJ103)))
+AT103	=IF($AC103="","",$BK103)
+BA103	=Proposta_Constr_Individual!AI173
+BB103	=IF(BA103=0,"",(IF(BD103<(BA103-10),"ATRASADA",(IF(BD103>(BA103+10),"ADIANTADA","NORMAL")))))
+BC103	8
+BD103	=AF103
+BE103	=IF($AN$82="sim",AC103,BC103)
+BF103	=IF(AND(BC103=$W$109,AO103<BG103,AO102<BG102,AO101<BG101),"Sim","Não")
+BG103	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba3f0>
+BH103	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba450>
+BI103	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba4b0>
+BJ103	=AO103
+BK103	=IF($BK$95="","",(IF(BC103="","",(EDATE($BK$95,BC103)))))
+BL103	=IF(BJ103="","",(IF(BJ103<(BG103),"OBRA LENTA",(IF(BJ103>(BI103),"OBRA RÁPIDA","NORMAL")))))
+G104	Outros Serviços
+S104	=Proposta_Constr_Individual!X139
+Y104	=IF(S104=0,0,V104*S104*100/100)
+AC104	=IF(AC103="","",IF(AC103+1<=$AV$83,AC103+1,""))
+AO104	=IF((AND(AF104="",AJ104="")),AO103,(IF((OR(AJ104="",AJ104=0)),AF104,AJ104)))
+AT104	=IF($AC104="","",$BK104)
+BA104	=Proposta_Constr_Individual!AI174
+BB104	=IF(BA104=0,"",(IF(BD104<(BA104-10),"ATRASADA",(IF(BD104>(BA104+10),"ADIANTADA","NORMAL")))))
+BC104	9
+BD104	=AF104
+BE104	=IF($AN$82="sim",AC104,BC104)
+BF104	=IF(AND(BC104=$W$109,AO104<BG104,AO103<BG103,AO102<BG102),"Sim","Não")
+BG104	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba690>
+BH104	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba6f0>
+BI104	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba750>
+BJ104	=AO104
+BK104	=IF($BK$95="","",(IF(BC104="","",(EDATE($BK$95,BC104)))))
+BL104	=IF(BJ104="","",(IF(BJ104<(BG104),"OBRA LENTA",(IF(BJ104>(BI104),"OBRA RÁPIDA","NORMAL")))))
+BN104	Utilizada formula DataM para incremento de datas acrescentando um mês e tratando fevereiro
+G105	Mensurado Acumulado Atual
+S105	=SUM(S85:U104)
+Y105	=SUM(Y85:AA104)
+AC105	=IF(AC104="","",IF(AC104+1<=$AV$83,AC104+1,""))
+AO105	=IF((AND(AF105="",AJ105="")),AO104,(IF((OR(AJ105="",AJ105=0)),AF105,AJ105)))
+AT105	=IF($AC105="","",$BK105)
+BA105	=Proposta_Constr_Individual!AI175
+BB105	=IF(BA105=0,"",(IF(BD105<(BA105-10),"ATRASADA",(IF(BD105>(BA105+10),"ADIANTADA","NORMAL")))))
+BC105	10
+BD105	=AF105
+BE105	=IF($AN$82="sim",AC105,BC105)
+BF105	=IF(AND(BC105=$W$109,AO105<BG105,AO104<BG104,AO103<BG103),"Sim","Não")
+BG105	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba7b0>
+BH105	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba810>
+BI105	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba870>
+BJ105	=AO105
+BK105	=IF($BK$95="","",(IF(BC105="","",(EDATE($BK$95,BC105)))))
+BL105	=IF(BJ105="","",(IF(BJ105<(BG105),"OBRA LENTA",(IF(BJ105>(BI105),"OBRA RÁPIDA","NORMAL")))))
+G106	Mensurado acumulado no mês anterior
+Y106	0
+AC106	=IF(AC105="","",IF(AC105+1<=$AV$83,AC105+1,""))
+AO106	=IF((AND(AF106="",AJ106="")),AO105,(IF((OR(AJ106="",AJ106=0)),AF106,AJ106)))
+AT106	=IF($AC106="","",$BK106)
+BA106	=Proposta_Constr_Individual!AI176
+BB106	=IF(BA106=0,"",(IF(BD106<(BA106-10),"ATRASADA",(IF(BD106>(BA106+10),"ADIANTADA","NORMAL")))))
+BC106	11
+BD106	=AF106
+BE106	=IF($AN$82="sim",AC106,BC106)
+BF106	=IF(AND(BC106=$W$109,AO106<BG106,AO105<BG105,AO104<BG104),"Sim","Não")
+BG106	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba8d0>
+BH106	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba930>
+BI106	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba990>
+BJ106	=AO106
+BK106	=IF($BK$95="","",(IF(BC106="","",(EDATE($BK$95,BC106)))))
+BL106	=IF(BJ106="","",(IF(BJ106<(BG106),"OBRA LENTA",(IF(BJ106>(BI106),"OBRA RÁPIDA","NORMAL")))))
+AC107	=IF(AC106="","",IF(AC106+1<=$AV$83,AC106+1,""))
+AO107	=IF((AND(AF107="",AJ107="")),AO106,(IF((OR(AJ107="",AJ107=0)),AF107,AJ107)))
+AT107	=IF($AC107="","",$BK107)
+BA107	=Proposta_Constr_Individual!AI177
+BB107	=IF(BA107=0,"",(IF(BD107<(BA107-10),"ATRASADA",(IF(BD107>(BA107+10),"ADIANTADA","NORMAL")))))
+BC107	12
+BD107	=AF107
+BE107	=IF($AN$82="sim",AC107,BC107)
+BF107	=IF(AND(BC107=$W$109,AO107<BG107,AO106<BG106,AO105<BG105),"Sim","Não")
+BG107	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fba9f0>
+BH107	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbaa50>
+BI107	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbaab0>
+BJ107	=AO107
+BK107	=IF($BK$95="","",(IF(BC107="","",(EDATE($BK$95,BC107)))))
+BL107	=IF(BJ107="","",(IF(BJ107<(BG107),"OBRA LENTA",(IF(BJ107>(BI107),"OBRA RÁPIDA","NORMAL")))))
+G108	% Executado nessa etapa
+Y108	=Y105-Y106
+AC108	=IF(AC107="","",IF(AC107+1<=$AV$83,AC107+1,""))
+AO108	=IF((AND(AF108="",AJ108="")),AO107,(IF((OR(AJ108="",AJ108=0)),AF108,AJ108)))
+AT108	=IF($AC108="","",$BK108)
+BA108	=Proposta_Constr_Individual!AI178
+BB108	=IF(BA108=0,"",(IF(BD108<(BA108-10),"ATRASADA",(IF(BD108>(BA108+10),"ADIANTADA","NORMAL")))))
+BC108	13
+BD108	=AF108
+BE108	=IF($AN$82="sim",AC108,BC108)
+BF108	=IF(AND(BC108=$W$109,AO108<BG108,AO107<BG107,AO106<BG106),"Sim","Não")
+BG108	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbac90>
+BH108	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbacf0>
+BI108	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbad50>
+BJ108	=AO108
+BK108	=IF($BK$95="","",(IF(BC108="","",(EDATE($BK$95,BC108)))))
+BL108	=IF(BJ108="","",(IF(BJ108<(BG108),"OBRA LENTA",(IF(BJ108>(BI108),"OBRA RÁPIDA","NORMAL")))))
+G109	Etapa de referência:
+W109	=IF($BN$96=0,"",$BN$96)
+AC109	=IF(AC108="","",IF(AC108+1<=$AV$83,AC108+1,""))
+AO109	=IF((AND(AF109="",AJ109="")),AO108,(IF((OR(AJ109="",AJ109=0)),AF109,AJ109)))
+AT109	=IF($AC109="","",$BK109)
+BA109	=Proposta_Constr_Individual!AI179
+BB109	=IF(BA109=0,"",(IF(BD109<(BA109-10),"ATRASADA",(IF(BD109>(BA109+10),"ADIANTADA","NORMAL")))))
+BC109	14
+BD109	=AF109
+BE109	=IF($AN$82="sim",AC109,BC109)
+BF109	=IF(AND(BC109=$W$109,AO109<BG109,AO108<BG108,AO107<BG107),"Sim","Não")
+BG109	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbadb0>
+BH109	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbae10>
+BI109	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbae70>
+BJ109	=AO109
+BK109	=IF($BK$95="","",(IF(BC109="","",(EDATE($BK$95,BC109)))))
+BL109	=IF(BJ109="","",(IF(BJ109<(BG109),"OBRA LENTA",(IF(BJ109>(BI109),"OBRA RÁPIDA","NORMAL")))))
+G110	Situação da obra - Cronog./Curva de Referência:
+U110	=$BN$98
+AC110	=IF(AC109="","",IF(AC109+1<=$AV$83,AC109+1,""))
+AO110	=IF((AND(AF110="",AJ110="")),AO109,(IF((OR(AJ110="",AJ110=0)),AF110,AJ110)))
+AT110	=IF($AC110="","",$BK110)
+BA110	=Proposta_Constr_Individual!AI180
+BB110	=IF(BA110=0,"",(IF(BD110<(BA110-10),"ATRASADA",(IF(BD110>(BA110+10),"ADIANTADA","NORMAL")))))
+BC110	15
+BD110	=AF110
+BE110	=IF($AN$82="sim",AC110,BC110)
+BF110	=IF(AND(BC110=$W$109,AO110<BG110,AO109<BG109,AO108<BG108),"Sim","Não")
+BG110	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbaed0>
+BH110	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbaf30>
+BI110	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbaf90>
+BJ110	=AO110
+BK110	=IF($BK$95="","",(IF(BC110="","",(EDATE($BK$95,BC110)))))
+BL110	=IF(BJ110="","",(IF(BJ110<(BG110),"OBRA LENTA",(IF(BJ110>(BI110),"OBRA RÁPIDA","NORMAL")))))
+G111	Situação da obra - Cronograma Proposto:
+U111	=BN100
+AC111	=IF(AC110="","",IF(AC110+1<=$AV$83,AC110+1,""))
+AO111	=IF((AND(AF111="",AJ111="")),AO110,(IF((OR(AJ111="",AJ111=0)),AF111,AJ111)))
+AT111	=IF($AC111="","",$BK111)
+BA111	=Proposta_Constr_Individual!AI181
+BB111	=IF(BA111=0,"",(IF(BD111<(BA111-10),"ATRASADA",(IF(BD111>(BA111+10),"ADIANTADA","NORMAL")))))
+BC111	16
+BD111	=AF111
+BE111	=IF($AN$82="sim",AC111,BC111)
+BF111	=IF(AND(BC111=$W$109,AO111<BG111,AO110<BG110,AO109<BG109),"Sim","Não")
+BG111	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbaff0>
+BH111	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb050>
+BI111	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb0b0>
+BJ111	=AO111
+BK111	=IF($BK$95="","",(IF(BC111="","",(EDATE($BK$95,BC111)))))
+BL111	=IF(BJ111="","",(IF(BJ111<(BG111),"OBRA LENTA",(IF(BJ111>(BI111),"OBRA RÁPIDA","NORMAL")))))
+G112	Observações
+AC112	=IF(AC111="","",IF(AC111+1<=$AV$83,AC111+1,""))
+AO112	=IF((AND(AF112="",AJ112="")),AO111,(IF((OR(AJ112="",AJ112=0)),AF112,AJ112)))
+AT112	=IF($AC112="","",$BK112)
+BA112	=Proposta_Constr_Individual!AI182
+BB112	=IF(BA112=0,"",(IF(BD112<(BA112-10),"ATRASADA",(IF(BD112>(BA112+10),"ADIANTADA","NORMAL")))))
+BC112	17
+BD112	=AF112
+BE112	=IF($AN$82="sim",AC112,BC112)
+BF112	=IF(AND(BC112=$W$109,AO112<BG112,AO111<BG111,AO110<BG110),"Sim","Não")
+BG112	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb290>
+BH112	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb2f0>
+BI112	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb350>
+BJ112	=AO112
+BK112	=IF($BK$95="","",(IF(BC112="","",(EDATE($BK$95,BC112)))))
+BL112	=IF(BJ112="","",(IF(BJ112<(BG112),"OBRA LENTA",(IF(BJ112>(BI112),"OBRA RÁPIDA","NORMAL")))))
+AC113	=IF(AC112="","",IF(AC112+1<=$AV$83,AC112+1,""))
+AO113	=IF((AND(AF113="",AJ113="")),AO112,(IF((OR(AJ113="",AJ113=0)),AF113,AJ113)))
+AT113	=IF($AC113="","",$BK113)
+BA113	=Proposta_Constr_Individual!AI183
+BB113	=IF(BA113=0,"",(IF(BD113<(BA113-10),"ATRASADA",(IF(BD113>(BA113+10),"ADIANTADA","NORMAL")))))
+BC113	18
+BD113	=AF113
+BE113	=IF($AN$82="sim",AC113,BC113)
+BF113	=IF(AND(BC113=$W$109,AO113<BG113,AO112<BG112,AO111<BG111),"Sim","Não")
+BG113	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb3b0>
+BH113	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb410>
+BI113	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb470>
+BJ113	=AO113
+BK113	=IF($BK$95="","",(IF(BC113="","",(EDATE($BK$95,BC113)))))
+BL113	=IF(BJ113="","",(IF(BJ113<(BG113),"OBRA LENTA",(IF(BJ113>(BI113),"OBRA RÁPIDA","NORMAL")))))
+AC114	=IF(AC113="","",IF(AC113+1<=$AV$83,AC113+1,""))
+AO114	=IF((AND(AF114="",AJ114="")),AO113,(IF((OR(AJ114="",AJ114=0)),AF114,AJ114)))
+AT114	=IF($AC114="","",$BK114)
+BA114	=Proposta_Constr_Individual!AI184
+BB114	=IF(BA114=0,"",(IF(BD114<(BA114-10),"ATRASADA",(IF(BD114>(BA114+10),"ADIANTADA","NORMAL")))))
+BC114	19
+BD114	=AF114
+BE114	=IF($AN$82="sim",AC114,BC114)
+BF114	=IF(AND(BC114=$W$109,AO114<BG114,AO113<BG113,AO112<BG112),"Sim","Não")
+BG114	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb4d0>
+BH114	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb530>
+BI114	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb590>
+BJ114	=AO114
+BK114	=IF($BK$95="","",(IF(BC114="","",(EDATE($BK$95,BC114)))))
+BL114	=IF(BJ114="","",(IF(BJ114<(BG114),"OBRA LENTA",(IF(BJ114>(BI114),"OBRA RÁPIDA","NORMAL")))))
+AC115	=IF(AC114="","",IF(AC114+1<=$AV$83,AC114+1,""))
+AO115	=IF((AND(AF115="",AJ115="")),AO114,(IF((OR(AJ115="",AJ115=0)),AF115,AJ115)))
+AT115	=IF($AC115="","",$BK115)
+BA115	=Proposta_Constr_Individual!AI185
+BB115	=IF(BA115=0,"",(IF(BD115<(BA115-10),"ATRASADA",(IF(BD115>(BA115+10),"ADIANTADA","NORMAL")))))
+BC115	20
+BD115	=AF115
+BE115	=IF($AN$82="sim",AC115,BC115)
+BF115	=IF(AND(BC115=$W$109,AO115<BG115,AO114<BG114,AO113<BG113),"Sim","Não")
+BG115	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb5f0>
+BH115	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb650>
+BI115	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb6b0>
+BJ115	=AO115
+BK115	=IF($BK$95="","",(IF(BC115="","",(EDATE($BK$95,BC115)))))
+BL115	=IF(BJ115="","",(IF(BJ115<(BG115),"OBRA LENTA",(IF(BJ115>(BI115),"OBRA RÁPIDA","NORMAL")))))
+AC116	=IF(AC115="","",IF(AC115+1<=$AV$83,AC115+1,""))
+AO116	=IF((AND(AF116="",AJ116="")),AO115,(IF((OR(AJ116="",AJ116=0)),AF116,AJ116)))
+AT116	=IF($AC116="","",$BK116)
+BA116	=Proposta_Constr_Individual!AI186
+BB116	=IF(BA116=0,"",(IF(BD116<(BA116-10),"ATRASADA",(IF(BD116>(BA116+10),"ADIANTADA","NORMAL")))))
+BC116	21
+BD116	=AF116
+BE116	=IF($AN$82="sim",AC116,BC116)
+BF116	=IF(AND(BC116=$W$109,AO116<BG116,AO115<BG115,AO114<BG114),"Sim","Não")
+BG116	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb890>
+BH116	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb8f0>
+BI116	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb950>
+BJ116	=AO116
+BK116	=IF($BK$95="","",(IF(BC116="","",(EDATE($BK$95,BC116)))))
+BL116	=IF(BJ116="","",(IF(BJ116<(BG116),"OBRA LENTA",(IF(BJ116>(BI116),"OBRA RÁPIDA","NORMAL")))))
+AC117	=IF(AC116="","",IF(AC116+1<=$AV$83,AC116+1,""))
+AO117	=IF((AND(AF117="",AJ117="")),AO116,(IF((OR(AJ117="",AJ117=0)),AF117,AJ117)))
+AT117	=IF($AC117="","",$BK117)
+BA117	=Proposta_Constr_Individual!AI187
+BB117	=IF(BA117=0,"",(IF(BD117<(BA117-10),"ATRASADA",(IF(BD117>(BA117+10),"ADIANTADA","NORMAL")))))
+BC117	22
+BD117	=AF117
+BE117	=IF($AN$82="sim",AC117,BC117)
+BF117	=IF(AND(BC117=$W$109,AO117<BG117,AO116<BG116,AO115<BG115),"Sim","Não")
+BG117	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbb9b0>
+BH117	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbba10>
+BI117	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbba70>
+BJ117	=AO117
+BK117	=IF($BK$95="","",(IF(BC117="","",(EDATE($BK$95,BC117)))))
+BL117	=IF(BJ117="","",(IF(BJ117<(BG117),"OBRA LENTA",(IF(BJ117>(BI117),"OBRA RÁPIDA","NORMAL")))))
+AC118	=IF(AC117="","",IF(AC117+1<=$AV$83,AC117+1,""))
+AO118	=IF((AND(AF118="",AJ118="")),AO117,(IF((OR(AJ118="",AJ118=0)),AF118,AJ118)))
+AT118	=IF($AC118="","",$BK118)
+BA118	=Proposta_Constr_Individual!AI188
+BB118	=IF(BA118=0,"",(IF(BD118<(BA118-10),"ATRASADA",(IF(BD118>(BA118+10),"ADIANTADA","NORMAL")))))
+BC118	23
+BD118	=AF118
+BE118	=IF($AN$82="sim",AC118,BC118)
+BF118	=IF(AND(BC118=$W$109,AO118<BG118,AO117<BG117,AO116<BG116),"Sim","Não")
+BG118	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbbad0>
+BH118	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbbb30>
+BI118	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbbb90>
+BJ118	=AO118
+BK118	=IF($BK$95="","",(IF(BC118="","",(EDATE($BK$95,BC118)))))
+BL118	=IF(BJ118="","",(IF(BJ118<(BG118),"OBRA LENTA",(IF(BJ118>(BI118),"OBRA RÁPIDA","NORMAL")))))
+AC119	=IF(AC118="","",IF(AC118+1<=$AV$83,AC118+1,""))
+AO119	=IF((AND(AF119="",AJ119="")),AO118,(IF((OR(AJ119="",AJ119=0)),AF119,AJ119)))
+AT119	=IF($AC119="","",$BK119)
+BA119	=Proposta_Constr_Individual!AI189
+BB119	=IF(BA119=0,"",(IF(BD119<(BA119-10),"ATRASADA",(IF(BD119>(BA119+10),"ADIANTADA","NORMAL")))))
+BC119	24
+BD119	=AF119
+BE119	=IF($AN$82="sim",AC119,BC119)
+BF119	=IF(AND(BC119=$W$109,AO119<BG119,AO118<BG118,AO117<BG117),"Sim","Não")
+BG119	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbbbf0>
+BH119	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbbc50>
+BI119	<openpyxl.worksheet.formula.ArrayFormula object at 0x7f1f28fbbcb0>
+BJ119	=AO119
+BK119	=IF($BK$95="","",(IF(BC119="","",(EDATE($BK$95,BC119)))))
+BL119	=IF(BJ119="","",(IF(BJ119<(BG119),"OBRA LENTA",(IF(BJ119>(BI119),"OBRA RÁPIDA","NORMAL")))))
+AC120	=IF(AC119="","",IF(AC119+1<=$AV$83,AC119+1,""))
+AO120	=IF((AND(AF120="",AJ120="")),AO119,(IF((OR(AJ120="",AJ120=0)),AF120,AJ120)))
+AT120	=IF($AC120="","",$BK120)
+BC120	25
+BD120	=AF120
+BE120	=IF($AN$82="sim",AC120,"")
+BF120	=IF(AND(BC120=$W$109,AO120<BG120,AO119<BG119,AO118<BG118),"Sim","Não")
+BG120	=BG119
+BH120	=BH119
+BI120	=BI119
+BJ120	=AO120
+BK120	=IF($BK$95="","",(IF(BC120="","",(EDATE($BK$95,BC120)))))
+BL120	=IF(BJ120="","",(IF(BJ120<(BG120),"OBRA LENTA",(IF(BJ120>(BI120),"OBRA RÁPIDA","NORMAL")))))
+AC121	=IF(AC120="","",IF(AC120+1<=$AV$83,AC120+1,""))
+AO121	=IF((AND(AF121="",AJ121="")),AO120,(IF((OR(AJ121="",AJ121=0)),AF121,AJ121)))
+AT121	=IF($AC121="","",$BK121)
+BC121	26
+BD121	=AF121
+BE121	=IF($AN$82="sim",AC121,"")
+BF121	=IF(AND(BC121=$W$109,AO121<BG121,AO120<BG120,AO119<BG119),"Sim","Não")
+BG121	=BG120
+BH121	=BH120
+BI121	=BI120
+BJ121	=AO121
+BK121	=IF($BK$95="","",(IF(BC121="","",(EDATE($BK$95,BC121)))))
+BL121	=IF(BJ121="","",(IF(BJ121<(BG121),"OBRA LENTA",(IF(BJ121>(BI121),"OBRA RÁPIDA","NORMAL")))))
+AC122	=IF(AC121="","",IF(AC121+1<=$AV$83,AC121+1,""))
+AO122	=IF((AND(AF122="",AJ122="")),AO121,(IF((OR(AJ122="",AJ122=0)),AF122,AJ122)))
+AT122	=IF($AC122="","",$BK122)
+BC122	27
+BD122	=AF122
+BE122	=IF($AN$82="sim",AC122,"")
+BF122	=IF(AND(BC122=$W$109,AO122<BG122,AO121<BG121,AO120<BG120),"Sim","Não")
+BG122	=BG121
+BH122	=BH121
+BI122	=BI121
+BJ122	=AO122
+BK122	=IF($BK$95="","",(IF(BC122="","",(EDATE($BK$95,BC122)))))
+BL122	=IF(BJ122="","",(IF(BJ122<(BG122),"OBRA LENTA",(IF(BJ122>(BI122),"OBRA RÁPIDA","NORMAL")))))
+AC123	=IF(AC122="","",IF(AC122+1<=$AV$83,AC122+1,""))
+AO123	=IF((AND(AF123="",AJ123="")),AO122,(IF((OR(AJ123="",AJ123=0)),AF123,AJ123)))
+AT123	=IF($AC123="","",$BK123)
+BC123	28
+BD123	=AF123
+BE123	=IF($AN$82="sim",AC123,"")
+BF123	=IF(AND(BC123=$W$109,AO123<BG123,AO122<BG122,AO121<BG121),"Sim","Não")
+BG123	=BG122
+BH123	=BH122
+BI123	=BI122
+BJ123	=AO123
+BK123	=IF($BK$95="","",(IF(BC123="","",(EDATE($BK$95,BC123)))))
+BL123	=IF(BJ123="","",(IF(BJ123<(BG123),"OBRA LENTA",(IF(BJ123>(BI123),"OBRA RÁPIDA","NORMAL")))))
+AC124	=IF(AC123="","",IF(AC123+1<=$AV$83,AC123+1,""))
+AO124	=IF((AND(AF124="",AJ124="")),AO123,(IF((OR(AJ124="",AJ124=0)),AF124,AJ124)))
+AT124	=IF($AC124="","",$BK124)
+BC124	29
+BD124	=AF124
+BE124	=IF($AN$82="sim",AC124,"")
+BF124	=IF(AND(BC124=$W$109,AO124<BG124,AO123<BG123,AO122<BG122),"Sim","Não")
+BG124	=BG123
+BH124	=BH123
+BI124	=BI123
+BJ124	=AO124
+BK124	=IF($BK$95="","",(IF(BC124="","",(EDATE($BK$95,BC124)))))
+BL124	=IF(BJ124="","",(IF(BJ124<(BG124),"OBRA LENTA",(IF(BJ124>(BI124),"OBRA RÁPIDA","NORMAL")))))
+AC125	=IF(AC124="","",IF(AC124+1<=$AV$82,AC124+1,""))
+AO125	=IF((AND(AF125="",AJ125="")),AO124,(IF((OR(AJ125="",AJ125=0)),AF125,AJ125)))
+AT125	=IF($AC125="","",$BK125)
+BC125	30
+BD125	=AF125
+BE125	=IF($AN$82="sim",AC125,"")
+BF125	=IF(AND(BC125=$W$109,AO125<BG125,AO124<BG124,AO123<BG123),"Sim","Não")
+BG125	=BG124
+BH125	=BH124
+BI125	=BI124
+BJ125	=AO125
+BK125	=IF($BK$95="","",(IF(BC125="","",(EDATE($BK$95,BC125)))))
+BL125	=IF(BJ125="","",(IF(BJ125<(BG125),"OBRA LENTA",(IF(BJ125>(BI125),"OBRA RÁPIDA","NORMAL")))))
+AC126	=IF(AC125="","",IF(AC125+1<=#NAME?,AC125+1,""))
+AO126	=IF((AND(AF126="",AJ126="")),AO125,(IF((OR(AJ126="",AJ126=0)),AF126,AJ126)))
+AT126	=IF($AC126="","",$BK126)
+BC126	31
+BD126	=AF126
+BE126	=IF($AN$82="sim",AC126,"")
+BG126	=BG125
+BH126	=BH125
+BI126	=BI125
+BJ126	=AO126
+BK126	=IF($BK$95="","",(IF(BC126="","",(EDATE($BK$95,BC126)))))
+BL126	=IF(BJ126="","",(IF(BJ126<(BG126),"ATRASADA",(IF(BJ126>(BI126),"ADIANTADA","NORMAL")))))
+AC127	=IF(AC126="","",IF(AC126+1<=#NAME?,AC126+1,""))
+AO127	=IF((AND(AF127="",AJ127="")),AO126,(IF((OR(AJ127="",AJ127=0)),AF127,AJ127)))
+AT127	=IF($AC127="","",$BK127)
+BC127	32
+BD127	=AF127
+BE127	=IF($AN$82="sim",AC127,"")
+BG127	=BG126
+BH127	=BH126
+BI127	=BI126
+BJ127	=AO127
+BK127	=IF($BK$95="","",(IF(BC127="","",(EDATE($BK$95,BC127)))))
+BL127	=IF(BJ127="","",(IF(BJ127<(BG127),"ATRASADA",(IF(BJ127>(BI127),"ADIANTADA","NORMAL")))))
+AC128	=IF(AC127="","",IF(AC127+1<=#NAME?,AC127+1,""))
+AO128	=IF((AND(AF128="",AJ128="")),AO127,(IF((OR(AJ128="",AJ128=0)),AF128,AJ128)))
+AT128	=IF($AC128="","",$BK128)
+BC128	33
+BD128	=AF128
+BE128	=IF($AN$82="sim",AC128,"")
+BG128	=BG127
+BH128	=BH127
+BI128	=BI127
+BJ128	=AO128
+BK128	=IF($BK$95="","",(IF(BC128="","",(EDATE($BK$95,BC128)))))
+BL128	=IF(BJ128="","",(IF(BJ128<(BG128),"ATRASADA",(IF(BJ128>(BI128),"ADIANTADA","NORMAL")))))
+AC129	=IF(AC128="","",IF(AC128+1<=#NAME?,AC128+1,""))
+AO129	=IF((AND(AF129="",AJ129="")),AO128,(IF((OR(AJ129="",AJ129=0)),AF129,AJ129)))
+AT129	=IF($AC129="","",$BK129)
+BC129	34
+BD129	=AF129
+BE129	=IF($AN$82="sim",AC129,"")
+BG129	=BG128
+BH129	=BH128
+BI129	=BI128
+BJ129	=AO129
+BK129	=IF($BK$95="","",(IF(BC129="","",(EDATE($BK$95,BC129)))))
+BL129	=IF(BJ129="","",(IF(BJ129<(BG129),"ATRASADA",(IF(BJ129>(BI129),"ADIANTADA","NORMAL")))))
+AC130	=IF(AC129="","",IF(AC129+1<=#NAME?,AC129+1,""))
+AO130	=IF((AND(AF130="",AJ130="")),AO129,(IF((OR(AJ130="",AJ130=0)),AF130,AJ130)))
+AT130	=IF($AC130="","",$BK130)
+BC130	35
+BD130	=AF130
+BE130	=IF($AN$82="sim",AC130,"")
+BG130	=BG129
+BH130	=BH129
+BI130	=BI129
+BJ130	=AO130
+BK130	=IF($BK$95="","",(IF(BC130="","",(EDATE($BK$95,BC130)))))
+BL130	=IF(BJ130="","",(IF(BJ130<(BG130),"ATRASADA",(IF(BJ130>(BI130),"ADIANTADA","NORMAL")))))
+AC131	=IF(AC130="","",IF(AC130+1<=#NAME?,AC130+1,""))
+AO131	=IF((AND(AF131="",AJ131="")),AO130,(IF((OR(AJ131="",AJ131=0)),AF131,AJ131)))
+AT131	=IF($AC131="","",$BK131)
+BC131	36
+BD131	=AF131
+BE131	=IF($AN$82="sim",AC131,"")
+BG131	=BG130
+BH131	=BH130
+BI131	=BI130
+BJ131	=AO131
+BK131	=IF($BK$95="","",(IF(BC131="","",(EDATE($BK$95,BC131)))))
+BL131	=IF(BJ131="","",(IF(BJ131<(BG131),"ATRASADA",(IF(BJ131>(BI131),"ADIANTADA","NORMAL")))))
+AC132	=IF(AC131="","",IF(AC131+1<=#NAME?,AC131+1,""))
+AO132	=IF((AND(AF132="",AJ132="")),AO131,(IF((OR(AJ132="",AJ132=0)),AF132,AJ132)))
+AT132	=IF($AC132="","",$BK132)
+BC132	37
+BD132	=AF132
+BE132	=IF($AN$82="sim",AC132,"")
+BG132	=BG131
+BH132	=BH131
+BI132	=BI131
+BJ132	=AO132
+BK132	=IF($BK$95="","",(IF(BC132="","",(EDATE($BK$95,BC132)))))
+BL132	=IF(BJ132="","",(IF(BJ132<(BG132),"ATRASADA",(IF(BJ132>(BI132),"ADIANTADA","NORMAL")))))
+AC133	=IF(AC132="","",IF(AC132+1<=#NAME?,AC132+1,""))
+AO133	=IF((AND(AF133="",AJ133="")),AO132,(IF((OR(AJ133="",AJ133=0)),AF133,AJ133)))
+AT133	=IF($AC133="","",$BK133)
+BC133	38
+BD133	=AF133
+BE133	=IF($AN$82="sim",AC133,"")
+BG133	=BG132
+BH133	=BH132
+BI133	=BI132
+BJ133	=AO133
+BK133	=IF($BK$95="","",(IF(BC133="","",(EDATE($BK$95,BC133)))))
+BL133	=IF(BJ133="","",(IF(BJ133<(BG133),"ATRASADA",(IF(BJ133>(BI133),"ADIANTADA","NORMAL")))))
+AC134	=IF(AC133="","",IF(AC133+1<=#NAME?,AC133+1,""))
+AO134	=IF((AND(AF134="",AJ134="")),AO133,(IF((OR(AJ134="",AJ134=0)),AF134,AJ134)))
+AT134	=IF($AC134="","",$BK134)
+BC134	39
+BD134	=AF134
+BE134	=IF($AN$82="sim",AC134,"")
+BG134	=BG133
+BH134	=BH133
+BI134	=BI133
+BJ134	=AO134
+BK134	=IF($BK$95="","",(IF(BC134="","",(EDATE($BK$95,BC134)))))
+BL134	=IF(BJ134="","",(IF(BJ134<(BG134),"ATRASADA",(IF(BJ134>(BI134),"ADIANTADA","NORMAL")))))
+AC135	=IF(AC134="","",IF(AC134+1<=#NAME?,AC134+1,""))
+AO135	=IF((AND(AF135="",AJ135="")),AO134,(IF((OR(AJ135="",AJ135=0)),AF135,AJ135)))
+AT135	=IF($AC135="","",$BK135)
+BC135	40
+BD135	=AF135
+BE135	=IF($AN$82="sim",AC135,"")
+BG135	=BG134
+BH135	=BH134
+BI135	=BI134
+BJ135	=AO135
+BK135	=IF($BK$95="","",(IF(BC135="","",(EDATE($BK$95,BC135)))))
+BL135	=IF(BJ135="","",(IF(BJ135<(BG135),"ATRASADA",(IF(BJ135>(BI135),"ADIANTADA","NORMAL")))))
+AC136	=IF(AC135="","",IF(AC135+1<=#NAME?,AC135+1,""))
+AO136	=IF((AND(AF136="",AJ136="")),AO135,(IF((OR(AJ136="",AJ136=0)),AF136,AJ136)))
+AT136	=IF($AC136="","",$BK136)
+BC136	41
+BD136	=AF136
+BE136	=IF($AN$82="sim",AC136,"")
+BG136	=BG135
+BH136	=BH135
+BI136	=BI135
+BJ136	=AO136
+BK136	=IF($BK$95="","",(IF(BC136="","",(EDATE($BK$95,BC136)))))
+BL136	=IF(BJ136="","",(IF(BJ136<(BG136),"ATRASADA",(IF(BJ136>(BI136),"ADIANTADA","NORMAL")))))
+AC137	=IF(AC136="","",IF(AC136+1<=#NAME?,AC136+1,""))
+AO137	=IF((AND(AF137="",AJ137="")),AO136,(IF((OR(AJ137="",AJ137=0)),AF137,AJ137)))
+AT137	=IF($AC137="","",$BK137)
+BC137	42
+BD137	=AF137
+BE137	=IF($AN$82="sim",AC137,"")
+BG137	=BG136
+BH137	=BH136
+BI137	=BI136
+BJ137	=AO137
+BK137	=IF($BK$95="","",(IF(BC137="","",(EDATE($BK$95,BC137)))))
+BL137	=IF(BJ137="","",(IF(BJ137<(BG137),"ATRASADA",(IF(BJ137>(BI137),"ADIANTADA","NORMAL")))))
+AC138	=IF(AC137="","",IF(AC137+1<=#NAME?,AC137+1,""))
+AO138	=IF((AND(AF138="",AJ138="")),AO137,(IF((OR(AJ138="",AJ138=0)),AF138,AJ138)))
+AT138	=IF($AC138="","",$BK138)
+BC138	43
+BD138	=AF138
+BE138	=IF($AN$82="sim",AC138,"")
+BG138	=BG137
+BH138	=BH137
+BI138	=BI137
+BJ138	=AO138
+BK138	=IF($BK$95="","",(IF(BC138="","",(EDATE($BK$95,BC138)))))
+BL138	=IF(BJ138="","",(IF(BJ138<(BG138),"ATRASADA",(IF(BJ138>(BI138),"ADIANTADA","NORMAL")))))
+AC139	=IF(AC138="","",IF(AC138+1<=#NAME?,AC138+1,""))
+AO139	=IF((AND(AF139="",AJ139="")),AO138,(IF((OR(AJ139="",AJ139=0)),AF139,AJ139)))
+AT139	=IF($AC139="","",$BK139)
+BC139	44
+BD139	=AF139
+BE139	=IF($AN$82="sim",AC139,"")
+BG139	=BG138
+BH139	=BH138
+BI139	=BI138
+BJ139	=AO139
+BK139	=IF($BK$95="","",(IF(BC139="","",(EDATE($BK$95,BC139)))))
+BL139	=IF(BJ139="","",(IF(BJ139<(BG139),"ATRASADA",(IF(BJ139>(BI139),"ADIANTADA","NORMAL")))))
+AC140	=IF(AC139="","",IF(AC139+1<=#NAME?,AC139+1,""))
+AO140	=IF((AND(AF140="",AJ140="")),AO139,(IF((OR(AJ140="",AJ140=0)),AF140,AJ140)))
+AT140	=IF($AC140="","",$BK140)
+BC140	45
+BD140	=AF140
+BE140	=IF($AN$82="sim",AC140,"")
+BG140	=BG139
+BH140	=BH139
+BI140	=BI139
+BJ140	=AO140
+BK140	=IF($BK$95="","",(IF(BC140="","",(EDATE($BK$95,BC140)))))
+BL140	=IF(BJ140="","",(IF(BJ140<(BG140),"ATRASADA",(IF(BJ140>(BI140),"ADIANTADA","NORMAL")))))
+AC141	=IF(AC140="","",IF(AC140+1<=#NAME?,AC140+1,""))
+AO141	=IF((AND(AF141="",AJ141="")),AO140,(IF((OR(AJ141="",AJ141=0)),AF141,AJ141)))
+AT141	=IF($AC141="","",$BK141)
+BC141	46
+BD141	=AF141
+BE141	=IF($AN$82="sim",AC141,"")
+BG141	=BG140
+BH141	=BH140
+BI141	=BI140
+BJ141	=AO141
+BK141	=IF($BK$95="","",(IF(BC141="","",(EDATE($BK$95,BC141)))))
+BL141	=IF(BJ141="","",(IF(BJ141<(BG141),"ATRASADA",(IF(BJ141>(BI141),"ADIANTADA","NORMAL")))))
+AC142	=IF(AC141="","",IF(AC141+1<=#NAME?,AC141+1,""))
+AO142	=IF((AND(AF142="",AJ142="")),AO141,(IF((OR(AJ142="",AJ142=0)),AF142,AJ142)))
+AT142	=IF($AC142="","",$BK142)
+BC142	47
+BD142	=AF142
+BE142	=IF($AN$82="sim",AC142,"")
+BG142	=BG141
+BH142	=BH141
+BI142	=BI141
+BJ142	=AO142
+BK142	=IF($BK$95="","",(IF(BC142="","",(EDATE($BK$95,BC142)))))
+BL142	=IF(BJ142="","",(IF(BJ142<(BG142),"ATRASADA",(IF(BJ142>(BI142),"ADIANTADA","NORMAL")))))
+AC143	=IF(AC142="","",IF(AC142+1<=#NAME?,AC142+1,""))
+AO143	=IF((AND(AF143="",AJ143="")),AO142,(IF((OR(AJ143="",AJ143=0)),AF143,AJ143)))
+AT143	=IF($AC143="","",$BK143)
+BC143	48
+BD143	=AF143
+BE143	=IF($AN$82="sim",AC143,"")
+BG143	=BG142
+BH143	=BH142
+BI143	=BI142
+BJ143	=AO143
+BK143	=IF($BK$95="","",(IF(BC143="","",(EDATE($BK$95,BC143)))))
+BL143	=IF(BJ143="","",(IF(BJ143<(BG143),"ATRASADA",(IF(BJ143>(BI143),"ADIANTADA","NORMAL")))))
+AC144	=IF(AC143="","",IF(AC143+1<=#NAME?,AC143+1,""))
+AO144	=IF((AND(AF144="",AJ144="")),AO143,(IF((OR(AJ144="",AJ144=0)),AF144,AJ144)))
+AT144	=IF($AC144="","",$BK144)
+BC144	49
+BD144	=AF144
+BE144	=IF($AN$82="sim",AC144,"")
+BG144	=BG143
+BH144	=BH143
+BI144	=BI143
+BJ144	=AO144
+BK144	=IF($BK$95="","",(IF(BC144="","",(EDATE($BK$95,BC144)))))
+BL144	=IF(BJ144="","",(IF(BJ144<(BG144),"ATRASADA",(IF(BJ144>(BI144),"ADIANTADA","NORMAL")))))
+AC145	=IF(AC144="","",IF(AC144+1<=#NAME?,AC144+1,""))
+AO145	=IF((AND(AF145="",AJ145="")),AO144,(IF((OR(AJ145="",AJ145=0)),AF145,AJ145)))
+AT145	=IF($AC145="","",$BK145)
+BC145	50
+BD145	=AF145
+BE145	=IF($AN$82="sim",AC145,"")
+BG145	=BG144
+BH145	=BH144
+BI145	=BI144
+BJ145	=AO145
+BK145	=IF($BK$95="","",(IF(BC145="","",(EDATE($BK$95,BC145)))))
+BL145	=IF(BJ145="","",(IF(BJ145<(BG145),"ATRASADA",(IF(BJ145>(BI145),"ADIANTADA","NORMAL")))))
+AC146	=IF(AC145="","",IF(AC145+1<=#NAME?,AC145+1,""))
+AO146	=IF((AND(AF146="",AJ146="")),AO145,(IF((OR(AJ146="",AJ146=0)),AF146,AJ146)))
+AT146	=IF($AC146="","",$BK146)
+BC146	51
+BD146	=AF146
+BE146	=IF($AN$82="sim",AC146,"")
+BG146	=BG145
+BH146	=BH145
+BI146	=BI145
+BJ146	=AO146
+BK146	=IF($BK$95="","",(IF(BC146="","",(EDATE($BK$95,BC146)))))
+BL146	=IF(BJ146="","",(IF(BJ146<(BG146),"ATRASADA",(IF(BJ146>(BI146),"ADIANTADA","NORMAL")))))
+AC147	=IF(AC146="","",IF(AC146+1<=#NAME?,AC146+1,""))
+AO147	=IF((AND(AF147="",AJ147="")),AO146,(IF((OR(AJ147="",AJ147=0)),AF147,AJ147)))
+AT147	=IF($AC147="","",$BK147)
+BC147	52
+BD147	=AF147
+BE147	=IF($AN$82="sim",AC147,"")
+BG147	=BG146
+BH147	=BH146
+BI147	=BI146
+BJ147	=AO147
+BK147	=IF($BK$95="","",(IF(BC147="","",(EDATE($BK$95,BC147)))))
+BL147	=IF(BJ147="","",(IF(BJ147<(BG147),"ATRASADA",(IF(BJ147>(BI147),"ADIANTADA","NORMAL")))))
+AC148	=IF(AC147="","",IF(AC147+1<=#NAME?,AC147+1,""))
+AO148	=IF((AND(AF148="",AJ148="")),AO147,(IF((OR(AJ148="",AJ148=0)),AF148,AJ148)))
+AT148	=IF($AC148="","",$BK148)
+BC148	53
+BD148	=AF148
+BE148	=IF($AN$82="sim",AC148,"")
+BG148	=BG147
+BH148	=BH147
+BI148	=BI147
+BJ148	=AO148
+BK148	=IF($BK$95="","",(IF(BC148="","",(EDATE($BK$95,BC148)))))
+BL148	=IF(BJ148="","",(IF(BJ148<(BG148),"ATRASADA",(IF(BJ148>(BI148),"ADIANTADA","NORMAL")))))
+AC149	=IF(AC148="","",IF(AC148+1<=#NAME?,AC148+1,""))
+AO149	=IF((AND(AF149="",AJ149="")),AO148,(IF((OR(AJ149="",AJ149=0)),AF149,AJ149)))
+AT149	=IF($AC149="","",$BK149)
+BC149	54
+BD149	=AF149
+BE149	=IF($AN$82="sim",AC149,"")
+BG149	=BG148
+BH149	=BH148
+BI149	=BI148
+BJ149	=AO149
+BK149	=IF($BK$95="","",(IF(BC149="","",(EDATE($BK$95,BC149)))))
+BL149	=IF(BJ149="","",(IF(BJ149<(BG149),"ATRASADA",(IF(BJ149>(BI149),"ADIANTADA","NORMAL")))))
+AC150	=IF(AC149="","",IF(AC149+1<=#NAME?,AC149+1,""))
+AO150	=IF((AND(AF150="",AJ150="")),AO149,(IF((OR(AJ150="",AJ150=0)),AF150,AJ150)))
+AT150	=IF($AC150="","",$BK150)
+BC150	55
+BD150	=AF150
+BE150	=IF($AN$82="sim",AC150,"")
+BG150	=BG149
+BH150	=BH149
+BI150	=BI149
+BJ150	=AO150
+BK150	=IF($BK$95="","",(IF(BC150="","",(EDATE($BK$95,BC150)))))
+BL150	=IF(BJ150="","",(IF(BJ150<(BG150),"ATRASADA",(IF(BJ150>(BI150),"ADIANTADA","NORMAL")))))
+AC151	=IF(AC150="","",IF(AC150+1<=#NAME?,AC150+1,""))
+AO151	=IF((AND(AF151="",AJ151="")),AO150,(IF((OR(AJ151="",AJ151=0)),AF151,AJ151)))
+AT151	=IF($AC151="","",$BK151)
+BC151	56
+BD151	=AF151
+BE151	=IF($AN$82="sim",AC151,"")
+BG151	=BG150
+BH151	=BH150
+BI151	=BI150
+BJ151	=AO151
+BK151	=IF($BK$95="","",(IF(BC151="","",(EDATE($BK$95,BC151)))))
+BL151	=IF(BJ151="","",(IF(BJ151<(BG151),"ATRASADA",(IF(BJ151>(BI151),"ADIANTADA","NORMAL")))))
+AC152	=IF(AC151="","",IF(AC151+1<=#NAME?,AC151+1,""))
+AO152	=IF((AND(AF152="",AJ152="")),AO151,(IF((OR(AJ152="",AJ152=0)),AF152,AJ152)))
+AT152	=IF($AC152="","",$BK152)
+BC152	57
+BD152	=AF152
+BE152	=IF($AN$82="sim",AC152,"")
+BG152	=BG151
+BH152	=BH151
+BI152	=BI151
+BJ152	=AO152
+BK152	=IF($BK$95="","",(IF(BC152="","",(EDATE($BK$95,BC152)))))
+BL152	=IF(BJ152="","",(IF(BJ152<(BG152),"ATRASADA",(IF(BJ152>(BI152),"ADIANTADA","NORMAL")))))
+AC153	=IF(AC152="","",IF(AC152+1<=#NAME?,AC152+1,""))
+AO153	=IF((AND(AF153="",AJ153="")),AO152,(IF((OR(AJ153="",AJ153=0)),AF153,AJ153)))
+AT153	=IF($AC153="","",$BK153)
+BC153	58
+BD153	=AF153
+BE153	=IF($AN$82="sim",AC153,"")
+BG153	=BG152
+BH153	=BH152
+BI153	=BI152
+BJ153	=AO153
+BK153	=IF($BK$95="","",(IF(BC153="","",(EDATE($BK$95,BC153)))))
+BL153	=IF(BJ153="","",(IF(BJ153<(BG153),"ATRASADA",(IF(BJ153>(BI153),"ADIANTADA","NORMAL")))))
+AC154	=IF(AC153="","",IF(AC153+1<=#NAME?,AC153+1,""))
+AO154	=IF((AND(AF154="",AJ154="")),AO153,(IF((OR(AJ154="",AJ154=0)),AF154,AJ154)))
+AT154	=IF($AC154="","",$BK154)
+BC154	59
+BD154	=AF154
+BE154	=IF($AN$82="sim",AC154,"")
+BG154	=BG153
+BH154	=BH153
+BI154	=BI153
+BJ154	=AO154
+BK154	=IF($BK$95="","",(IF(BC154="","",(EDATE($BK$95,BC154)))))
+BL154	=IF(BJ154="","",(IF(BJ154<(BG154),"ATRASADA",(IF(BJ154>(BI154),"ADIANTADA","NORMAL")))))
+AC155	=IF(AC154="","",IF(AC154+1<=#NAME?,AC154+1,""))
+AO155	=IF((AND(AF155="",AJ155="")),AO154,(IF((OR(AJ155="",AJ155=0)),AF155,AJ155)))
+AT155	=IF($AC155="","",$BK155)
+BC155	60
+BD155	=AF155
+BE155	=IF($AN$82="sim",AC155,"")
+BG155	=BG154
+BH155	=BH154
+BI155	=BI154
+BJ155	=AO155
+BK155	=IF($BK$95="","",(IF(BC155="","",(EDATE($BK$95,BC155)))))
+BL155	=IF(BJ155="","",(IF(BJ155<(BG155),"ATRASADA",(IF(BJ155>(BI155),"ADIANTADA","NORMAL")))))
+AC156	=IF(AC155="","",IF(AC155+1<=#NAME?,AC155+1,""))
+AO156	=IF((AND(AF156="",AJ156="")),AO155,(IF((OR(AJ156="",AJ156=0)),AF156,AJ156)))
+AT156	=IF($AC156="","",$BK156)
+BC156	61
+BD156	=AF156
+BE156	=IF($AN$82="sim",AC156,"")
+BG156	=BG155
+BH156	=BH155
+BI156	=BI155
+BJ156	=AO156
+BK156	=IF($BK$95="","",(IF(BC156="","",(EDATE($BK$95,BC156)))))
+BL156	=IF(BJ156="","",(IF(BJ156<(BG156),"ATRASADA",(IF(BJ156>(BI156),"ADIANTADA","NORMAL")))))
+AC157	=IF(AC156="","",IF(AC156+1<=#NAME?,AC156+1,""))
+AO157	=IF((AND(AF157="",AJ157="")),AO156,(IF((OR(AJ157="",AJ157=0)),AF157,AJ157)))
+AT157	=IF($AC157="","",$BK157)
+BC157	62
+BD157	=AF157
+BE157	=IF($AN$82="sim",AC157,"")
+BG157	=BG156
+BH157	=BH156
+BI157	=BI156
+BJ157	=AO157
+BK157	=IF($BK$95="","",(IF(BC157="","",(EDATE($BK$95,BC157)))))
+BL157	=IF(BJ157="","",(IF(BJ157<(BG157),"ATRASADA",(IF(BJ157>(BI157),"ADIANTADA","NORMAL")))))
+AC158	=IF(AC157="","",IF(AC157+1<=#NAME?,AC157+1,""))
+AO158	=IF((AND(AF158="",AJ158="")),AO157,(IF((OR(AJ158="",AJ158=0)),AF158,AJ158)))
+AT158	=IF($AC158="","",$BK158)
+BC158	63
+BD158	=AF158
+BE158	=IF($AN$82="sim",AC158,"")
+BG158	=BG157
+BH158	=BH157
+BI158	=BI157
+BJ158	=AO158
+BK158	=IF($BK$95="","",(IF(BC158="","",(EDATE($BK$95,BC158)))))
+BL158	=IF(BJ158="","",(IF(BJ158<(BG158),"ATRASADA",(IF(BJ158>(BI158),"ADIANTADA","NORMAL")))))
+AC159	=IF(AC158="","",IF(AC158+1<=#NAME?,AC158+1,""))
+AO159	=IF((AND(AF159="",AJ159="")),AO158,(IF((OR(AJ159="",AJ159=0)),AF159,AJ159)))
+AT159	=IF($AC159="","",$BK159)
+BC159	64
+BD159	=AF159
+BE159	=IF($AN$82="sim",AC159,"")
+BG159	=BG158
+BH159	=BH158
+BI159	=BI158
+BJ159	=AO159
+BK159	=IF($BK$95="","",(IF(BC159="","",(EDATE($BK$95,BC159)))))
+BL159	=IF(BJ159="","",(IF(BJ159<(BG159),"ATRASADA",(IF(BJ159>(BI159),"ADIANTADA","NORMAL")))))
+AC160	=IF(AC159="","",IF(AC159+1<=#NAME?,AC159+1,""))
+AO160	=IF((AND(AF160="",AJ160="")),AO159,(IF((OR(AJ160="",AJ160=0)),AF160,AJ160)))
+AT160	=IF($AC160="","",$BK160)
+BC160	65
+BD160	=AF160
+BE160	=IF($AN$82="sim",AC160,"")
+BG160	=BG159
+BH160	=BH159
+BI160	=BI159
+BJ160	=AO160
+BK160	=IF($BK$95="","",(IF(BC160="","",(EDATE($BK$95,BC160)))))
+BL160	=IF(BJ160="","",(IF(BJ160<(BG160),"ATRASADA",(IF(BJ160>(BI160),"ADIANTADA","NORMAL")))))
+AC161	=IF(AC160="","",IF(AC160+1<=#NAME?,AC160+1,""))
+AO161	=IF((AND(AF161="",AJ161="")),AO160,(IF((OR(AJ161="",AJ161=0)),AF161,AJ161)))
+AT161	=IF($AC161="","",$BK161)
+BC161	66
+BD161	=AF161
+BE161	=IF($AN$82="sim",AC161,"")
+BG161	=BG160
+BH161	=BH160
+BI161	=BI160
+BJ161	=AO161
+BK161	=IF($BK$95="","",(IF(BC161="","",(EDATE($BK$95,BC161)))))
+BL161	=IF(BJ161="","",(IF(BJ161<(BG161),"ATRASADA",(IF(BJ161>(BI161),"ADIANTADA","NORMAL")))))
+AC162	=IF(AC161="","",IF(AC161+1<=#NAME?,AC161+1,""))
+AO162	=IF((AND(AF162="",AJ162="")),AO161,(IF((OR(AJ162="",AJ162=0)),AF162,AJ162)))
+AT162	=IF($AC162="","",$BK162)
+BC162	67
+BD162	=AF162
+BE162	=IF($AN$82="sim",AC162,"")
+BG162	=BG161
+BH162	=BH161
+BI162	=BI161
+BJ162	=AO162
+BK162	=IF($BK$95="","",(IF(BC162="","",(EDATE($BK$95,BC162)))))
+BL162	=IF(BJ162="","",(IF(BJ162<(BG162),"ATRASADA",(IF(BJ162>(BI162),"ADIANTADA","NORMAL")))))
+AC163	=IF(AC162="","",IF(AC162+1<=#NAME?,AC162+1,""))
+AO163	=IF((AND(AF163="",AJ163="")),AO162,(IF((OR(AJ163="",AJ163=0)),AF163,AJ163)))
+AT163	=IF($AC163="","",$BK163)
+BC163	68
+BD163	=AF163
+BE163	=IF($AN$82="sim",AC163,"")
+BG163	=BG162
+BH163	=BH162
+BI163	=BI162
+BJ163	=AO163
+BK163	=IF($BK$95="","",(IF(BC163="","",(EDATE($BK$95,BC163)))))
+BL163	=IF(BJ163="","",(IF(BJ163<(BG163),"ATRASADA",(IF(BJ163>(BI163),"ADIANTADA","NORMAL")))))
+AC164	=IF(AC163="","",IF(AC163+1<=#NAME?,AC163+1,""))
+AO164	=IF((AND(AF164="",AJ164="")),AO163,(IF((OR(AJ164="",AJ164=0)),AF164,AJ164)))
+AT164	=IF($AC164="","",$BK164)
+BC164	69
+BD164	=AF164
+BE164	=IF($AN$82="sim",AC164,"")
+BG164	=BG163
+BH164	=BH163
+BI164	=BI163
+BJ164	=AO164
+BK164	=IF($BK$95="","",(IF(BC164="","",(EDATE($BK$95,BC164)))))
+BL164	=IF(BJ164="","",(IF(BJ164<(BG164),"ATRASADA",(IF(BJ164>(BI164),"ADIANTADA","NORMAL")))))
+AC165	=IF(AC164="","",IF(AC164+1<=#NAME?,AC164+1,""))
+AO165	=IF((AND(AF165="",AJ165="")),AO164,(IF((OR(AJ165="",AJ165=0)),AF165,AJ165)))
+AT165	=IF($AC165="","",$BK165)
+BC165	70
+BD165	=AF165
+BE165	=IF($AN$82="sim",AC165,"")
+BG165	=BG164
+BH165	=BH164
+BI165	=BI164
+BJ165	=AO165
+BK165	=IF($BK$95="","",(IF(BC165="","",(EDATE($BK$95,BC165)))))
+BL165	=IF(BJ165="","",(IF(BJ165<(BG165),"ATRASADA",(IF(BJ165>(BI165),"ADIANTADA","NORMAL")))))
+AC166	=IF(AC165="","",IF(AC165+1<=#NAME?,AC165+1,""))
+AO166	=IF((AND(AF166="",AJ166="")),AO165,(IF((OR(AJ166="",AJ166=0)),AF166,AJ166)))
+AT166	=IF($AC166="","",$BK166)
+BC166	71
+BD166	=AF166
+BE166	=IF($AN$82="sim",AC166,"")
+BG166	=BG165
+BH166	=BH165
+BI166	=BI165
+BJ166	=AO166
+BK166	=IF($BK$95="","",(IF(BC166="","",(EDATE($BK$95,BC166)))))
+BL166	=IF(BJ166="","",(IF(BJ166<(BG166),"ATRASADA",(IF(BJ166>(BI166),"ADIANTADA","NORMAL")))))
+AC167	=IF(AC166="","",IF(AC166+1<=#NAME?,AC166+1,""))
+AO167	=IF((AND(AF167="",AJ167="")),AO166,(IF((OR(AJ167="",AJ167=0)),AF167,AJ167)))
+AT167	=IF($AC167="","",$BK167)
+BC167	72
+BD167	=AF167
+BE167	=IF($AN$82="sim",AC167,"")
+BG167	=BG166
+BH167	=BH166
+BI167	=BI166
+BJ167	=AO167
+BK167	=IF($BK$95="","",(IF(BC167="","",(EDATE($BK$95,BC167)))))
+BL167	=IF(BJ167="","",(IF(BJ167<(BG167),"ATRASADA",(IF(BJ167>(BI167),"ADIANTADA","NORMAL")))))
+G168	Operação com evolução inferior a referência por 3 ou mais etapas consecutivas? 
+AS168	=BN99
+G169	 % Executado nessa etapa da PLS  ultrapassa a referência de evolução típica mensal?
+AS169	=IF(AND(AQ77<=264000,Y108*AQ77>AQ77*26),"Sim",IF(AND(AQ77>264000,AQ77<=500000,Y108*AQ77>AQ77*17),"Sim",IF(AND(AQ77>500000,Y108*AQ77>AQ77*14),"Sim","Não")))
+G170	É optante pelo Selo Casa Azul Caixa - Unidade Isolada? (Responda Sim apenas se contratou financiamento com a certificaçao Sela Casa Azul)
+G171	Existem itens/serviços concluídos ou em execução para atendimento aos Critérios do Selo Casa Azul CAIXA - Unidade Isolada ? (Indicar os itens concluídos e em execução e evidencia-los nas fotos se responder "Sim")
+G172	Itens não iniciados
+G173	Itens em execução
+G174	Itens concluídos
+G175	Todos os itens/serviços para atendimento aos Critérios do Selo Casa Azul estão concluídos? (Evidenciar nas fotos se responder "Sim")
+AS175	Sim
+E195	endfim0
+G196	RELATÓRIO FOTOGRÁFICO
+E197	endfim0
+G212	Descrever foto
+AC212	Descrever foto
+G228	Descrever foto
+AC228	Descrever foto
+G244	Descrever foto
+AC244	Descrever foto
+E246	endfim0
+G261	Descrever foto
+AC261	Descrever foto
+G277	Descrever foto
+AC277	Descrever foto
+G293	Descrever foto
+AC293	Descrever foto
+E295	endfim0
+AD301	RL
+AE301	Cliente/Proponente
+H302	LD
+I302	Local e data
+AD302	Nome:
+AE302	=#NAME?
+AD303	CPF:
+AE303	=AK59
+G304	O CLIENTE e o RESPONSÁVEL TÉCNICO pela execução da obra declaram, sob as penas da Lei, que: as informações aqui prestadas são verídicas e correspondem fielmente a atual situação da obra; a obra está sendo executada conforme o projeto apresentado ao órgão municipal e à CAIXA, sem qualquer alteração o
+AD306	AE
+AE306	Responsável Técnico pela Execução da Obra
+AD307	Nome:
+AE307	=G65
+AD308	CPF:
+AE308	=AK65
+AO308	CAU/CREA/CFT:
+AP308	=AB65&"/"&AI65
+E309	endfim0
+A321	0

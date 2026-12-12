@@ -1,0 +1,120 @@
+B2	Apoio à Produção de Imóveis
+C2	FGTS
+D2	SBPE
+E2	FGTS/SBPE
+G2	Orientações de preenchimento da justificativa
+C3	FGTS
+D3	SBPE
+E3	FGTS/SBPE
+G3	Para todos os tipos: Será assinalado "satifatória após futra implantação" apenas se a previsão de execução for concomitante à construção do empreendimento, com custos não incidentes. Nesse caso, deverá ser preenchido quadro seguinte.
+B4	Apoio à Produção de Imóveis - Operações Especiais
+C4	FGTS
+G4	Rede de esgoto pública: Se assinalado "dispensável", deverá ser informada a solução de esgotamento sanitário proposta, como sumidouro, valas de infiltração etc.
+B5	PEC / MPE
+C5	FGTS
+D5	SBPE
+E5	FGTS/SBPE
+G5	Abastecimento de gás: Se assinalado "dispensável", deverá ser informada a solução proposta, como utilização de botijão individual ou central de gás com botijões coletivos.
+B6	Alocação de Recursos em Construção
+C6	FGTS
+D6	SBPE
+E6	FGTS/SBPE
+G6	Rede de águas pluviais: Se assinalado "dispensável", deverá ser informada a solução de drenagem proposta, como escoamento superficial, constanto a destinação final.
+B7	Produção de Lotes Urbanizados - PRODULOTE - PJ
+C7	SBPE/SFI
+G7	Coleta de lixo e transporte coletivo: Será assinalado "não disponível" quando o Município não dispuser dos serviços.
+B8	MCMV - Recursos FAR
+C8	FAR
+B9	MCMV Entidades - Recursos FDS
+C9	FDS
+B10	MCMV Rural - PNHR
+C10	OGU
+B11	Outro
+C11	FGTS
+D11	SBPE
+E11	FGTS/SBPE
+F11	Outros
+B14	Abastecimento água
+C14	(escolha); 
+D14	disponível; 
+F14	satisfatória após futura implantação
+J14	(escolha); disponível; satisfatória após futura implantação
+B15	Rede de esgoto pública
+C15	(escolha)
+D15	disponível
+E15	dispensável
+F15	satisfatória após futura implantação
+B16	Abastecimento de energia elétrica
+C16	(escolha)
+D16	disponível
+F16	satisfatória após futura implantação
+B17	Coleta de lixo
+C17	(escolha)
+D17	disponível
+E17	não disponível
+F17	satisfatória após futura implantação
+B18	Telefone
+C18	(escolha)
+D18	disponível
+F18	satisfatória após futura implantação
+B19	Iluminação pública
+C19	(escolha)
+D19	disponível
+F19	satisfatória após futura implantação
+B20	Pavimentação
+C20	(escolha)
+D20	disponível
+F20	satisfatória após futura implantação
+B21	Guias e sarjetas
+C21	(escolha)
+D21	disponível
+F21	satisfatória após futura implantação
+B22	Abastecimento de gás
+C22	(escolha)
+D22	disponível
+E22	dispensável
+F22	satisfatória após futura implantação
+B23	Rede de águas pluviais
+C23	(escolha)
+D23	disponível
+E23	dispensável
+F23	satisfatória após futura implantação
+B24	Transporte coletivo
+C24	(escolha)
+D24	disponível
+E24	não disponível
+F24	satisfatória após futura implantação
+J29	convencional
+K29	não convencional
+L29	inovador
+G30	(escolha)
+B31	PRÉ-MOLDADO BLOCO CERÂMICO
+C31	PRÉ-MOLDADO BLOCO CERÂMICO
+G31	Pré-moldado bloco cerâmico
+B32	CONCRETO LEVE
+C32	CONCRETO LEVE
+G32	Concreto leve
+B33	PRÉ-MOLDADO CONCRETO ALVEOLAR
+C33	PRÉ-MOLDADO CONCRETO ALVEOLAR
+G33	Pré-moldado concreto alveolar
+B34	PRÉ-MOLDADO CONCRETO 
+C34	PRÉ-MOLDADO CONCRETO 
+G34	Pré-moldado concreto 
+B35	PVC + CONCRETO
+C35	PVC + CONCRETO
+G35	PVC + concreto
+B36	LIGHT STEEL FRAME
+C36	LIGHT STEEL FRAME
+G36	Light steel frame
+B37	WOOD FRAME
+C37	WOOD FRAME
+G37	Wood frame
+B38	PAINÉIS COMPÓSITOS
+C38	PAINÉIS COMPÓSITOS
+G38	Painéis compósitos
+B39	BLOCO GESSO 
+C39	BLOCO GESSO 
+G39	Bloco gesso 
+B40	SOLO CIMENTO
+C40	SOLO CIMENTO
+G40	Solo-cimento

@@ -1,0 +1,642 @@
+F1	endfim3
+AX1	endfim4
+BA1	=Lista!A1
+BB1	=Lista!B1
+BC1	=Lista!C1
+BD1	=Lista!D1
+BE1	=Lista!F1
+BF1	=Lista!E1
+BG1	=Lista!G1
+BH1	=Lista!H1
+BI1	=Lista!I1
+A2	resp
+B2	ocultar
+C2	lista
+D2	form
+E2	end
+BA2	=Lista!A2
+BB2	=Lista!B2
+BC2	=Lista!C2
+BD2	=Lista!D2
+BE2	=Lista!E2
+BF2	=Lista!F2
+BG2	=Lista!G2
+BH2	=Lista!H2
+BI2	=Lista!I2
+BJ2	=Lista!J2
+BK2	=Lista!K2
+BL2	=Lista!L2
+BM2	=Lista!M2
+BN2	=Lista!N2
+BO2	=Lista!O2
+BP2	=Lista!P2
+BQ2	=Lista!Q2
+T3	Modelos Padronizados Caixa
+BA3	=Lista!A3
+BB3	=Lista!B3
+BC3	=Lista!C3
+BD3	=Lista!D3
+BE3	=Lista!E3
+BF3	=Lista!F3
+BG3	=Lista!G3
+BH3	=Lista!H3
+BI3	=Lista!I3
+BJ3	=Lista!J3
+BK3	=Lista!K3
+BL3	=Lista!L3
+BM3	=Lista!M3
+BN3	=Lista!N3
+BO3	=Lista!O3
+BP3	=Lista!P3
+BQ3	=Lista!Q3
+A4	1
+T4	Orientações para Preenchimento
+BA4	=Lista!A4
+BB4	=Lista!B4
+BC4	=Lista!C4
+BD4	=Lista!D4
+BE4	=Lista!E4
+BF4	=Lista!F4
+BG4	=Lista!G4
+BH4	=Lista!H4
+BI4	=Lista!I4
+BJ4	=Lista!J4
+BK4	=Lista!K4
+BL4	=Lista!L4
+BM4	=Lista!M4
+BN4	=Lista!N4
+BO4	=Lista!O4
+BP4	=Lista!P4
+BQ4	=Lista!Q4
+A5	projeto
+T5	(versão com macros, testadas nas versões Excel 2003 a 2013)
+BA5	=Lista!A5
+BB5	=Lista!B5
+BC5	=Lista!C5
+BD5	=Lista!D5
+BE5	=Lista!E5
+BF5	=Lista!F5
+BG5	=Lista!G5
+BH5	=Lista!H5
+BI5	=Lista!I5
+BJ5	=Lista!J5
+BK5	=Lista!K5
+BL5	=Lista!L5
+BM5	=Lista!M5
+BN5	=Lista!N5
+BO5	=Lista!O5
+BP5	=Lista!P5
+BQ5	=Lista!Q5
+G6	Prezado(a) Proponente, RT ou Credenciado(a),
+BA6	=Lista!A6
+BB6	=Lista!B6
+BC6	Outros
+BD6	=Lista!D6
+BE6	=Lista!E6
+BF6	=Lista!F6
+BG6	=Lista!G6
+BH6	=Lista!H6
+BI6	=Lista!I6
+BJ6	=Lista!J6
+BK6	=Lista!K6
+BL6	=Lista!L6
+BM6	=Lista!M6
+BN6	=Lista!N6
+BO6	=Lista!O6
+BP6	=Lista!P6
+BQ6	=Lista!Q6
+BA7	=Lista!A10
+BB7	=Lista!B7
+BD7	=Lista!D7
+BE7	=Lista!E7
+BF7	=Lista!F7
+BG7	=Lista!G7
+BH7	=Lista!H7
+BI7	=Lista!I10
+BJ7	=Lista!J10
+BK7	=Lista!K10
+BL7	=Lista!L10
+BM7	=Lista!M10
+BN7	=Lista!N10
+BO7	=Lista!O10
+BP7	=Lista!P10
+BQ7	=Lista!Q10
+G8	Oriente-se pelo seguinte esquema de cores para o preenchimento de informações:
+BA8	=Lista!A11
+BB8	=Lista!B8
+BC8	=Lista!C8
+BD8	=Lista!D8
+BE8	=Lista!E8
+BF8	=Lista!F8
+BG8	=Lista!G8
+BH8	=Lista!H11
+BI8	=Lista!I11
+BJ8	=Proposta_Constr_Individual!BC69
+BK8	=#REF!
+BL8	=#REF!
+BM8	=Proposta_Constr_Individual!BD69
+BN8	=Proposta_Constr_Individual!BE69
+BO8	=Proposta_Constr_Individual!BF69
+BP8	=Proposta_Constr_Individual!BG69
+BQ8	=Proposta_Constr_Individual!BH69
+BA9	=Lista!A12
+BB9	=Lista!B12
+BC9	=Lista!C12
+BD9	=Lista!D12
+BE9	=Lista!E9
+BF9	=Lista!F9
+BG9	=Lista!G9
+BH9	=Lista!H12
+BI9	=Lista!I12
+BJ9	=Lista!J12
+BK9	=Lista!K12
+BL9	=Lista!L12
+BM9	=Lista!M12
+BN9	=Lista!N12
+BO9	=Lista!O12
+BP9	=Lista!P12
+BQ9	=Lista!Q12
+O10	utilize os campos em roxo claro; se houver borda laranja, selecione uma opção pré-cadastrada; quando for borda cinza, digite a informação solicitada.
+BA10	=Lista!A13
+BB10	=Lista!B13
+BC10	=Lista!C13
+BD10	=Lista!D13
+BE10	=Lista!E10
+BF10	=Lista!F10
+BG10	=Lista!G10
+BH10	=Lista!H13
+BI10	=Lista!I13
+BJ10	=Lista!J13
+BK10	=Lista!K13
+BL10	=Lista!L13
+BM10	=Lista!M13
+BN10	=Lista!N13
+BO10	=Lista!O13
+BP10	=Lista!P13
+BQ10	=Lista!Q13
+BA11	=Lista!A14
+BB11	=Lista!B14
+BC11	=Lista!C14
+BD11	=Lista!D14
+BE11	=Lista!E11
+BF11	=Lista!F11
+BG11	=Lista!G11
+BH11	=Lista!H14
+BI11	=Lista!I14
+BJ11	=Lista!J14
+BK11	=Lista!K14
+BL11	=Lista!L14
+BM11	=Lista!M14
+BN11	=Lista!N14
+BO11	=Lista!O14
+BP11	=Lista!P14
+BQ11	=Lista!Q14
+BA12	=Lista!A15
+BB12	=Lista!B15
+BC12	=Lista!C15
+BD12	=Lista!D15
+BE12	=Lista!E12
+BF12	=Lista!F15
+BG12	=Lista!G15
+BH12	=Lista!H15
+BI12	=Lista!I15
+BJ12	=Lista!J15
+BK12	=Lista!K15
+BL12	=Lista!L15
+BM12	=Lista!M15
+BN12	=Lista!N15
+BO12	=Lista!O15
+BP12	=Lista!P15
+BQ12	=Lista!Q15
+J13	►
+BE13	Porcelanato de 1ª
+BE14	Cerâmica/pintura
+BA17	=Lista!A20
+BB17	=Lista!B20
+BC17	=Lista!C20
+BD17	=Lista!D20
+BE17	=Lista!E20
+BF17	=Lista!F20
+BG17	=Lista!G20
+BH17	=Lista!H20
+BI17	=Lista!I20
+BJ17	=Lista!J20
+BK17	=Lista!K20
+BL17	=Lista!L20
+BM17	=Lista!M20
+BN17	=Lista!N20
+BO17	=Lista!O20
+BP17	=Lista!P20
+BQ17	=Lista!Q20
+G18	Não modifique nada em campos de outras cores (branco, cinza, preto, hachurado...): eles podem conter fórmulas importantes, que invalidem o modelo se forem apagados.
+BA18	=Lista!A21
+BB18	=Lista!B21
+BC18	=Lista!C21
+BD18	=Lista!D21
+BE18	=#REF!
+BF18	=Lista!F21
+BG18	=Lista!G21
+BH18	=Lista!H21
+BI18	=Lista!I21
+G20	Proposta de Alteração de Projeto/Especificação
+G22	1
+K22	Observações:
+G24	1.01
+K24	Todos os campos em roxo claro e os campos de "IDENTIFICAÇÃO" precisam estar preenchidos. A ausência dessas informações, bem como a ausência das assinaturas do proponente e do Responsável Técnico pela execução da obra invalidam esse documento.
+G25	1.02
+K25	Os documentos devem ser entregues em arquivo digital e também impressos e assinados.
+G26	1.03
+K26	Para o correto funcionamento do formulário é necessário permitir que as macros sejam habilitadas. Este arquivo foi protegido com senha, para evitar quaisquer erros, oriundos de distração, mal uso ou mesmo má fé. Só devem ser preenchidos os campos em roxo claro.  Alterar, eliminar e/ou apagar linhas,
+G27	1.04
+K27	Sugerimos sempre guardar o arquivo original em uma pasta segura e preencher uma cópia deste no formato "xlsb", de forma a garantir a existência de um modelo válido, no caso de um erro qualquer no preenchimento dos dados.
+G28	1.05
+K28	Em caso de dúvidas, solicite outro formulário original à sua Agência/SR/CCA de atendimento.
+G29	1.06
+K29	Em caso de dúvidas, solicite outro formulário original à sua Agência/SR/CCA de atendimento.
+A31	=MATCH("mtde",E:E,0)
+B31	=MATCH("endfim2",E:E,0)
+A32	resp
+B32	ocultar
+C32	lista
+D32	form
+E32	end
+S32	0.03
+U32	Contrato
+AP32	Grau de sigilo
+B33	=MATCH(MAX(C35:C201),C35:C201,0)+5
+C33	=MATCH("D",D35:D201,0)+5
+D33	=MAX(C35:#NAME?)
+AP33	=IF(#NAME?="","#PÚBLICO","#EXTERNO.CONFIDENCIAL")
+U35	Proposta de Alteração de Projeto/Especificação
+U36	Construção em Terreno Próprio e Aquisição de Terreno e Construção
+G38	IDENTIFICAÇÃO
+E39	endfim0
+G40	Proponente
+Y40	E-mail
+AK40	CPF/CNPJ Prop.
+AQ40	Telefone Prop.
+G41	=Proposta_Constr_Individual!G44
+Y41	=Proposta_Constr_Individual!Y44
+AK41	=Proposta_Constr_Individual!AK44
+AQ41	=Proposta_Constr_Individual!AQ44
+AS41	=Proposta_Constr_Individual!AS44
+G43	RT pelo Proj. Arquit./Edif. – RTP
+Q43	E-mail – RTP
+AB43	Nº CAU/CREA/CFT–RTP
+AI43	UF
+AK43	CPF – RTP
+AQ43	Telefone – RTP
+G44	=Proposta_Constr_Individual!G47
+Q44	=Proposta_Constr_Individual!Q47
+AB44	=Proposta_Constr_Individual!AB47
+AI44	=Proposta_Constr_Individual!AI47
+AK44	=Proposta_Constr_Individual!AK47
+AQ44	=Proposta_Constr_Individual!AQ47
+AS44	=Proposta_Constr_Individual!AS47
+G46	RT pela Execução da Obra – RTE
+Q46	E-mail – RTE
+AB46	Nº CAU/CREA/CFT–RTE
+AI46	UF
+AK46	CPF – RTE
+AQ46	Telefone – RTE
+G47	=Proposta_Constr_Individual!G50
+Q47	=Proposta_Constr_Individual!Q50
+AB47	=Proposta_Constr_Individual!AB50
+AI47	=Proposta_Constr_Individual!AI50
+AK47	=Proposta_Constr_Individual!AK50
+AQ47	=Proposta_Constr_Individual!AQ50
+AS47	=Proposta_Constr_Individual!AS50
+G49	Identificação do imóvel
+G50	Endereço
+AJ50	Complemento
+G51	=Proposta_Constr_Individual!G54
+AJ51	=Proposta_Constr_Individual!AJ54
+G52	Bairro
+V52	CEP
+AA52	Município
+AV52	UF
+G53	=Proposta_Constr_Individual!G56
+V53	=Proposta_Constr_Individual!V56
+AA53	=Proposta_Constr_Individual!AA56
+AV53	=Proposta_Constr_Individual!AV56
+E54	endfim2
+G55	PROPOSTA DE ALTERAÇÃO
+G56	Necessário apresentar:
+- Novo Projeto Legal, mostrando claramente as alterações e aprovado pelos órgãos competentes (quando o projeto legal não incluir o layout interno da unidade como é o caso da aprovação simplificada, tal layout, bem como cortes e fachadas, deverá ser apresentado pelo cliente par
+G58	Justificativa Técnica (embasar técnica e financeiramente as alterações propostas)
+E63	endfim0
+G64	A proposta prevê alteração de especificações?
+G65	Cobertura
+Q65	Teto
+U65	Revest.Pards.Á.Molhadas
+AC65	Revest.Piso Á.Secas
+AJ65	Revest.Piso Á.Molhadas
+AP65	Água Quente
+G67	Acabamento Paredes Externas
+S67	Louças e Metais
+X67	Esquadrias Externas
+AF67	Esquadrias Internas
+AM67	Abastecimento d'Água
+AS67	Calefação 
+G69	Acabamento Paredes Internas
+S69	Pards./Painéis Á. Secas
+Z69	Drenagem
+AF69	Coleta/Tratmto. Esgoto
+AM69	Ger. Alternt. de Energia
+AS69	Sustentabilidade 
+G72	A proposta prevê alteração de área?
+U72	Nova Área Coberta Padrão
+AB72	Nova Área Permeável
+AI72	Nova Área Acessória Coberta
+AQ72	Nova Área Construída Total
+AA73	m²
+AH73	m²
+AP73	m²
+AQ73	=U73+AI73
+AW73	m²
+AY73	=IF($Q$72="Sim","<==Obrigatório Responder.","")
+G75	A proposta prevê inclusão ou exclusão de cômodos?
+V75	Informe qual(quais) cômodo(s) foi(foram) incluído(s)/excluído(s)
+AY75	=IF($Q$72="Sim","<==Obrigatório Responder.","")
+G76	Indique alterações (preencha apenas o que foi alterado)
+P76	Pavtos.
+S76	Quartos
+V76	Suítes
+Y76	Salas
+AB76	Vagas
+AE76	Banheiro
+AH76	Tipo de Vaga
+AM76	A. Serviço
+AR76	Cozinha
+G79	A proposta prevê alteração de serviços?
+V79	Informe qual(quais) serviço(s) foi(foram) alterado(s)/incluído(s)/ excluído(s)
+AY79	=IF($Q$72="Sim","<==Obrigatório Responder.","")
+G81	A proposta prevê alteração do sistema construtuivo?
+V81	Sim
+G82	Informe o novo sistema proposto:
+P82	Outros (escolher se não encontrou na lista a solução convencional que pretende usar)
+AY82	=IF(#NAME?="Sim","<==Obrigatório Responder.","")
+BA82	=IF(P82="",0,IF(LEFT(P82,4)="Conv",1,IF(LEFT(P82,4)="Inov",2,3)))
+G83	Especificar sistema construtivo (descrever composição das vedações verticais, indicar limitações de uso)
+G84	Especificar sistema construtivo (Detalhar composição das vedações verticais e limitações de uso do sistema conforme norma ABNT ou DATec).
+G85	Montagem/fabricação das paredes
+X85	Tipo de Fôrmas
+AF85	As fôrmas permanecem incorporadas nas paredes acabadas?
+G86	A paredes desempenham função estrutural?
+G87	Nº DATec
+S87	Detentor do DATec
+G88	=IF(BA82=0,"",IF(BA82=1,"Convencional: Não há necessidade de Documentação Complementar para análise",IF(BA82=2,"Inovador: Obrigatória apresentação de Documentação Complementar para análise","Outros: se Sistema Inovador, Obrigatória apresentação de Doc. Complementar")))
+AH88	Apresentou Doc. Complem. Sistema Inovador? 
+G89	Certifique-se de que a solução proposta de fato atende as normas técnicas da ABNT (exemplo NBR 16055, NBR 17071, etc), caso contrário escolha a opção "Inovador:especificar sistema" no campo para indicação do Sistema Construtivo. Caso necessite de mais orientações procure sua unidade de relacionament
+G90	Atualmente as normas de paredes de concreto moldadas in locu publicadas pela ABNT não abrangem soluções que prevejam a permanência das fôrmas nas paredes acabadas (exemplo BNR 16055, NBR 17071 etc), a CAIXA só financia soluções não previstas em normas técnicas da ABNT mediante apresentação de DATec 
+G92	Custos
+G93	Para subsidiar a análise de viabilidade econômico-financeira, incluir os custos de todos os serviços necessários à execução do imóvel aqui
+AZ93	=Lista!R2
+E94	endfim0
+AZ94	=Lista!R3
+G95	Serviços componentes do projeto/custo referencial adotado
+AZ95	=Lista!R4
+G96	Item
+I96	Serviços
+X96	Custos Propostos
+AN96	Incidências aceitáveis
+AZ96	=Lista!R5
+X97	Incidência
+AB97	Custos [R$]
+AI97	% Ac.
+AN97	Mínimo [%]
+AS97	Máximo [%]
+AZ97	=Lista!R7
+G98	1
+I98	Barracão+lig. provisórias(água/luz)+projetos/aprovs.
+X98	=IFERROR(100*AB98/$AB$118,0)
+AI98	=X98
+AN98	1.13
+AS98	3.97
+AX98	=IF(X98=0,"",IF(X98>AS98,"Excede máximo - justifique",IF(X98<AN98,"Abaixo do mínimo","OK")))
+AZ98	=Lista!R8
+G99	=G98+1
+I99	Infraestrutura (estacas, brocas, baldrames, sapatas)
+X99	=IFERROR(100*AB99/$AB$118,0)
+AI99	=X99+AI98
+AN99	3.07
+AS99	7.43
+AX99	=IF(X99=0,"",IF(X99>AS99,"Excede máximo - justifique",IF(X99<AN99,"Abaixo do mínimo","OK")))
+AZ99	=Lista!R9
+G100	=G99+1
+I100	Supraestrutura (Vigas, pilares, cintas, escadas)
+X100	=IFERROR(100*AB100/$AB$118,0)
+AI100	=X100+AI99
+AN100	12.17
+AS100	17.67
+AX100	=IF(X100=0,"",IF(X100>AS100,"Excede máximo - justifique",IF(X100<AN100,"Abaixo do mínimo","OK")))
+AZ100	=Lista!R10
+G101	=G100+1
+I101	Paredes e Painéis
+X101	=IFERROR(100*AB101/$AB$118,0)
+AI101	=X101+AI100
+AN101	4.8
+AS101	10.67
+AX101	=IF(X101=0,"",IF(X101>AS101,"Excede máximo - justifique",IF(X101<AN101,"Abaixo do mínimo","OK")))
+AZ101	=Lista!R11
+E102	endfim0
+G102	=G101+1
+I102	Esquadrias
+X102	=IFERROR(100*AB102/$AB$118,0)
+AI102	=X102+AI101
+AN102	4.16
+AS102	13.27
+AX102	=IF(X102=0,"",IF(X102>AS102,"Excede máximo - justifique",IF(X102<AN102,"Abaixo do mínimo","OK")))
+AZ102	=Lista!R12
+G103	=G102+1
+I103	Vidros e Plásticos
+X103	=IFERROR(100*AB103/$AB$118,0)
+AI103	=X103+AI102
+AN103	0
+AS103	2.45
+AX103	=IF(X103=0,"",IF(X103>AS103,"Excede máximo - justifique",IF(X103<AN103,"Abaixo do mínimo","OK")))
+AZ103	=Lista!R13
+G104	=G103+1
+I104	Coberturas (estrutura e telhas)
+X104	=IFERROR(100*AB104/$AB$118,0)
+AI104	=X104+AI103
+AN104	0
+AS104	12.94
+AX104	=IF(X104=0,"",IF(X104>AS104,"Excede máximo - justifique",IF(X104<AN104,"Abaixo do mínimo","OK")))
+AZ104	=Lista!R14
+G105	=G104+1
+I105	Impermeabilizações
+X105	=IFERROR(100*AB105/$AB$118,0)
+AI105	=X105+AI104
+AN105	0
+AS105	10.1
+AX105	=IF(X105=0,"",IF(X105>AS105,"Excede máximo - justifique",IF(X105<AN105,"Abaixo do mínimo","OK")))
+AZ105	=Lista!R15
+G106	=G105+1
+I106	Revestimentos Internos
+X106	=IFERROR(100*AB106/$AB$118,0)
+AI106	=X106+AI105
+AN106	6.81
+AS106	9.32
+AX106	=IF(X106=0,"",IF(X106>AS106,"Excede máximo - justifique",IF(X106<AN106,"Abaixo do mínimo","OK")))
+G107	=G106+1
+I107	Forros
+X107	=IFERROR(100*AB107/$AB$118,0)
+AI107	=X107+AI106
+AN107	0
+AS107	2.18
+AX107	=IF(X107=0,"",IF(X107>AS107,"Excede máximo - justifique",IF(X107<AN107,"Abaixo do mínimo","OK")))
+G108	=G107+1
+I108	Revestimentos Externos
+X108	=IFERROR(100*AB108/$AB$118,0)
+AI108	=X108+AI107
+AN108	3.87
+AS108	5.3
+AX108	=IF(X108=0,"",IF(X108>AS108,"Excede máximo - justifique",IF(X108<AN108,"Abaixo do mínimo","OK")))
+G109	=G108+1
+I109	Pinturas
+X109	=IFERROR(100*AB109/$AB$118,0)
+AI109	=X109+AI110
+AN109	3.63
+AS109	6.47
+AX109	=IF(X109=0,"",IF(X109>AS109,"Excede máximo - justifique",IF(X109<AN109,"Abaixo do mínimo","OK")))
+G110	=G109+1
+I110	Pisos
+X110	=IFERROR(100*AB110/$AB$118,0)
+AI110	=X110+AI108
+AN110	8.41
+AS110	11.51
+AX110	=IF(X110=0,"",IF(X110>AS110,"Excede máximo - justifique",IF(X110<AN110,"Abaixo do mínimo","OK")))
+G111	=G110+1
+I111	Acabamentos (soleiras, rodapés, peitoril etc.)
+X111	=IFERROR(100*AB111/$AB$118,0)
+AI111	=X111+AI109
+AN111	1.01
+AS111	1.38
+AX111	=IF(X111=0,"",IF(X111>AS111,"Excede máximo - justifique",IF(X111<AN111,"Abaixo do mínimo","OK")))
+G112	=G111+1
+I112	Instalações Elétricas e Telefônicas
+X112	=IFERROR(100*AB112/$AB$118,0)
+AI112	=X112+AI111
+AN112	3.75
+AS112	4.85
+AX112	=IF(X112=0,"",IF(X112>AS112,"Excede máximo - justifique",IF(X112<AN112,"Abaixo do mínimo","OK")))
+G113	=G112+1
+I113	Instalações Hidráulicas
+X113	=IFERROR(100*AB113/$AB$118,0)
+AI113	=X113+AI112
+AN113	3.63
+AS113	4.27
+AX113	=IF(X113=0,"",IF(X113>AS113,"Excede máximo - justifique",IF(X113<AN113,"Abaixo do mínimo","OK")))
+G114	=G113+1
+I114	Instalações: Esgoto e Águas Pluviais
+X114	=IFERROR(100*AB114/$AB$118,0)
+AI114	=X114+AI113
+AN114	3.65
+AS114	4.3
+AX114	=IF(X114=0,"",IF(X114>AS114,"Excede máximo - justifique",IF(X114<AN114,"Abaixo do mínimo","OK")))
+G115	=G114+1
+I115	Louças e Metais
+X115	=IFERROR(100*AB115/$AB$118,0)
+AI115	=X115+AI114
+AN115	4.14
+AS115	4.87
+AX115	=IF(X115=0,"",IF(X115>AS115,"Excede máximo - justifique",IF(X115<AN115,"Abaixo do mínimo","OK")))
+G116	=G115+1
+I116	Complementos (limpeza final e calafete)
+X116	=IFERROR(100*AB116/$AB$118,0)
+AI116	=X116+AI115
+AN116	0.24
+AS116	2.29
+AX116	=IF(X116=0,"",IF(X116>AS116,"Excede máximo - justifique",IF(X116<AN116,"Abaixo do mínimo","OK")))
+G117	=G116+1
+I117	Outros (discriminar em Serviços Adicionais, abaixo)
+X117	=IFERROR(100*AB117/$AB$118,0)
+AB117	=$Z$131
+AI117	=X117+AI116
+AN117	0
+AS117	10
+AX117	=IF(X117=0,"",IF(X117>AS117,"Excede máximo - justifique",IF(X117<AN117,"Abaixo do mínimo","OK")))
+G118	TOTAIS
+S118	Custo Total de Serviços
+AB118	=SUM(AB98:AH117)
+AI118	Executor da obra
+AX118	=IF(AN118="","<--Obrigatório indicar o tipo de Executor da obra.","")
+S119	BDI
+AB119	=X119*AB118%
+AN119	=IF(AN118="Construtora",18,(IF(AN118="Profissional Autônomo",6,(IF(AN118="","",0)))))
+AX119	=IF(#NAME?="","<--Para validar BDI é necessário indicar o tipo de executor.",(IF(#NAME?>#NAME?,"<--BDI ultrapassa limite de referência, necessário justificar.","OK")))
+S120	Custo Total com BDI
+AB120	=AB119+AB118
+G122	Outros serviços
+G123	Quando houver custos adicionais, não contemplados nos custos referenciais (p.ex.: demolições, fundações especiais, cortes, aterros e contenções excepcionais, elevadores e equipamentos especiais, piscinas, quadras de esportes etc.), todos estes serviços devem ser inseridos no quadro "Serviços Adicion
+G125	Serviços adicionais
+G126	Item
+I126	Serviços
+Z126	Custos [R$]
+AG126	Resumo dos novos custos
+AP126	Totais
+AT126	Unitário/m²
+G127	1
+G128	=G127+1
+AG128	Novo Custo Total de Serviços
+AP128	=AB118
+AT128	=IF(AQ73=0,0,AP128/AQ73)
+G129	=G128+1
+AG129	Novo Custo Total de Serviços c/ BDI
+AP129	=AB120
+AT129	=IF(AQ73=0,0,AP129/AQ73)
+G130	=G129+1
+G131	TOTAIS
+Z131	=SUM(Z127:AE130)
+G133	RELATÓRIO FOTOGRÁFICO
+E134	endfim0
+G149	Descrever foto
+AC149	Descrever foto
+E153	endfim0
+G168	Descrever foto
+AC168	Descrever foto
+G184	Descrever foto
+AC184	Descrever foto
+G187	DECLARAÇÕES E CIÊNCIA DO PROPONENTE E DO RESPONSÁVEL TÉCNICO, QUANTO ÀS CONDIÇÕES DE FINANCIAMENTO DE CONSTRUÇÃO
+G188	O PROPONENTE e o RESPONSÁVEL TÉCNICO PELA EXECUÇÃO DA OBRA declaram, sob as penas da Lei, que:
+O188	Estão CIENTES de que eventuais irregularidades, identificadas no acompanhamento da obra, sujeitam ambos à inclusão no Cadastro  Informativo de Pessoas Físicas e Jurídicas com relacionamento com a CAIXA – CONRES;
+O Imóvel atende aos itens e condições mínimas exigidas pela CAIXA, conforme orientações 
+AE194	RL
+AF194	Cliente/Proponente
+H195	LD
+I195	Local e data
+AE195	Nome:
+AF195	=G41
+AE196	CPF:
+AF196	=AK41
+AE199	AE
+AF199	Responsável Técnico pela execução da obra
+AE200	Nome:
+AF200	=G47
+AE201	CPF:
+AF201	=AK47
+AP201	CAU/CREA/CFT:
+AQ201	=AB47&"/"&AI47
+G203	MANIFESTAÇÃO TÉCNICA DE ENGENHARIA (Campos de uso exclusivo da CAIXA)
+AK205	0.02
+AM205	Autorização de Serviço
+G206	Concordamos com as alterações de projeto/especificações propostas?
+AC206	Sim
+AF206	Não
+G208	Observações
+H217	LD
+I217	Local e data
+I220	AE
+J220	Responsável Técnico pela Manifestação de Engenharia
+AE220	RL
+AF220	Responsável Legal pela Empresa Credenciada
+I221	Empresa:
+AE221	Empresa:
+I222	Nome:
+AE222	Nome:
+I223	CPF:
+T223	CAU/CREA:
+AE223	CPF:
+AP223	CAU/CREA:
+I224	Matrícula:

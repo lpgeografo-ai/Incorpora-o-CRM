@@ -1,0 +1,150 @@
+A1	Teto
+B1	Cobertura
+C1	Acabamento Externo/Interno
+D1	Esquadrias Externas/Internas
+E1	Revestimento Parede Áreas Molhadas
+F1	Revestimento Piso Áreas Molhadas
+G1	Revestimento Piso Áreas Secas
+H1	Paredes/Painéis 
+I1	Louças e Metais
+J1	Abastecimento d'Água
+K1	Coleta/Tratamento de Esgoto
+L1	Drenagem
+M1	Geração Alternativa de Energia
+N1	Á. Serviço
+O1	Cozinha
+P1	Impantação/Inserção
+Q1	Água Quente
+R1	Sist. Construtivo 
+S1	Projeto Padrão Adotado 
+T1	Padrão de Acabamento
+W1	fechar
+A2	Telha aparente
+B2	Telha Metálica c/ Platibanda
+C2	Sem revestimento
+D2	Alumínio
+E2	Cimentado
+F2	Cimentado
+G2	Cimentado
+H2	Alvenaria
+I2	Linha Popular
+J2	Concessionária
+K2	Rede de Esgoto
+L2	Rede de Água Pluvial
+M2	Nenhuma
+N2	Não
+O2	Cozinha
+P2	Isolada
+Q2	Não
+R2	Conv:Alvenaria estrutural
+S2	CUB
+T2	Baixo
+A3	Forro
+B3	Telha Metálica s/ Platibanda
+C3	Pintura/Textura/Grafiato
+D3	Ferro
+E3	Cerâmica Comercial
+F3	Cerâmica Comercial
+G3	Cerâmica Comercial
+H3	Gesso
+I3	Linha Média
+J3	Poço
+K3	Fossa e Filtro
+L3	Interna ao terreno
+M3	Fotovoltaica
+N3	Interna
+O3	Cozinha+A.Serviço
+P3	Isolada(parte empr.não-condom.)
+Q3	Aquecimento solar
+R3	Conv:Estrut Concreto, Aço ou Madeira/Vedação blocos cerâmico
+S3	NBR 12721
+T3	Normal
+A4	Laje
+B4	Telha de Fibrocimto. c/ Platibanda
+C4	Pint./Text./Grafto. e det. em Pedra/Cerâmica
+D4	Vidro Temperado
+E4	São Tomé
+F4	Pedra
+G4	Pedra
+H4	Madeira
+I4	Linha Luxo
+J4	Outra
+K4	Fossa e Sumidouro
+L4	Outra
+M4	Eólica
+N4	Externa coberta
+O4	Cozinha+Copa
+P4	Condomínio
+Q4	Aquecimento à gás
+R4	Conv:Estrut Concreto, Aço ou Madeira/Vedação blocos concreto
+S4	PINI
+T4	Alto
+A5	Laje+Forro
+B5	Telha de Fibrocimto. s/ Platibanda
+C5	Cerâmica/Porcelanato
+D5	PVC
+E5	Emborrachado
+F5	Porcelanato 1ª
+G5	Vinílico
+H5	Concreto
+K5	Outra
+M5	Outra
+N5	Externa descoberta
+O5	Cozinha americana
+R5	Conv:Estrut Concreto, Aço ou Madeira/Vedação blocos gesso
+S5	SINAPI
+A6	Outros
+B6	Telha de Cerâmica/Concreto
+C6	Tijolo/Blc. Apar. Tratado/Imperm.
+D6	Madeira
+E6	Granita
+F6	Porcelanato 2ª
+G6	Emborrachado
+H6	Aço
+R6	Conv:Estrut Concreto, Aço ou Madeira/Vedação blocos solo-cimento
+B7	Laje Impermeabilizada
+C7	Outros
+D7	Outros
+E7	Formicado
+F7	Granito/Mármore
+G7	Porcelanato 1ª
+H7	Outros
+R7	Conv:Paredes de concreto moldada no local NBR nº 16055
+B8	Outros
+E8	Porcelanato 2ª
+F8	Outros
+G8	Porcelanato 2ª
+R8	Conv:Painéis de Paredes de concreto Pré-moldados NBR nº 16475
+E9	Granito/Mármore 2ª
+G9	Laminado
+R9	Conv:Painéis de PVC preenchidos com concreto NBR nº 17077
+E10	Pintura/Textura
+G10	Granito/Mármore
+R10	Conv:Light Wood Frame NBR nº 16936 
+E11	Grafiato
+G11	Outros
+R11	Conv:Light Steel Framing NBR nº 16970
+E12	Cerâmica Extra
+R12	Conv:Painel leve modular - pré-fabricado_NBR nº 17073
+E13	Árdosia
+R13	Conv:Parede Concreto Celular moldada no local NBR nº 17071
+E14	Granito/Mármore 1ª
+R14	Inovador:especificar sistema
+E15	Porcelanato 1ª
+R15	Outros (escolher se não encontrou na lista a solução convencional que pretende usar)
+E16	Outros
+A25	GARANTIA CAIXA
+A26	Sim, o Imóvel ATENDE aos itens e condições mínimas como garantia CAIXA.
+A27	Não, o Imóvel NÃO ATENDE aos itens e condições mínimas como garantia CAIXA.
+A29	GARANTIA CAIXA
+A30	Sim,  DECLARO que as modificicações dos itens NÃO afetam a garantia da CAIXA.
+A31	NÃO, DECLARO que as modificicações dos itens AFETAM a garantia,  NÃO ATENDENDO as condições mínimas da CAIXA.
+E31	Cerâmica/Porcelanato
+F31	PVC
+E32	Tijolo/Bloco Aparente Tratado/Impermeabilizado
+F32	Madeira
+E33	Outros
+F33	Outros
+A35	DOCUMENTAÇÃO COMPLEMENTAR À ALTERAÇÃO DE GARANTIA
+A36	Sim, DECLARO que a documentação apresentada pelo proponete está de acordo com as condições mínimas do órgão responsável.
+A37	Não, DECLARO que a documentação apresentada pelo proponete não está de acordo com as condições mínimas do órgão responsável.
