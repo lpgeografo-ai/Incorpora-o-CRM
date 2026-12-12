@@ -156,3 +156,26 @@ Peso de cada subetapa dentro do macroitem, para medir o % executado sem "chute":
 | Gás | tubulação no piso 70%, tubulação na alvenaria 30% |
 
 *Conferido com a página 50 da cartilha. Versão estruturada em `mensuracao-pls.json`.*
+
+## 10. Formulários oficiais: versões e novidades
+| Arquivo no repositório | Origem | Observação |
+|---|---|---|
+| `PCI-modelo-caixa.xlsb` | `planilha_construcao_individual.xlsb` (site da Caixa) | Conferido em 12/12/2026 com a versão de **jun/2025** baixada pelo escritório: mesmos recursos, faixas e curvas. |
+| `PRM-modelo-caixa-mar26.xlsb` | `planilha_reforma_e_melhoria.xlsb`, **mar/2026** | Substitui a PRM de jul/2024. |
+
+**PCI (jun/2025), em relação à de nov/2024**
+- Lista de sistemas construtivos refeita: estrutura de concreto, aço ou madeira com vedação em blocos cerâmicos, de concreto, de gesso ou de solo-cimento; paredes de concreto moldadas no local (NBR 16055) e pré-moldadas (NBR 16475); **concreto celular (NBR 17071)**; PVC com concreto (NBR 17077); Light Wood Frame (NBR 16936); Light Steel Framing (NBR 16970); painel leve modular (NBR 17073); inovador; outros.
+- Pergunta obrigatória: **há uso de EPS** como elemento, componente ou sistema? Se sim, informar a empresa/sistemista fornecedora.
+- Para inovador: **nome, número, validade e detentor do DATec**, nº e título da norma ABNT, e **manifestação favorável da CIHAR** antes de seguir a análise.
+- Paredes de concreto com **fôrmas que permanecem incorporadas** não estão nas normas ABNT: são inovadoras.
+- Campos "Valor proposto do terreno" e "Valor proposto do imóvel" (informativos; quem define é a avaliação da Caixa).
+- **PLS**: alertas de "% executado na etapa acima da evolução típica mensal" e de "evolução abaixo da referência por 3 ou mais etapas seguidas"; situação da obra comparada **com a curva de referência e com o cronograma proposto**; perguntas sobre os itens do **Selo Casa Azul**.
+- **Repactuação**: % acumulado previsto x real, **evolução sugerida** pela velocidade real da obra, evolução média e máxima mensal, prazo sugerido x proposto.
+
+**PRM (mar/2026), em relação à de jul/2024**
+- Memorial descritivo completo como o da PCI (teto, cobertura, acabamentos, esquadrias externas/internas, revestimentos, louças, água, esgoto, cômodos, vagas).
+- **Ambientes antes e depois da reforma**, "haverá alteração de área?", sistema construtivo da área ampliada.
+- Mesma pergunta de EPS e mesmos campos de DATec/CIHAR da PCI.
+- Orçamento nos 20 serviços com **validação só pelo máximo** de incidência, executor da obra obrigatório e BDI.
+- Atenção: na PRM os máximos de **Pinturas (11,51%) e Pisos (6,47%) aparecem trocados** em relação à PCI (Pinturas 6,47%, Pisos 11,51%). Provável erro do formulário; o sistema usa os máximos da PCI e avisa.
+- Inclui curvas de cronograma de referência e a PLS com os mesmos alertas da PCI.
