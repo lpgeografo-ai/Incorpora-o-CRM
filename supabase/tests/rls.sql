@@ -1,0 +1,71 @@
+-- Testes de RLS/regras. Cada bloco levanta exceção se algo estiver errado.
+\set ON_ERROR_STOP 1
+insert into auth.users values
+  ('00000000-0000-0000-0000-00000000000a', 'socio@x.com'),
+  ('00000000-0000-0000-0000-00000000000b', 'colab@x.com'),
+  ('00000000-0000-0000-0000-00000000000c', 'estranho@x.com');
+insert into public.perfis (id, nome, email, role) values
+  ('00000000-0000-0000-0000-00000000000a', 'Sócia', 'socio@x.com', 'socio'),
+  ('00000000-0000-0000-0000-00000000000b', 'Colab', 'colab@x.com', 'colaborador');
+
+-- 1) colaborador: CRM liberado, referência só leitura, não muda papel
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000b';
+insert into public.clientes (nome, cpf) values ('Fulano', '12345678901');
+insert into public.projetos (cliente_id, valor_imovel_proposto)
+  select id, 300000 from public.clientes where cpf = '12345678901';
+update public.projetos set etapa = 'simulacao';
+do $$ begin
+  if (select count(*) from public.interacoes where tipo = 'etapa') <> 1 then raise exception 'histórico de etapa não registrado'; end if;
+  if (select count(*) from public.servicos_pci) <> 20 then raise exception 'colaborador deveria ler 20 serviços'; end if;
+  if (select count(*) from public.curvas_referencia) <> 9 then raise exception 'esperava 9 curvas'; end if;
+end $$;
+update public.servicos_pci set incidencia_max_pct = 50 where item = 1;  -- RLS: 0 linhas
+do $$ begin
+  if (select incidencia_max_pct from public.servicos_pci where item = 1) = 50 then raise exception 'colaborador alterou referência'; end if;
+end $$;
+do $$ begin
+  begin
+    update public.perfis set role = 'socio' where id = auth.uid();
+    raise exception 'colaborador se promoveu a sócio';
+  exception when raise_exception then
+    if sqlerrm like 'colaborador se promoveu%' then raise; end if;
+  end;
+end $$;
+insert into public.cub_sp (mes_ref, tipo, padrao, desonerado, valor_m2) values ('2026-10-01', 'R1', 'normal', true, 2602.34);
+
+-- 2) usuário sem perfil não vê nada
+set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000c';
+do $$ begin
+  if (select count(*) from public.clientes) <> 0 then raise exception 'estranho viu clientes'; end if;
+  if (select count(*) from public.servicos_pci) <> 0 then raise exception 'estranho viu serviços'; end if;
+end $$;
+
+-- 3) sócio altera referência e papel
+set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+update public.parametros set bdi_padrao_pct = 22.5;
+update public.perfis set role = 'socio' where email = 'colab@x.com';
+do $$ begin
+  if (select bdi_padrao_pct from public.parametros) <> 22.5 then raise exception 'sócio não alterou parâmetros'; end if;
+  if (select role from public.perfis where email = 'colab@x.com') <> 'socio' then raise exception 'sócio não alterou papel'; end if;
+end $$;
+
+-- 4) orçamento com área gerada e cronograma
+insert into public.orcamentos (projeto_id, mes_ref_cub, tipologia, padrao, desonerado, cub_valor_m2)
+  select id, '2026-10-01', 'R1', 'normal', true, 2602.34 from public.projetos limit 1;
+insert into public.orcamento_areas (orcamento_id, categoria, area_real_m2, coeficiente)
+  select id, 'Varandas', 10, 0.75 from public.orcamentos;
+insert into public.cronograma_etapas (orcamento_id, etapa, pct_acumulado)
+  select id, 0, 0 from public.orcamentos;
+do $$ begin
+  if (select area_equivalente_m2 from public.orcamento_areas) <> 7.5 then raise exception 'área equivalente errada'; end if;
+end $$;
+
+-- 5) anon não vê nada
+reset role;
+set role anon;
+do $$ begin
+  if (select count(*) from public.perfis) <> 0 then raise exception 'anon viu perfis'; end if;
+end $$;
+reset role;
+select 'RLS OK' as resultado;

@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "seed:pci": "node scripts/gerar-seed-pci.mjs",
+    "test:db": "./scripts/testar-migracoes.sh"
   },
   "dependencies": {
     "@react-pdf/renderer": "^4.8.1",
