@@ -1,0 +1,30 @@
+{
+ "fonte": "Cartilha Caixa Habitação PF, versão 10 (nov/2024), Tabela 1 – Parâmetros para mensuração dos macroitens, p. 50",
+ "obs": "Peso (%) de cada subetapa dentro do macroitem. 'proporcional' indica que o item é medido proporcionalmente ao nº de pavimentos ou à área de aplicação.",
+ "macroitens": [
+  {"nome": "Fundações e embasamento", "subetapas": [["estaqueamento", 60], ["escavação", 8], ["sapatas, cintas, cortinas", 20], ["rebaixamento do lençol", 8], ["escoramento dos vizinhos", 4]]},
+  {"nome": "Superestrutura", "proporcional": "nº de pavimentos", "subetapas": [["superestrutura", 100]]},
+  {"nome": "Alvenaria", "proporcional": "nº de pavimentos", "subetapas": [["alvenaria", 100]]},
+  {"nome": "Esquadria de alumínio", "subetapas": [["contramarco", 30], ["folha", 70]]},
+  {"nome": "Esquadria de madeira", "subetapas": [["aduela", 35], ["folha", 60], ["alizar ou guarnição", 5]]},
+  {"nome": "Ferragem", "subetapas": [["dobradiça", 20], ["fechadura", 70], ["maçanetas e espelhos", 10]]},
+  {"nome": "Cobertura", "subetapas": [["madeiramento", 45], ["telha", 45], ["arremates (rufos, calhas e tabeira)", 10]]},
+  {"nome": "Impermeabilização", "proporcional": "área de aplicação", "subetapas": [["impermeabilização", 100]]},
+  {"nome": "Revestimento interno", "subetapas": [["chapisco", 10], ["emboço", 20], ["reboco (gesso)", 70]]},
+  {"nome": "Revestimento externo", "subetapas": [["chapisco", 20], ["emboço alisado (reboco pta.)", 80]]},
+  {"nome": "Pintura interna", "subetapas": [["paredes e tetos", 75], ["esquadrias", 15], ["áreas e poços", 5], ["rodapé, corrimão, quadros", 5]]},
+  {"nome": "Pintura interna (látex)", "subetapas": [["emassamento", 60], ["1ª demão", 20], ["2ª demão", 20]]},
+  {"nome": "Pintura sobre madeira", "subetapas": [["seladora", 40], ["1ª demão", 30], ["2ª demão", 30]]},
+  {"nome": "Pintura externa (látex acrílico)", "subetapas": [["seladora", 20], ["1ª demão", 40], ["2ª demão", 40]]},
+  {"nome": "Pintura externa (cal com fixador)", "subetapas": [["1ª demão", 30], ["2ª demão", 30], ["3ª demão", 40]]},
+  {"nome": "Azulejos", "subetapas": [["chapisco", 5], ["emboço", 15], ["assentamento", 75], ["rejuntamento", 5]]},
+  {"nome": "Piso cerâmico ou madeira", "subetapas": [["contrapiso", 35], ["cerâmica ou madeira (taco)", 65]]},
+  {"nome": "Piso em carpete", "subetapas": [["contrapiso", 50], ["carpete", 50]]},
+  {"nome": "Louças e metais (imóvel c/ 1 banheiro)", "subetapas": [["cozinha e área de serviço", 45], ["banheiro", 55]]},
+  {"nome": "Louças e metais (imóvel c/ 2 banheiros)", "subetapas": [["cozinha e área de serviço", 35], ["banheiros", 65]]},
+  {"nome": "Instalações elétricas e telefônicas", "subetapas": [["tubulação nas lajes", 30], ["tubulação nas alvenarias e caixas", 30], ["enfiação", 20], ["disjuntores, tomadas e interruptores", 10], ["entrada e quadros de energia elétrica", 10]]},
+  {"nome": "Água fria e água quente", "subetapas": [["tubulação no piso", 20], ["tubulação na alvenaria", 70], ["caixa d'água", 10]]},
+  {"nome": "Esgoto e águas pluviais", "subetapas": [["tubulação no piso", 50], ["tubulação na alvenaria", 20], ["caixas, fossa e sumidouro", 30]]},
+  {"nome": "Instalação de gás", "subetapas": [["tubulação no piso", 70], ["tubulação na alvenaria", 30]]}
+ ]
+}
