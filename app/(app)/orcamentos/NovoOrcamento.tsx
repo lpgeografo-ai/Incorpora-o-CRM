@@ -2,7 +2,7 @@
 
 import { useState, useTransition } from 'react'
 import { novaVersao } from '@/lib/actions/orcamentos'
-import { Button, inputClass } from '../../_components/ui'
+import { Button } from '../../_components/ui'
 
 export default function NovoOrcamento({ projetos }: { projetos: { id: string; nome: string }[] }) {
   const [id, setId] = useState('')
@@ -10,7 +10,7 @@ export default function NovoOrcamento({ projetos }: { projetos: { id: string; no
   const [pendente, iniciar] = useTransition()
   return (
     <div className="flex flex-wrap items-center gap-2">
-      <select aria-label="Projeto" value={id} onChange={(e) => setId(e.target.value)} className={`${inputClass} w-auto max-w-72`}>
+      <select aria-label="Projeto" value={id} onChange={(e) => setId(e.target.value)} className="campo w-72 max-w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink">
         <option value="">Escolha o projeto…</option>
         {projetos.map((p) => <option key={p.id} value={p.id}>{p.nome}</option>)}
       </select>

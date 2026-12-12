@@ -8,7 +8,7 @@ import type { Resultado } from '@/lib/actions/form'
 import type { Linha } from '@/lib/dominio/constantes'
 import { brl } from '@/lib/dominio/formato'
 import { itensTecnicos, resumoTecnico } from '@/lib/dominio/checklistTecnico'
-import { Aviso, Button, Secao, Tag, inputClass, td, th } from '../../../_components/ui'
+import { Aviso, Button, Secao, Tag, selectCurto, td, th } from '../../../_components/ui'
 
 type Versao = { id: string; versao: number; status: string; custo_total_producao: number; prazo_meses: number | null }
 
@@ -45,7 +45,7 @@ export default function Tecnico({ projetoId, linha, respostas, versoes }: { proj
           {itensTecnicos(linha).map((i) => (
             <div key={i.codigo} className="flex items-center gap-3 border-t border-line-soft py-2 first:border-0">
               <div className="flex-1 text-[13.5px]">{i.texto}{i.so && <span className="ml-1 text-xs text-ink-soft">(FGTS/MCMV)</span>}</div>
-              <select name={i.codigo} value={resp[i.codigo] ?? ''} onChange={(e) => setResp({ ...resp, [i.codigo]: e.target.value })} className={`${inputClass} w-auto py-1 text-[13px]`}>
+              <select name={i.codigo} value={resp[i.codigo] ?? ''} onChange={(e) => setResp({ ...resp, [i.codigo]: e.target.value })} className={selectCurto}>
                 <option value="">Não verificado</option><option value="sim">Atende</option><option value="nao">Não atende</option><option value="na">Não se aplica</option>
               </select>
             </div>

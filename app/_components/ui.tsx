@@ -5,6 +5,8 @@ import Link from 'next/link'
 
 export const inputClass =
   'campo w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink placeholder:text-ink-soft/60'
+// Seletor compacto ao lado de um texto (sem w-full, que esticaria o campo).
+export const selectCurto = 'campo w-44 shrink-0 rounded-md border border-line bg-surface px-2 py-1 text-[13px] text-ink'
 
 export function Card({ children, className = '' }: { children: ReactNode; className?: string }) {
   return <div className={`rounded-xl border border-line bg-surface shadow-[0_1px_2px_rgba(0,0,0,0.04)] ${className}`}>{children}</div>

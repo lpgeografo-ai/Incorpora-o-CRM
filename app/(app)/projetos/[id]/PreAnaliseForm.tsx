@@ -6,7 +6,7 @@ import type { Resultado } from '@/lib/actions/form'
 import { LINHAS, ehReforma } from '@/lib/dominio/constantes'
 import { ITENS_PRE_ANALISE, resumoPreAnalise, rotuloItemPre, type RespostaPre } from '@/lib/dominio/preAnalise'
 import type { Projeto } from '@/lib/tipos'
-import { Aviso, Button, Secao, inputClass } from '../../../_components/ui'
+import { Aviso, Button, Secao, selectCurto } from '../../../_components/ui'
 
 export default function PreAnaliseForm({ p }: { p: Projeto }) {
   const [estado, acao, salvando] = useActionState<Resultado, FormData>(salvarPreAnalise, null)
@@ -21,7 +21,7 @@ export default function PreAnaliseForm({ p }: { p: Projeto }) {
           {ITENS_PRE_ANALISE.map(([k]) => (
             <div key={k} className="flex items-center gap-3 border-t border-line-soft py-2 first:border-0">
               <div className="flex-1 text-[13.5px]">{rotuloItemPre(k, p.finalidade)}</div>
-              <select name={k} value={resp[k] ?? ''} onChange={(e) => setResp({ ...resp, [k]: e.target.value as RespostaPre })} className={`${inputClass} w-auto py-1 text-[13px]`}>
+              <select name={k} value={resp[k] ?? ''} onChange={(e) => setResp({ ...resp, [k]: e.target.value as RespostaPre })} className={selectCurto}>
                 <option value="">Não verificado</option><option value="sim">Sim</option><option value="nao">Não</option>
               </select>
             </div>
