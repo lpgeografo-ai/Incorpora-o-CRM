@@ -78,3 +78,34 @@ export function PageHeader({ title, subtitle, actions }: { title: string; subtit
 export function EmptyState({ children }: { children: ReactNode }) {
   return <div className="px-6 py-10 text-center text-sm text-ink-soft">{children}</div>
 }
+
+type TomTag = 'info' | 'ok' | 'atencao' | 'erro' | 'neutro'
+const TAG: Record<TomTag, string> = {
+  info: 'bg-accent-soft text-accent-strong',
+  ok: 'bg-ok-soft text-ok',
+  atencao: 'bg-warn-soft text-warn',
+  erro: 'bg-danger-soft text-danger',
+  neutro: 'bg-line-soft text-ink-soft',
+}
+export function Tag({ tom = 'info', children }: { tom?: TomTag; children: ReactNode }) {
+  return <span className={`inline-block rounded-full px-2 py-0.5 text-xs font-semibold whitespace-nowrap ${TAG[tom]}`}>{children}</span>
+}
+
+export const th = 'bg-bg px-3 py-2 text-left text-xs font-semibold whitespace-nowrap text-ink-soft'
+export const td = 'border-t border-line-soft px-3 py-2.5 align-middle'
+
+export function Secao({ titulo, extra, children, className = '' }: { titulo: string; extra?: ReactNode; children: ReactNode; className?: string }) {
+  return (
+    <Card className={`p-5 ${className}`}>
+      <div className="mb-3 flex items-center justify-between gap-2">
+        <h2 className="text-[15px] font-semibold text-ink">{titulo}</h2>
+        {extra && <div className="text-xs text-ink-soft">{extra}</div>}
+      </div>
+      {children}
+    </Card>
+  )
+}
+
+export function Grade({ children }: { children: ReactNode }) {
+  return <div className="grid grid-cols-1 gap-x-3 sm:grid-cols-2 lg:grid-cols-3">{children}</div>
+}
