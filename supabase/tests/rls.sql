@@ -101,6 +101,16 @@ do $$ begin
   if (select cub_desonerado_padrao from public.parametros) then raise exception 'padrão deveria ser sem desoneração'; end if;
 end $$;
 
+-- 4f) fase 2 (migração 0009)
+insert into public.honorarios (projeto_id, servico, valor, vencimento)
+  select id, 'Projeto arquitetônico', 4000, current_date from public.projetos limit 1;
+do $$ begin
+  begin
+    insert into public.documentos (projeto_id, tipo) select id, 'cno' from public.projetos limit 1;
+    raise exception 'checklist aceitou documento duplicado';
+  exception when unique_violation then null; end;
+end $$;
+
 -- 5) anon não vê nada
 reset role;
 set role anon;
