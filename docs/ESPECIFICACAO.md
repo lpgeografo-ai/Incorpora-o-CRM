@@ -110,7 +110,7 @@ Implementado em `supabase/migrations/` (0007 formulários PCI jun/2025 e PRM mar
 
 ## 6. Fases de entrega
 1. **Base do projeto** (feita, branch `claude/fase-1-base`): Next 16 + Supabase auth, layout, migrações e testes de RLS. Falta criar Supabase e Vercel novos.
-2. **CRM completo** (bloco validado no protótipo): ficha do cliente, funil com próximo passo, pré-análise, simulador, checklist de documentos, tarefas automáticas, honorários; cadastro CUB-SP com importação automática.
+2. **CRM completo** (código pronto na branch, falta testar com o Supabase real): ficha do cliente, funil com próximo passo e filtros, pré-análise, simulador, checklist de documentos com envio de arquivos, tarefas automáticas por etapa, honorários e financeiro, painel de atenção, parâmetros e RTs; CUB-SP com importação automática (rota `/api/cron/cub`, dias 1 a 12 de cada mês). Regras de domínio em `lib/dominio/` e leitura do CUB em `lib/cub/`, com testes (`npm test`).
 3. **Orçamento**: calculadora CUB, 20 serviços com faixas, BDI com teto e calculadora, viabilidade, cronograma por serviço, PDFs (orçamento, cronograma, memorial, simulação); checklist técnico do projeto (afastamentos, circuitos/DR, reservatório, cobertura, esquadrias).
 4. **Exportação PCI/PRM/PLS** (o `.xlsb` tem macros e proteção: avaliar gerar `.xlsx` equivalente ou preencher cópia do modelo).
 5. **Medições** (ver módulo 7).

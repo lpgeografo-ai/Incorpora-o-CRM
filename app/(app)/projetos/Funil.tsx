@@ -9,6 +9,8 @@ import { brl0, iniciais } from '@/lib/dominio/formato'
 import { Prazo } from '../../_components/crm/ListaTarefas'
 import { Aviso, Button, Card, inputClass, td, th } from '../../_components/ui'
 
+const filtro = 'campo rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink'
+
 export type CartaoProjeto = {
   id: string; codigo: number; titulo: string | null; etapa: Etapa; etapa_alterada_em: string; motivo_cancelamento: string | null
   responsavel_id: string | null; valor_imovel_proposto: number | null; proximo_passo: string | null; proximo_passo_em: string | null
@@ -38,12 +40,12 @@ export default function Funil({ projetos, equipe, filtrosIniciais }: {
   return (
     <>
       <div className="mb-3.5 flex flex-wrap items-center gap-2">
-        <input value={f.q} onChange={(e) => setF({ ...f, q: e.target.value })} placeholder="Buscar cliente ou projeto" className={`${inputClass} w-auto min-w-[200px]`} />
-        <select value={f.resp} onChange={(e) => setF({ ...f, resp: e.target.value })} className={`${inputClass} w-auto`}>
+        <input value={f.q} onChange={(e) => setF({ ...f, q: e.target.value })} placeholder="Buscar cliente ou projeto" className={`${filtro} min-w-[200px]`} />
+        <select value={f.resp} onChange={(e) => setF({ ...f, resp: e.target.value })} className={filtro}>
           <option value="">Todos os responsáveis</option>
           {equipe.map((e) => <option key={e.id} value={e.id}>{e.nome}</option>)}
         </select>
-        <select value={f.cidade} onChange={(e) => setF({ ...f, cidade: e.target.value })} className={`${inputClass} w-auto`}>
+        <select value={f.cidade} onChange={(e) => setF({ ...f, cidade: e.target.value })} className={filtro}>
           <option value="">Todas as cidades</option>
           {cidades.map((c) => <option key={c}>{c}</option>)}
         </select>
