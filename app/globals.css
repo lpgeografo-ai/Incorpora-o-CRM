@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/*
+ * Paleta NEUTRA PROVISÓRIA — troque aqui quando o nome/identidade do produto
+ * for definido. Os componentes usam só estes tokens (bg-bg, text-ink,
+ * bg-accent...), nunca cores soltas.
+ */
+@theme {
+  --color-bg: #f6f7f8;
+  --color-surface: #ffffff;
+  --color-ink: #1c1f23;
+  --color-ink-soft: #636a73;
+  --color-line: #e2e5e9;
+  --color-line-soft: #eef0f2;
+
+  --color-sidebar: #23282f;
+  --color-sidebar-text: #c9ced5;
+  --color-sidebar-faint: #8a929c;
+
+  --color-accent: #3d5a80;
+  --color-accent-strong: #2f4766;
+  --color-accent-soft: #e6ecf3;
+
+  --color-ok: #2e7d4f;
+  --color-ok-soft: #e3f1e8;
+  --color-warn: #9a6b00;
+  --color-warn-soft: #fbf3dc;
+  --color-danger: #b0413e;
+  --color-danger-soft: #f6e0df;
+
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+}
+
+.campo:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-accent) 18%, transparent);
+}
