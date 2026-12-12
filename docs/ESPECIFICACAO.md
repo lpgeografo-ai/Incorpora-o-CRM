@@ -9,10 +9,10 @@
 |---|---|
 | Metodologia de custo | **CUB/m²** (Sinduscon-SP), NBR 12721. SINAPI/composições ficam para depois. |
 | Estado | **SP** apenas, por ora. |
-| Modalidade | **Pessoa física**: Aquisição de Terreno e Construção, Construção em Terreno Próprio, Conclusão (só FGTS) e Reforma com ou sem ampliação (formulário PRM). |
+| Modalidade | **Pessoa física**: Aquisição de Terreno e Construção, Construção em Terreno Próprio, Conclusão (só FGTS), Reforma com ou sem ampliação (PRM) e **Reforma Casa com Garantia de Imóvel** (só SBPE, desde 03/11/2025). |
 | Linha de recurso | Cada projeto tem **SBPE, FGTS ou FGTS/MCMV**: muda prazos, antecipação, itens financiáveis e requisitos construtivos. |
 | Papéis | **Sócio** (equipe, papéis, tabelas de referência e parâmetros) e **colaborador** (CRM, orçamentos, CUB mensal). |
-| Regras da Caixa | Fonte: cartilha Habitação PF v10 (nov/2024), resumida em [`caixa/regras-cartilha.md`](caixa/regras-cartilha.md). Toda regra vira parâmetro editável ou validação com mensagem que cita a regra. |
+| Regras da Caixa | Fonte: cartilha Habitação PF **v12 (dez/2025)**, que substitui a v10, resumida em [`caixa/regras-cartilha.md`](caixa/regras-cartilha.md). Toda regra vira parâmetro editável ou validação com mensagem que cita a regra. |
 | Usuários | Só o escritório do dono do projeto. |
 | CUB | Guardar **com e sem desoneração**; o usuário escolhe por orçamento (com padrão configurável). |
 | Base de código | Reaproveitar **lpgeografo-ai/eco-crm** (CRM) e **lpgeografo-ai/nivo** (auth, admin/portal, documentos, PDF, cron, Supabase/Vercel). Projeto novo e independente: não compartilha banco nem deploy com eles. |
@@ -26,7 +26,7 @@
 - Dados extraídos do modelo: `docs/caixa/pci-referencias.json` e dump de todas as células em `docs/caixa/dump-celulas/`.
 - A PCI de nov/2024 enviada depois foi conferida: faixas de incidência e curvas **idênticas** às do modelo salvo.
 - Reforma usa a **PRM – Proposta de Reforma e Melhoria** (`docs/caixa/PRM-modelo-caixa-jul24.xlsb`): áreas antes/depois, intervenções por cômodo, sem faixas de incidência.
-- Cartilha oficial: `docs/caixa/cartilha-habitacao-pf-v10-nov24.pdf`. Regras resumidas em `docs/caixa/regras-cartilha.md`; Tabela 1 de mensuração da PLS em `docs/caixa/mensuracao-pls.json`.
+- Cartilha oficial: `docs/caixa/cartilha-habitacao-pf-v12-dez25.pdf` (a v12 cita campos novos no formulário de repactuação; conferir no site da Caixa se há PCI mais nova que a de nov/2024). Regras resumidas em `docs/caixa/regras-cartilha.md`; Tabela 1 de mensuração da PLS em `docs/caixa/mensuracao-pls.json`.
 
 ### 2.1 Estrutura da PCI (aba `Proposta_Constr_Individual`)
 1. **Identificação**: proponente (nome, e-mail, CPF, telefone); RT do projeto (RTP) e RT da execução (RTE) com CAU/CREA/CFT, UF, CPF, contato; imóvel (endereço, bairro, CEP, município, UF, matrícula, ORI, coordenadas, construtora/CNPJ, finalidade: Aq.Terreno e Constr. / Constr.Terr.Próprio / Ampliação / Melhoria).
@@ -84,24 +84,26 @@ Mesma identificação + datas (contratação, início, término previsto, levant
    - **Ficha do cliente**: dados pessoais, estado civil e regime de bens, composição de renda (cônjuge/2º proponente, FGTS, dependentes), projetos, tarefas e histórico.
    - **Funil** `Lead → Simulação → Documentação → Projeto aprovado → Orçamento/PCI → Análise Caixa → Contrato → Em obra → Concluído` (+ Cancelado com motivo), com responsável, **próximo passo com data**, dias parado e filtros.
    - **Pré-análise do terreno** (condições de garantia da cartilha 4.1, 4.2, 4.5) antes de investir em projeto.
-   - **Simulador de financiamento**: SAC/Price, limite pela renda (comprometimento), pela cota e pela necessidade; idade + prazo de obra + amortização ≤ 80 anos e 6 meses; taxa por linha; encargo estimado na fase de obra.
+   - **Simulador de financiamento**: SAC/Price, limite pela renda (comprometimento), pela cota e pela necessidade; idade + prazo de obra + amortização (60 a 420 meses) ≤ 80 anos e 6 meses; taxa por linha; encargo estimado na fase de obra.
+   - **Sistema construtivo + pavimentos** com detecção automática de "inovador" (solo-cimento estrutural, LSF acima de 2 pavimentos, EPS fora da NBR 17073 etc.), que acrescenta a documentação de DATec.
    - **Checklist de documentos** gerado pela modalidade, estado civil, cônjuge, vendedor e sistema inovador (lista oficial da cartilha, seção 7), com status, validade automática e alertas.
    - **Tarefas automáticas por etapa** (pré-análise, lista de documentos, cobrança da Caixa, ART/alvará/assinatura, adesivo, CNO, PLS mensal, habite-se e averbação).
    - **Honorários e recebíveis** do escritório por projeto (base: propostas/parcelas do eco-crm).
 2. **Tabela CUB-SP** (admin).
 3. **Calculadora**: tipologia + padrão + áreas por categoria → **área equivalente** (coeficientes NBR 12721, editáveis) × CUB do mês (com/sem desoneração) + itens adicionais + BDI.
-   - **BDI máximo: 18% (construtora) / 6% (autônomo)**; calculadora de BDI por componentes (administração, risco, lucro, tributos), ideia da planilha Sienge.
+   - **BDI máximo: 18% (construtora) / 6% (autônomo)**; calculadora de BDI por componentes, fórmula ((1+AC+AL+SRG)(1+DF)(1+L))/(1−tributos) − 1 (estrutura da planilha de BDI da Sienge).
+   - Lembrete de itens fora do CUB que costumam ser esquecidos (fundações especiais, equipamentos, muros, calçadas, paisagismo, piscina), como na planilha de orçamento paramétrico.
    - **Viabilidade**: custo total de produção ≤ valor de avaliação.
    - Itens só financiáveis no SBPE (piscina, elevador, automação…) bloqueados nas linhas FGTS/MCMV.
 4. **Orçamento por etapas**: distribui o custo nos **20 serviços da PCI** com percentuais padrão por tipologia/padrão; valida cada um contra a faixa de incidência; versões.
-5. **Cronograma físico-financeiro**: % acumulado por etapa (mês), sugerido a partir da curva de referência Normal do intervalo de valor; valida última etapa ≥ 5%, prazo (2 a 24 meses; 3 com antecipação), soma 100%.
+5. **Cronograma físico-financeiro**: % acumulado por etapa (mês), sugerido a partir da curva de referência Normal do intervalo de valor; valida última etapa ≥ 5% (≥ 20% na Reforma Casa com Garantia), prazo (construção 2 a 24 meses, 3 com antecipação; reforma até 6), soma 100%.
    - Evolução (ideia da planilha de planejamento Sienge): **distribuir cada um dos 20 serviços nos meses** e derivar a curva, comparando com Lenta/Normal/Rápida.
 6. **Documentos**: PDFs de orçamento, cronograma e memorial; depois exportação da PCI/PLS preenchida.
-7. **(Fase 5) Medições**: PLS mensal pela data de aniversário do contrato; % executado por serviço calculado pela **Tabela 1 de mensuração** (subetapas marcadas); roteiro das 12 fotos obrigatórias; perguntas da PLS (adesivo, alvará válido, condições mínimas); vistorias da Caixa aos 30% e 85%; previsto x executado e situação da obra (regras da aba `Calculos_Cronograma`); repactuação de prazo (limite 30/36 meses) e alteração de projeto (6 fotos); última parcela de 5% após averbação.
+7. **(Fase 5) Medições**: PLS mensal pela data de aniversário do contrato; % executado por serviço calculado pela **Tabela 1 de mensuração** (subetapas marcadas); roteiro das 12 fotos obrigatórias; perguntas da PLS (adesivo, alvará válido, condições mínimas); vistorias da Caixa aos 30% e 85%; previsto x executado e situação da obra (regras da aba `Calculos_Cronograma`); repactuação de prazo (limite 30/36 meses; penúltima etapa ≤ 95%) e alteração de projeto (6 fotos, de preferência antes de 30%); **fechamento**: CNO em até 30 dias do início, aferição no SERO, CND da obra, habite-se e averbação, que libera a última parcela (Reforma Casa com Garantia: vistoria final com RAE, sem averbação).
 
 ## 5. Modelo de dados
 
-Implementado em `supabase/migrations/` (0001 base, 0002 CRM, 0003 orçamento, 0004 carga PCI, 0005 regras da cartilha: linha de recurso, conclusão/reforma, antecipação, sistema inovador, pré-análise, valor de avaliação, executor, parâmetros do simulador e `tipos_documento`). Rascunho original:
+Implementado em `supabase/migrations/` (0006 cartilha v12: Reforma Casa com Garantia, pavimentos, prazo mínimo de 60 meses, parcela final por modalidade, CND/RAE; 0001 base, 0002 CRM, 0003 orçamento, 0004 carga PCI, 0005 regras da cartilha: linha de recurso, conclusão/reforma, antecipação, sistema inovador, pré-análise, valor de avaliação, executor, parâmetros do simulador e `tipos_documento`). Rascunho original:
 `clientes`, `terrenos`, `projetos` (cliente, terreno, finalidade, tipologia, padrão, áreas, etapa do funil, RTs), `responsaveis_tecnicos`, `cub_sp` (mes_ref, tipo, padrao, desonerado, valor_m2), `coef_area_equivalente`, `servicos_pci` (20 itens + faixas), `percentuais_modelo` (tipologia × padrão × serviço), `orcamentos` (projeto, versão, mes_ref_cub, desonerado, bdi, totais), `orcamento_itens`, `orcamento_adicionais`, `cronograma_etapas` (orçamento, etapa, % acumulado), `tarefas`, `interacoes`, `documentos`, `medicoes` (fase 5).
 
 ## 6. Fases de entrega
@@ -118,6 +120,9 @@ Protótipo navegável para validar a interface: artifact "Protótipo incorpora-o
 - **Sienge – Planejamento de obra**: EAP por grupos de serviço com cronograma mensal → cronograma por serviço.
 - **Sienge – Checklist de revisão de orçamento**: roteiro de revisão por curva ABC → usar na alteração de projeto.
 - **Sienge – Viabilidade econômica** (VPL/TIR): voltada a incorporação, fora do escopo PF.
+- **Sienge – Cálculo de BDI 2.0**: custos indiretos (administração central e local, despesas financeiras, pós-obra, risco) + impostos, lucro, seguro e reserva → base da calculadora de BDI (com o teto da Caixa).
+- **Orçamento paramétrico e Custos por etapa (CUB)**: confirmam o método área equivalente × CUB + itens não inclusos, e a distribuição por etapa com a **média das faixas ajustada para 100%** (mesmo método dos percentuais padrão do protótipo). A tabela de honorários de projeto em R$/m² (mar/2023) pode servir de referência para sugerir honorários, se atualizada.
+- **Sienge – Orçamento 3.0**: versão anterior da 4.0, sem novidade.
 Arquivos da Sienge não foram versionados (material de terceiros).
 
 ## 8. Mercado (referência)
