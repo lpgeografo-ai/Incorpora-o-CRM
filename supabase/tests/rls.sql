@@ -80,6 +80,16 @@ do $$ begin
 end $$;
 insert into public.documentos (projeto_id, tipo) select id, 'cno' from public.projetos limit 1;
 
+-- 4c) cartilha v12 (migração 0006)
+do $$ begin
+  begin
+    update public.projetos set finalidade = 'reforma_garantia', linha_recurso = 'fgts', antecipacao = false;
+    raise exception 'reforma com garantia aceitou FGTS';
+  exception when check_violation then null; end;
+  update public.projetos set finalidade = 'reforma_garantia', linha_recurso = 'sbpe', antecipacao = true;
+  if (select prazo_amortizacao_min_meses from public.parametros) <> 60 then raise exception 'prazo mínimo não é 60'; end if;
+end $$;
+
 -- 5) anon não vê nada
 reset role;
 set role anon;
