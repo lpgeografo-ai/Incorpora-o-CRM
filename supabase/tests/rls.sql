@@ -90,6 +90,12 @@ do $$ begin
   if (select prazo_amortizacao_min_meses from public.parametros) <> 60 then raise exception 'prazo mínimo não é 60'; end if;
 end $$;
 
+-- 4d) formulários 2025/2026 (migração 0007)
+update public.projetos set usa_eps = true, datec_validade = '2027-01-31';
+do $$ begin
+  if not exists (select 1 from public.tipos_documento where codigo = 'cihar') then raise exception 'tipo cihar ausente'; end if;
+end $$;
+
 -- 5) anon não vê nada
 reset role;
 set role anon;
