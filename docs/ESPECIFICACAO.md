@@ -9,7 +9,10 @@
 |---|---|
 | Metodologia de custo | **CUB/m²** (Sinduscon-SP), NBR 12721. SINAPI/composições ficam para depois. |
 | Estado | **SP** apenas, por ora. |
-| Modalidade | **Pessoa física**: Construção em Terreno Próprio e Aquisição de Terreno e Construção. |
+| Modalidade | **Pessoa física**: Aquisição de Terreno e Construção, Construção em Terreno Próprio, Conclusão (só FGTS) e Reforma com ou sem ampliação (formulário PRM). |
+| Linha de recurso | Cada projeto tem **SBPE, FGTS ou FGTS/MCMV**: muda prazos, antecipação, itens financiáveis e requisitos construtivos. |
+| Papéis | **Sócio** (equipe, papéis, tabelas de referência e parâmetros) e **colaborador** (CRM, orçamentos, CUB mensal). |
+| Regras da Caixa | Fonte: cartilha Habitação PF v10 (nov/2024), resumida em [`caixa/regras-cartilha.md`](caixa/regras-cartilha.md). Toda regra vira parâmetro editável ou validação com mensagem que cita a regra. |
 | Usuários | Só o escritório do dono do projeto. |
 | CUB | Guardar **com e sem desoneração**; o usuário escolhe por orçamento (com padrão configurável). |
 | Base de código | Reaproveitar **lpgeografo-ai/eco-crm** (CRM) e **lpgeografo-ai/nivo** (auth, admin/portal, documentos, PDF, cron, Supabase/Vercel). Projeto novo e independente: não compartilha banco nem deploy com eles. |
@@ -21,6 +24,9 @@
 - Assinada pelo RT de execução e pelo proponente.
 - Cronograma: última etapa com **≥ 5%**; prazo limite (blogs citam 24 meses; o modelo tem até 24 etapas). Parcela liberada após vistoria de cada etapa.
 - Dados extraídos do modelo: `docs/caixa/pci-referencias.json` e dump de todas as células em `docs/caixa/dump-celulas/`.
+- A PCI de nov/2024 enviada depois foi conferida: faixas de incidência e curvas **idênticas** às do modelo salvo.
+- Reforma usa a **PRM – Proposta de Reforma e Melhoria** (`docs/caixa/PRM-modelo-caixa-jul24.xlsb`): áreas antes/depois, intervenções por cômodo, sem faixas de incidência.
+- Cartilha oficial: `docs/caixa/cartilha-habitacao-pf-v10-nov24.pdf`. Regras resumidas em `docs/caixa/regras-cartilha.md`; Tabela 1 de mensuração da PLS em `docs/caixa/mensuracao-pls.json`.
 
 ### 2.1 Estrutura da PCI (aba `Proposta_Constr_Individual`)
 1. **Identificação**: proponente (nome, e-mail, CPF, telefone); RT do projeto (RTP) e RT da execução (RTE) com CAU/CREA/CFT, UF, CPF, contato; imóvel (endereço, bairro, CEP, município, UF, matrícula, ORI, coordenadas, construtora/CNPJ, finalidade: Aq.Terreno e Constr. / Constr.Terr.Próprio / Ampliação / Melhoria).
@@ -63,29 +69,56 @@ Mesma identificação + datas (contratação, início, término previsto, levant
 - Fonte oficial: sindusconsp.com.br/servicos/cub (publicação mensal). Tabela por **tipo** (R1, PP4, R8, R16, PIS, RP1Q, CAL8, CSL8, CSL16, CAL16, GI) × **padrão** (Baixo/Normal/Alto) × **desoneração** (com/sem).
 - Referência out/2026, com desoneração (republicação, conferir na fonte): R1 B 2.132,18 · N 2.602,34 · A 3.162,39; PP4 B 1.999,23 · N 2.477,84; R8 B 1.904,40 · N 2.169,74 · A 2.555,61.
 - O CUB **não inclui**: terreno, fundações especiais, elevadores, instalações especiais, projetos, impostos/taxas, BDI, remuneração do construtor etc. (NBR 12721) → entram como itens adicionais.
-- Cadastro manual mensal no admin (+ import CSV). Cada orçamento congela o mês de referência.
+- Cada orçamento congela o mês de referência.
+
+### 3.1 Atualização automática (pesquisa em 12/12/2026)
+- **Fonte única automatizável: Sinduscon-SP.** A CBIC (cub.org.br) não publica SP.
+- Página `sindusconsp.com.br/servicos/cub/`: mostra no HTML (cards, sem tabela) só o **R8-N com e sem desoneração** e o mês.
+- Planilha mensal (botão "Download da série histórica", `wp-content/uploads/AAAA/MM/Cub-Serie-Historica-<Mês>-<AA>.xlsx`): **19 tipos, só sem desoneração**, série desde 2007 (bloco GLOBAL). Ler o link do botão em vez de montar a URL.
+- **Com desoneração**, só o R8-N é público. Os demais tipos desonerados entram por cadastro manual com lembrete no painel (eventual estimativa pela razão do R8-N sempre marcada como "estimado").
+- Rotina: cron da Vercel nos primeiros dias do mês → baixa a planilha → confere o R8-N com a página → grava em `cub_sp` com origem "automática" → registra em `cub_importacoes` → aviso no painel; falha gera alerta e o cadastro manual continua disponível.
 
 ## 4. Módulos do MVP
 
-1. **CRM** (base eco-crm): clientes PF (dados pessoais, renda, contato), terrenos/imóveis, funil
-   `Lead → Simulação → Documentação → Projeto aprovado → Orçamento/PCI → Análise Caixa → Contrato → Em obra → Concluído`,
-   tarefas, histórico, checklist de documentos (matrícula, alvará, ARTs, projeto aprovado…).
+1. **CRM** (base eco-crm), validado no protótipo:
+   - **Ficha do cliente**: dados pessoais, estado civil e regime de bens, composição de renda (cônjuge/2º proponente, FGTS, dependentes), projetos, tarefas e histórico.
+   - **Funil** `Lead → Simulação → Documentação → Projeto aprovado → Orçamento/PCI → Análise Caixa → Contrato → Em obra → Concluído` (+ Cancelado com motivo), com responsável, **próximo passo com data**, dias parado e filtros.
+   - **Pré-análise do terreno** (condições de garantia da cartilha 4.1, 4.2, 4.5) antes de investir em projeto.
+   - **Simulador de financiamento**: SAC/Price, limite pela renda (comprometimento), pela cota e pela necessidade; idade + prazo de obra + amortização ≤ 80 anos e 6 meses; taxa por linha; encargo estimado na fase de obra.
+   - **Checklist de documentos** gerado pela modalidade, estado civil, cônjuge, vendedor e sistema inovador (lista oficial da cartilha, seção 7), com status, validade automática e alertas.
+   - **Tarefas automáticas por etapa** (pré-análise, lista de documentos, cobrança da Caixa, ART/alvará/assinatura, adesivo, CNO, PLS mensal, habite-se e averbação).
+   - **Honorários e recebíveis** do escritório por projeto (base: propostas/parcelas do eco-crm).
 2. **Tabela CUB-SP** (admin).
 3. **Calculadora**: tipologia + padrão + áreas por categoria → **área equivalente** (coeficientes NBR 12721, editáveis) × CUB do mês (com/sem desoneração) + itens adicionais + BDI.
+   - **BDI máximo: 18% (construtora) / 6% (autônomo)**; calculadora de BDI por componentes (administração, risco, lucro, tributos), ideia da planilha Sienge.
+   - **Viabilidade**: custo total de produção ≤ valor de avaliação.
+   - Itens só financiáveis no SBPE (piscina, elevador, automação…) bloqueados nas linhas FGTS/MCMV.
 4. **Orçamento por etapas**: distribui o custo nos **20 serviços da PCI** com percentuais padrão por tipologia/padrão; valida cada um contra a faixa de incidência; versões.
-5. **Cronograma físico-financeiro**: % acumulado por etapa (mês), sugerido a partir da curva de referência Normal do intervalo de valor; valida última etapa ≥ 5%, prazo, soma 100%.
+5. **Cronograma físico-financeiro**: % acumulado por etapa (mês), sugerido a partir da curva de referência Normal do intervalo de valor; valida última etapa ≥ 5%, prazo (2 a 24 meses; 3 com antecipação), soma 100%.
+   - Evolução (ideia da planilha de planejamento Sienge): **distribuir cada um dos 20 serviços nos meses** e derivar a curva, comparando com Lenta/Normal/Rápida.
 6. **Documentos**: PDFs de orçamento, cronograma e memorial; depois exportação da PCI/PLS preenchida.
-7. **(Fase 5) Medições**: acompanhamento via PLS, % executado, parcelas liberadas vs previstas, situação da obra.
+7. **(Fase 5) Medições**: PLS mensal pela data de aniversário do contrato; % executado por serviço calculado pela **Tabela 1 de mensuração** (subetapas marcadas); roteiro das 12 fotos obrigatórias; perguntas da PLS (adesivo, alvará válido, condições mínimas); vistorias da Caixa aos 30% e 85%; previsto x executado e situação da obra (regras da aba `Calculos_Cronograma`); repactuação de prazo (limite 30/36 meses) e alteração de projeto (6 fotos); última parcela de 5% após averbação.
 
-## 5. Modelo de dados (rascunho)
+## 5. Modelo de dados
+
+Implementado em `supabase/migrations/` (0001 base, 0002 CRM, 0003 orçamento, 0004 carga PCI, 0005 regras da cartilha: linha de recurso, conclusão/reforma, antecipação, sistema inovador, pré-análise, valor de avaliação, executor, parâmetros do simulador e `tipos_documento`). Rascunho original:
 `clientes`, `terrenos`, `projetos` (cliente, terreno, finalidade, tipologia, padrão, áreas, etapa do funil, RTs), `responsaveis_tecnicos`, `cub_sp` (mes_ref, tipo, padrao, desonerado, valor_m2), `coef_area_equivalente`, `servicos_pci` (20 itens + faixas), `percentuais_modelo` (tipologia × padrão × serviço), `orcamentos` (projeto, versão, mes_ref_cub, desonerado, bdi, totais), `orcamento_itens`, `orcamento_adicionais`, `cronograma_etapas` (orçamento, etapa, % acumulado), `tarefas`, `interacoes`, `documentos`, `medicoes` (fase 5).
 
 ## 6. Fases de entrega
-1. Base do projeto (a partir de eco-crm/nivo): auth, layout, Supabase novo, deploy Vercel novo.
-2. CRM + cadastro CUB-SP.
-3. Calculadora + orçamento por etapas + cronograma + PDFs.
-4. Exportação PCI/PLS (o `.xlsb` tem macros e proteção: avaliar gerar `.xlsx` equivalente ou preencher cópia do modelo).
-5. Medições.
+1. **Base do projeto** (feita, branch `claude/fase-1-base`): Next 16 + Supabase auth, layout, migrações e testes de RLS. Falta criar Supabase e Vercel novos.
+2. **CRM completo** (bloco validado no protótipo): ficha do cliente, funil com próximo passo, pré-análise, simulador, checklist de documentos, tarefas automáticas, honorários; cadastro CUB-SP com importação automática.
+3. **Orçamento**: calculadora CUB, 20 serviços com faixas, BDI com teto e calculadora, viabilidade, cronograma por serviço, PDFs (orçamento, cronograma, memorial, simulação); checklist técnico do projeto (afastamentos, circuitos/DR, reservatório, cobertura, esquadrias).
+4. **Exportação PCI/PRM/PLS** (o `.xlsb` tem macros e proteção: avaliar gerar `.xlsx` equivalente ou preencher cópia do modelo).
+5. **Medições** (ver módulo 7).
 
-## 7. Mercado (referência)
+Protótipo navegável para validar a interface: artifact "Protótipo incorpora-o-CRM" (dados de exemplo, não é o sistema real).
+
+## 7. Materiais de referência analisados
+- **Sienge – Orçamento de obra 4.0**: composição do BDI por componente e separação mão de obra × material (base SINAPI) → calculadora de BDI e, no futuro, estimativa de INSS da obra.
+- **Sienge – Planejamento de obra**: EAP por grupos de serviço com cronograma mensal → cronograma por serviço.
+- **Sienge – Checklist de revisão de orçamento**: roteiro de revisão por curva ABC → usar na alteração de projeto.
+- **Sienge – Viabilidade econômica** (VPL/TIR): voltada a incorporação, fora do escopo PF.
+Arquivos da Sienge não foram versionados (material de terceiros).
+
+## 8. Mercado (referência)
 Orçafascio e Sienge (genéricos, robustos); Canal da Engenharia (módulo que preenche a PCI, ~R$ 497); Lar Pontual (orçamento por EAP com BDI e cronograma); consultorias que vendem PCI pronta. **Nenhum une CRM + orçamento CUB + PCI no mesmo fluxo** — esse é o diferencial.
