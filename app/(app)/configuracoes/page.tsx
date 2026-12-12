@@ -1,4 +1,7 @@
 import { exigirPerfil } from '@/lib/perfil'
+import { lerParametros } from '@/lib/dados'
+import ParametrosForm from './ParametrosForm'
+import Responsaveis, { type RT } from './Responsaveis'
 import { createClient } from '@/lib/supabase/server'
 import DefinirSenhaForm from '../../_components/DefinirSenhaForm'
 import { Card, PageHeader } from '../../_components/ui'
@@ -10,6 +13,7 @@ export default async function ConfiguracoesPage() {
   const ehSocio = perfil.role === 'socio'
 
   const supabase = await createClient()
+  const [parametros, { data: rts }] = await Promise.all([lerParametros(), supabase.from('responsaveis_tecnicos').select('id, nome, conselho, registro, uf, email, telefone, ativo').order('nome')])
   const { data: membros } = ehSocio
     ? await supabase.from('perfis').select('id, nome, email, role').order('criado_em')
     : { data: null }
@@ -31,6 +35,16 @@ export default async function ConfiguracoesPage() {
           </Card>
         )}
       </div>
+
+      <Card className="mt-5 p-5">
+        <h2 className="mb-4 text-sm font-semibold text-ink">Parâmetros do simulador e do orçamento {!ehSocio && <span className="font-normal text-ink-soft">(só sócio altera)</span>}</h2>
+        <ParametrosForm p={parametros} podeEditar={ehSocio} />
+      </Card>
+
+      <Card className="mt-5 p-5">
+        <h2 className="mb-4 text-sm font-semibold text-ink">Responsáveis técnicos (RT de projeto e de execução)</h2>
+        <Responsaveis lista={(rts ?? []) as RT[]} />
+      </Card>
 
       {ehSocio && (
         <Card className="mt-5 overflow-hidden">

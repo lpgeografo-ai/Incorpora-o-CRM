@@ -24,11 +24,12 @@ export default async function ProjetoPage({ params, searchParams }: PageProps<'/
   const abaParam = String((await searchParams).aba ?? 'resumo')
   const aba = ABAS.some(([k]) => k === abaParam) ? abaParam : 'resumo'
   const supabase = await createClient()
-  const [{ data: projeto }, { data: docs }, equipe, parametros] = await Promise.all([
+  const [{ data: projeto }, { data: docs }, equipe, parametros, { data: rts }] = await Promise.all([
     supabase.from('projetos').select('*, clientes(*)').eq('id', id).maybeSingle(),
     supabase.from('documentos').select('*').eq('projeto_id', id),
     lerEquipe(),
     lerParametros(),
+    supabase.from('responsaveis_tecnicos').select('id, nome, conselho, registro').eq('ativo', true).order('nome'),
   ])
   if (!projeto) notFound()
   const { clientes, ...resto } = projeto as Projeto & { clientes: Cliente }
@@ -61,7 +62,7 @@ export default async function ProjetoPage({ params, searchParams }: PageProps<'/
         ))}
       </nav>
 
-      {aba === 'resumo' && <ResumoForm p={p} equipe={equipe.map((e) => ({ id: e.id, nome: e.nome }))} />}
+      {aba === 'resumo' && <ResumoForm p={p} equipe={equipe.map((e) => ({ id: e.id, nome: e.nome }))} rts={(rts ?? []).map((r) => ({ id: r.id, nome: `${r.nome} (${r.conselho} ${r.registro})` }))} />}
       {aba === 'pre' && <PreAnaliseForm p={p} />}
       {aba === 'simulacao' && (
         <Simulador

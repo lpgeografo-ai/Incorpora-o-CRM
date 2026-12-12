@@ -60,7 +60,7 @@ export async function atualizarProjeto(_prev: Resultado, fd: FormData): Promise<
   const { error } = await supabase.from('projetos').update({
     titulo: texto(fd, 'titulo'), finalidade, linha_recurso: linha, antecipacao,
     valor_imovel_proposto: numero(fd, 'valor_imovel_proposto'), valor_terreno: numero(fd, 'valor_terreno'),
-    responsavel_id: texto(fd, 'responsavel_id'), sistema_construtivo: sistema, pavimentos, usa_eps: usaEps,
+    responsavel_id: texto(fd, 'responsavel_id'), rtp_id: texto(fd, 'rtp_id'), rte_id: texto(fd, 'rte_id'), sistema_construtivo: sistema, pavimentos, usa_eps: usaEps,
     eps_fornecedor: texto(fd, 'eps_fornecedor'),
     sistema_inovador: booleano(fd, 'sistema_inovador') || !!motivoInovador(sistema, pavimentos, usaEps),
     datec_nome: texto(fd, 'datec_nome'), datec_numero: texto(fd, 'datec_numero'),

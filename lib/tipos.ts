@@ -21,6 +21,7 @@ export type Projeto = {
   datec_nome: string | null; datec_numero: string | null; datec_validade: string | null; datec_detentor: string | null
   valor_terreno: number | null; valor_imovel_proposto: number | null; valor_avaliacao: number | null; valor_financiamento: number | null
   area_terreno_m2: number | null; area_construida_total_m2: number | null
+  rtp_id: string | null; rte_id: string | null
   pre_analise: Record<string, 'sim' | 'nao' | ''>
   proximo_passo: string | null; proximo_passo_em: string | null
   simulacao: Record<string, unknown>

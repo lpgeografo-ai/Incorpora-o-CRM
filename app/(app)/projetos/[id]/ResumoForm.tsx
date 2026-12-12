@@ -12,7 +12,7 @@ import { Aviso, Button, Field, Secao, inputClass } from '../../../_components/ui
 
 const ck = 'flex items-center gap-2 text-[13.5px] text-ink mb-3'
 
-export default function ResumoForm({ p, equipe }: { p: Projeto; equipe: { id: string; nome: string }[] }) {
+export default function ResumoForm({ p, equipe, rts }: { p: Projeto; equipe: { id: string; nome: string }[]; rts: { id: string; nome: string }[] }) {
   const [estado, acao, salvando] = useActionState<Resultado, FormData>(atualizarProjeto, null)
   const [etapaMsg, setEtapaMsg] = useState<Resultado>(null)
   const [mudando, iniciar] = useTransition()
@@ -70,6 +70,12 @@ export default function ResumoForm({ p, equipe }: { p: Projeto; equipe: { id: st
           </Field>
           <Field label="Valor do imóvel pronto (VA, R$)"><input form="form-projeto" name="valor_imovel_proposto" inputMode="decimal" defaultValue={p.valor_imovel_proposto ? n2(p.valor_imovel_proposto) : ''} className={inputClass} /></Field>
           <Field label="Valor do terreno (R$)"><input form="form-projeto" name="valor_terreno" inputMode="decimal" defaultValue={p.valor_terreno ? n2(p.valor_terreno) : ''} className={inputClass} /></Field>
+          <Field label="RT do projeto (RTP)">
+            <select form="form-projeto" name="rtp_id" defaultValue={p.rtp_id ?? ''} className={inputClass}><option value="">—</option>{rts.map((r) => <option key={r.id} value={r.id}>{r.nome}</option>)}</select>
+          </Field>
+          <Field label="RT da execução (RTE)">
+            <select form="form-projeto" name="rte_id" defaultValue={p.rte_id ?? ''} className={inputClass}><option value="">—</option>{rts.map((r) => <option key={r.id} value={r.id}>{r.nome}</option>)}</select>
+          </Field>
           <Field label="Sistema construtivo">
             <select form="form-projeto" name="sistema_construtivo" value={sistema} onChange={(e) => setSistema(e.target.value)} className={inputClass}>
               {SISTEMAS_CONSTRUTIVOS.map((s) => <option key={s}>{s}</option>)}
